@@ -63,10 +63,31 @@
       "media": -0.00538,
       "total": -0.09319,
       "ganadores": 0.11111
+    },
+    "SKY/USD-rebote-10": {
+      "hora": "2026-11-28 18:00:00+00:00",
+      "n": 48,
+      "media": -0.00576,
+      "total": -0.26491,
+      "ganadores": 0.39583
+    },
+    "AAVE/USD-rebote-10": {
+      "hora": "2026-11-28 18:00:00+00:00",
+      "n": 46,
+      "media": -0.00635,
+      "total": -0.26154,
+      "ganadores": 0.47826
+    },
+    "LINK/USD-rebote-10": {
+      "hora": "2026-11-28 18:00:00+00:00",
+      "n": 39,
+      "media": -0.00605,
+      "total": -0.21681,
+      "ganadores": 0.46154
     }
   },
   "precios": {
-    "PAXG/USD": 3641.485
+    "PAXG/USD": 3642.39
   },
   "eurusd": 1.0957,
   "eurusd_inicio": 1.1193
