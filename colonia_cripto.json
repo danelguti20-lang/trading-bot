@@ -51,30 +51,30 @@
   "dia": "2026-11-29",
   "memoria": {
     "PAXG/USD-tendencia-48": {
-      "hora": "2026-11-29 06:00:00+00:00",
+      "hora": "2026-11-29 07:00:00+00:00",
       "n": 18,
       "media": -0.00538,
       "total": -0.09319,
       "ganadores": 0.11111
     },
     "BCH/USD-tendencia-48": {
-      "hora": "2026-11-29 06:00:00+00:00",
+      "hora": "2026-11-29 07:00:00+00:00",
       "n": 23,
       "media": -0.00984,
       "total": -0.20406,
       "ganadores": 0.08696
     },
     "LINK/USD-tendencia-48": {
-      "hora": "2026-11-29 05:00:00+00:00",
-      "n": 29,
-      "media": -0.00717,
-      "total": -0.19023,
-      "ganadores": 0.10345
+      "hora": "2026-11-29 07:00:00+00:00",
+      "n": 30,
+      "media": -0.00724,
+      "total": -0.19769,
+      "ganadores": 0.1
     }
   },
   "precios": {
-    "PAXG/USD": 3648.41,
-    "TRUMP/USD": 0.7413745
+    "PAXG/USD": 3647.33,
+    "TRUMP/USD": 0.739267
   },
   "eurusd": 1.0957,
   "eurusd_inicio": 1.1193
