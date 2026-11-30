@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "XLV",
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 14646.656137739716,
-      "acciones": 0.0,
+      "efectivo": 8560.050724050916,
+      "acciones": 33.372804,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,9 +62,9 @@
       "hoy": "2026-11-30",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 182.2,
+      "stop": 180.37,
+      "meta": 185.86,
       "contra_cerebro": false,
       "perdidas": 4
     }
@@ -260,7 +260,7 @@
       "titulares": []
     },
     "XLV": {
-      "hora": "2026-11-30T14:46:26.078312+00:00",
+      "hora": "2026-11-30T17:31:25.247806+00:00",
       "malos": 0,
       "titulares": []
     },
@@ -276,8 +276,9 @@
     }
   },
   "precios": {
-    "NFLX": 61.215,
-    "ANT": 102.64
+    "NFLX": 61.32,
+    "ANT": 102.96,
+    "XLV": 182.2
   },
   "cerebro": {
     "a_favor": {
