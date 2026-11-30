@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": "PG",
+      "activo": null,
       "estrategia": "rebote",
       "p": 10,
-      "efectivo": 9293.478373834208,
-      "acciones": 38.488252,
+      "efectivo": 15929.138601464048,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -62,16 +62,14 @@
       "hoy": "2026-11-30",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 172.275,
-      "stop": 170.55,
-      "meta": 175.72,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
-      "perdidas": 2
+      "perdidas": 3
     }
   ],
-  "precios": {
-    "PG": 172.275
-  },
+  "precios": {},
   "eurusd": 1.0894,
   "eurusd_inicio": 1.1193,
   "memoria": {
@@ -580,9 +578,9 @@
   },
   "cerebro": {
     "a_favor": {
-      "n": 52,
+      "n": 53,
       "ganadas": 27,
-      "suma": -0.02661
+      "suma": -0.026843
     },
     "en_contra": {
       "n": 1,
