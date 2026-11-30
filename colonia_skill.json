@@ -40,31 +40,12 @@
   "trades_hoy": 0,
   "resultado_hoy": 0.0,
   "vistos_hoy": {
-    "2026-11-27": [
-      "SPDN",
+    "2026-11-30": [
       "COP",
-      "CRWD",
-      "DE",
-      "DELL",
-      "ANT",
-      "AVGO",
-      "EWG",
-      "IBM",
-      "NKE",
-      "GM",
-      "JNJ",
-      "ABNB",
-      "TSLA",
-      "XLY",
-      "AAPL",
-      "HYG",
-      "JPM",
-      "XLF",
-      "EEM",
-      "SNOW",
-      "EWU",
-      "EWJ",
-      "VGK"
+      "RETO",
+      "T",
+      "CBIO",
+      "GLD"
     ]
   }
 }

@@ -70,9 +70,94 @@
     }
   ],
   "precios": {},
-  "eurusd": 1.0957,
+  "eurusd": 1.0894,
   "eurusd_inicio": 1.1193,
-  "memoria": {},
+  "memoria": {
+    "NFLX-ruptura-30": {
+      "fecha": "2026-11-30",
+      "media": 0.00131,
+      "ganadores": 0.71429,
+      "n": 7
+    },
+    "RETO-ruptura-30": {
+      "fecha": "2026-11-30",
+      "media": 0.0,
+      "ganadores": 0.0,
+      "n": 0
+    },
+    "AAPL-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.00298,
+      "ganadores": 0.35294,
+      "n": 17
+    },
+    "IBIT-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.00768,
+      "ganadores": 0.33333,
+      "n": 18
+    },
+    "ABBV-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.00378,
+      "ganadores": 0.41176,
+      "n": 17
+    },
+    "COST-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.003,
+      "ganadores": 0.3125,
+      "n": 16
+    },
+    "SHOP-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.01004,
+      "ganadores": 0.3125,
+      "n": 16
+    },
+    "BAC-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.00573,
+      "ganadores": 0.25,
+      "n": 16
+    },
+    "TLT-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.0029,
+      "ganadores": 0.0,
+      "n": 15
+    },
+    "KO-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.00292,
+      "ganadores": 0.25,
+      "n": 16
+    },
+    "PFE-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.00475,
+      "ganadores": 0.29412,
+      "n": 17
+    },
+    "XLU-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.00303,
+      "ganadores": 0.1875,
+      "n": 16
+    },
+    "IBM-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.00652,
+      "ganadores": 0.30769,
+      "n": 13
+    },
+    "IEF-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.00299,
+      "ganadores": 0.0,
+      "n": 16
+    }
+  },
   "noticias": {
     "QQQ": {
       "hora": "2026-11-09T19:30:02.655777+00:00",
