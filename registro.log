@@ -5266,3 +5266,18 @@
 2026-11-30 16:02 | [SKILL] 🕰️ T: entrada 23.03 stop 22.89 objetivo 23.31 | objetivo antes 25%, stop antes 60% | con comisión: simulación -0.37R, historia -0.66R (38 casos) -> ❌ no
 2026-11-30 16:02 | [SKILL]   trader-timemachine/timemachine.py sin respuesta: timemachine.py: only 1 full session(s) of CBIO before 2026-11-30 in the data; the time machine needs at least 20
 2026-11-30 16:02 | [SKILL] 🕰️ GLD: entrada 333.30 stop 331.51 objetivo 336.88 | objetivo antes 10%, stop antes 58% | con comisión: simulación -0.62R, historia -0.48R (31 casos) -> ❌ no
+2026-11-30 16:15 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 15, 0 con su regla ganando en 30 días
+2026-11-30 16:15 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 2, 0 con su regla ganando en 30 días
+2026-11-30 16:16 | [DIARIO] 🔎 Bot D1 (ruptura 30) investiga 166 valores: señal en 8, 5 con su regla ganando las últimas sesiones (GDX +1.41%/día, SMMT +0.81%/día, TGT +0.17%/día, NFLX +0.13%/día)
+2026-11-30 16:16 | [DIARIO] 🕰️ Bot D1 GDX: stop 77.89 objetivo 79.54 | con comisión: simulación -0.24R, historia -0.61R (33 casos) -> ❌ no
+2026-11-30 16:16 | [DIARIO] 📰 Bot D1 no compra SMMT: Summit Therapeutics stock soars on lung cancer drug trial results (earnings, regulatory)
+2026-11-30 16:16 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 166 valores: señal en 22, 1 con su regla ganando las últimas sesiones (WMT -0.03%/día)
+2026-11-30 16:16 | [DIARIO] 🕰️ Bot D3 WMT: stop 128.08 objetivo 131.98 | con comisión: simulación -0.10R, historia -0.02R (35 casos) -> ✅ COMPRA
+2026-11-30 16:16 | [DIARIO] Bot D3 (rebote 10) COMPRA 51.2053 WMT a 129.38 | vida 15,957$
+2026-11-30 16:16 | [DIARIO] Orden enviada: buy 51.2053 WMT (id 2e2b1ea3-4e21-4ded-85ec-a24cd600ba1f)
+2026-11-30 16:16 | [ACTIVA] Bot A3 (rebote 20) VENDE 33.3049 XLV a 183.76 | vida 14,693$
+2026-11-30 16:16 | [ACTIVA] Orden enviada: sell 33.3049 XLV (id f8f471f9-90cf-4e2f-aeb3-ff9551c15fe5)
+2026-11-30 16:17 | [SKILL] 🔎 Escáner 10:16: 24 roturas, 3 recientes para estudiar.
+2026-11-30 16:17 | [SKILL] 🕰️ GOOGL: entrada 284.23 stop 281.06 objetivo 290.57 | objetivo antes 3%, stop antes 46% | con comisión: simulación -0.47R, historia -0.35R (31 casos) -> ❌ no
+2026-11-30 16:17 | [SKILL] 📰 MRK descartada por noticias: Summit Therapeutics stock soars on lung cancer drug trial results (earnings, regulatory)
+2026-11-30 16:17 | [SKILL] 🕰️ GDX: entrada 78.43 stop 77.88 objetivo 79.53 | objetivo antes 27%, stop antes 66% | con comisión: simulación -0.37R, historia -0.64R (33 casos) -> ❌ no

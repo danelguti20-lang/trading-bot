@@ -49,27 +49,29 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "WMT",
       "estrategia": "rebote",
       "p": 10,
-      "efectivo": 15963.361002929109,
-      "acciones": 0.0,
+      "efectivo": 9331.79175702751,
+      "acciones": 51.20532,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
       "nacido": "2026-11-09",
       "hijos": 0,
       "hoy": "2026-11-30",
-      "operado_hoy": false,
+      "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 129.38,
+      "stop": 128.08,
+      "meta": 131.98,
       "contra_cerebro": false,
       "perdidas": 1
     }
   ],
-  "precios": {},
+  "precios": {
+    "WMT": 129.38
+  },
   "eurusd": 1.0894,
   "eurusd_inicio": 1.1193,
   "memoria": {
@@ -156,6 +158,78 @@
       "media": -0.00299,
       "ganadores": 0.0,
       "n": 16
+    },
+    "GOOGL-ruptura-30": {
+      "fecha": "2026-11-30",
+      "media": -0.00346,
+      "ganadores": 0.5,
+      "n": 6
+    },
+    "GDX-ruptura-30": {
+      "fecha": "2026-11-30",
+      "media": 0.01413,
+      "ganadores": 0.6,
+      "n": 5
+    },
+    "EWZ-ruptura-30": {
+      "fecha": "2026-11-30",
+      "media": -0.00294,
+      "ganadores": 0.22222,
+      "n": 9
+    },
+    "MRK-ruptura-30": {
+      "fecha": "2026-11-30",
+      "media": -0.00114,
+      "ganadores": 0.33333,
+      "n": 9
+    },
+    "SMMT-ruptura-30": {
+      "fecha": "2026-11-30",
+      "media": 0.0081,
+      "ganadores": 0.42857,
+      "n": 7
+    },
+    "TGT-ruptura-30": {
+      "fecha": "2026-11-30",
+      "media": 0.00167,
+      "ganadores": 0.66667,
+      "n": 9
+    },
+    "NVDA-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.01059,
+      "ganadores": 0.31579,
+      "n": 19
+    },
+    "XLP-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.00281,
+      "ganadores": 0.1875,
+      "n": 16
+    },
+    "KRE-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.00541,
+      "ganadores": 0.23529,
+      "n": 17
+    },
+    "WMT-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.00028,
+      "ganadores": 0.52941,
+      "n": 17
+    },
+    "V-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.0064,
+      "ganadores": 0.125,
+      "n": 16
+    },
+    "MSTR-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.00751,
+      "ganadores": 0.36842,
+      "n": 19
     }
   },
   "noticias": {
@@ -295,7 +369,7 @@
       ]
     },
     "WMT": {
-      "hora": "2026-11-24T15:15:58.514067+00:00",
+      "hora": "2026-11-30T15:16:10.195610+00:00",
       "malos": 0,
       "titulares": []
     },
