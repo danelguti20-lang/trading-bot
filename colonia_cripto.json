@@ -48,27 +48,27 @@
       "entrada": 0.6980855
     }
   ],
-  "dia": "2026-11-29",
+  "dia": "2026-11-30",
   "memoria": {
     "BCH/USD-tendencia-48": {
-      "hora": "2026-11-29 22:00:00+00:00",
-      "n": 24,
-      "media": -0.01151,
-      "total": -0.24346,
-      "ganadores": 0.08333
+      "hora": "2026-11-29 23:00:00+00:00",
+      "n": 25,
+      "media": -0.01177,
+      "total": -0.25706,
+      "ganadores": 0.08
     },
     "DOGE/USD-tendencia-48": {
-      "hora": "2026-11-29 21:00:00+00:00",
-      "n": 24,
-      "media": -0.00982,
-      "total": -0.21146,
-      "ganadores": 0.04167
+      "hora": "2026-11-29 23:00:00+00:00",
+      "n": 25,
+      "media": -0.01016,
+      "total": -0.2259,
+      "ganadores": 0.04
     },
     "HYPE/USD-tendencia-48": {
-      "hora": "2026-11-29 22:00:00+00:00",
+      "hora": "2026-11-29 23:00:00+00:00",
       "n": 26,
-      "media": -0.0095,
-      "total": -0.22143,
+      "media": -0.00928,
+      "total": -0.21685,
       "ganadores": 0.11538
     },
     "ARB/USD-rebote-10": {
@@ -154,13 +154,6 @@
       "media": -0.00444,
       "total": -0.20567,
       "ganadores": 0.42
-    },
-    "CRV/USD-rebote-10": {
-      "hora": "2026-11-29 21:00:00+00:00",
-      "n": 51,
-      "media": -0.00615,
-      "total": -0.27897,
-      "ganadores": 0.54902
     },
     "UNI/USD-rebote-10": {
       "hora": "2026-11-29 22:00:00+00:00",
@@ -280,11 +273,74 @@
       "media": -0.00695,
       "total": -0.31597,
       "ganadores": 0.38
+    },
+    "FIL/USD-tendencia-48": {
+      "hora": "2026-11-29 23:00:00+00:00",
+      "n": 21,
+      "media": -0.01297,
+      "total": -0.24157,
+      "ganadores": 0.09524
+    },
+    "PAXG/USD-tendencia-48": {
+      "hora": "2026-11-29 23:00:00+00:00",
+      "n": 20,
+      "media": -0.00418,
+      "total": -0.08128,
+      "ganadores": 0.15
+    },
+    "YFI/USD-tendencia-48": {
+      "hora": "2026-11-29 23:00:00+00:00",
+      "n": 17,
+      "media": -0.00505,
+      "total": -0.08439,
+      "ganadores": 0.23529
+    },
+    "PEPE/USD-tendencia-48": {
+      "hora": "2026-11-29 23:00:00+00:00",
+      "n": 28,
+      "media": -0.01141,
+      "total": -0.27736,
+      "ganadores": 0.10714
+    },
+    "BAT/USD-tendencia-48": {
+      "hora": "2026-11-29 23:00:00+00:00",
+      "n": 21,
+      "media": -0.01113,
+      "total": -0.21224,
+      "ganadores": 0.2381
+    },
+    "SOL/USD-tendencia-48": {
+      "hora": "2026-11-29 23:00:00+00:00",
+      "n": 21,
+      "media": -0.00945,
+      "total": -0.18148,
+      "ganadores": 0.14286
+    },
+    "GRT/USD-tendencia-48": {
+      "hora": "2026-11-29 23:00:00+00:00",
+      "n": 26,
+      "media": -0.01397,
+      "total": -0.30761,
+      "ganadores": 0.03846
+    },
+    "BTC/USD-tendencia-48": {
+      "hora": "2026-11-29 23:00:00+00:00",
+      "n": 24,
+      "media": -0.00902,
+      "total": -0.19577,
+      "ganadores": 0.08333
+    },
+    "ETH/USD-tendencia-48": {
+      "hora": "2026-11-29 23:00:00+00:00",
+      "n": 24,
+      "media": -0.00753,
+      "total": -0.167,
+      "ganadores": 0.125
     }
   },
   "precios": {
-    "PAXG/USD": 3681.22,
-    "TRUMP/USD": 0.7016
+    "PAXG/USD": 3679.355,
+    "TRUMP/USD": 0.709155
   },
   "eurusd": 1.0957,
   "eurusd_inicio": 1.1193
