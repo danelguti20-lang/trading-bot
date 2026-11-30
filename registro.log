@@ -5313,3 +5313,12 @@
 2026-11-30 17:02 | [SKILL] 🕰️ EEM: entrada 59.76 stop 59.54 objetivo 60.20 | objetivo antes 26%, stop antes 59% | con comisión: simulación -0.54R, historia -0.73R (36 casos) -> ❌ no
 2026-11-30 17:02 | [SKILL] 🕰️ AMAT: entrada 335.64 stop 331.50 objetivo 343.92 | objetivo antes 19%, stop antes 53% | con comisión: simulación -0.19R, historia -0.27R (31 casos) -> ❌ no
 2026-11-30 17:02 | [SKILL] 🕰️ KLAC: entrada 146.66 stop 145.20 objetivo 149.58 | objetivo antes 29%, stop antes 58% | con comisión: simulación -0.14R, historia -0.17R (31 casos) -> ❌ no
+2026-11-30 17:15 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 11, 0 con su regla ganando en 30 días
+2026-11-30 17:15 | [DIARIO] 🎯 Bot D1 OBJETIVO: CRWD a 233.87 (entró a 228.72).
+2026-11-30 17:15 | [DIARIO] Bot D1 (ruptura 30) VENDE 30.9781 CRWD a 233.87 | vida 17,167$
+2026-11-30 17:15 | [DIARIO] Orden enviada: sell 30.9781 CRWD (id 85a667e7-702f-4bb7-84fc-7d9de324f42b)
+2026-11-30 17:16 | [SKILL] 🔎 Escáner 11:16: 40 roturas, 4 recientes para estudiar.
+2026-11-30 17:17 | [SKILL] 🕰️ MU: entrada 692.10 stop 680.80 objetivo 714.70 | objetivo antes 9%, stop antes 44% | con comisión: simulación -0.19R, historia -0.00R (29 casos) -> ❌ no
+2026-11-30 17:17 | [SKILL] 🕰️ SMH: entrada 451.23 stop 447.83 objetivo 458.03 | objetivo antes 23%, stop antes 58% | con comisión: simulación -0.30R, historia -0.50R (38 casos) -> ❌ no
+2026-11-30 17:17 | [SKILL] 🕰️ SOXL: entrada 40.37 stop 39.43 objetivo 42.25 | objetivo antes 29%, stop antes 61% | con comisión: simulación -0.07R, historia -0.29R (41 casos) -> ❌ no
+2026-11-30 17:17 | [SKILL] 🕰️ XLK: entrada 162.62 stop 161.68 objetivo 164.50 | objetivo antes 19%, stop antes 57% | con comisión: simulación -0.42R, historia -0.49R (38 casos) -> ❌ no
