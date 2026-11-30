@@ -5336,3 +5336,11 @@
 2026-11-30 18:01 | [ACTIVA] 🧠 Bot A2 compra aunque el cerebro diría NO (noticias).
 2026-11-30 18:01 | [ACTIVA] Bot A2 (mañana 0.2) COMPRA 69.5963 ANT a 100.97 | vida 16,862$
 2026-11-30 18:01 | [ACTIVA] Orden enviada: buy 69.5963 ANT (id e14b298c-26ab-4242-a68d-37df3aaa9088)
+2026-11-30 18:15 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 14, 0 con su regla ganando en 30 días
+2026-11-30 18:15 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 165 valores: señal en 51, 9 con su regla ganando las últimas sesiones (SOXL +1.55%/día, NVDA +0.29%/día, MU +0.23%/día, DELL -0.05%/día)
+2026-11-30 18:15 | [DIARIO] 🕰️ Bot D2 SOXL: stop 40.50 objetivo 41.73 | con comisión: simulación -0.24R, historia -0.25R (41 casos) -> ❌ no
+2026-11-30 18:15 | [DIARIO] 🕰️ Bot D2 NVDA: stop 150.33 objetivo 154.90 | con comisión: simulación -0.42R, historia -0.58R (28 casos) -> ❌ no
+2026-11-30 18:15 | [DIARIO] Bot D3 (rebote 10) VENDE 51.2053 WMT a 129.00 | vida 15,931$
+2026-11-30 18:15 | [DIARIO] Orden enviada: sell 51.2053 WMT (id 5ee855f1-e05d-4845-b356-0bd48ac444b0)
+2026-11-30 18:16 | [ACTIVA] Bot A3 (rebote 20) VENDE 17.1775 AAPL a 353.88 | vida 14,647$
+2026-11-30 18:16 | [ACTIVA] Orden enviada: sell 17.1775 AAPL (id 6a37b397-bba5-4efa-a083-7dacaffa1dcc)
