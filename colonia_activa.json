@@ -5,11 +5,11 @@
     {
       "id": 1,
       "padre": null,
-      "activo": "NFLX",
+      "activo": null,
       "estrategia": "ruptura",
       "p": 30,
-      "efectivo": 7669.077027437634,
-      "acciones": 148.858332,
+      "efectivo": 16834.041889596476,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -18,9 +18,9 @@
       "hoy": "2026-11-30",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 60.7,
-      "stop": 60.26,
-      "meta": 61.58,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
       "perdidas": 0
     },
@@ -276,15 +276,14 @@
     }
   },
   "precios": {
-    "NFLX": 61.49,
-    "ANT": 101.55,
-    "XLE": 62.42
+    "ANT": 102.145,
+    "XLE": 62.39
   },
   "cerebro": {
     "a_favor": {
-      "n": 75,
-      "ganadas": 28,
-      "suma": -0.196373
+      "n": 76,
+      "ganadas": 29,
+      "suma": -0.183082
     },
     "en_contra": {
       "n": 23,
