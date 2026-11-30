@@ -27,11 +27,11 @@
     {
       "id": 2,
       "padre": null,
-      "activo": "ANT",
+      "activo": null,
       "estrategia": "mañana",
       "p": 0.2,
-      "efectivo": 9835.148430463256,
-      "acciones": 69.596342,
+      "efectivo": 17052.71989722024,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -40,20 +40,20 @@
       "hoy": "2026-11-30",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 100.97,
-      "stop": 99.96,
-      "meta": 102.99,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": true,
       "perdidas": 0
     },
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "GOOGL",
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 14622.475012110704,
-      "acciones": 0.0,
+      "efectivo": 8532.63530192147,
+      "acciones": 20.835851,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,9 +62,9 @@
       "hoy": "2026-11-30",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 291.985,
+      "stop": 289.06,
+      "meta": 297.84,
       "contra_cerebro": false,
       "perdidas": 2
     }
@@ -227,7 +227,7 @@
       "titulares": []
     },
     "GOOGL": {
-      "hora": "2026-11-20T17:01:26.038543+00:00",
+      "hora": "2026-11-30T20:16:35.240682+00:00",
       "malos": 0,
       "titulares": []
     },
@@ -281,8 +281,8 @@
     }
   },
   "precios": {
-    "SPY": 733.59,
-    "ANT": 102.27
+    "SPY": 733.1,
+    "GOOGL": 291.985
   },
   "cerebro": {
     "a_favor": {
@@ -291,9 +291,9 @@
       "suma": -0.187574
     },
     "en_contra": {
-      "n": 23,
-      "ganadas": 7,
-      "suma": -0.074005
+      "n": 24,
+      "ganadas": 8,
+      "suma": -0.047934
     }
   }
 }
