@@ -5,11 +5,11 @@
     {
       "id": 1,
       "padre": null,
-      "activo": "SPY",
+      "activo": null,
       "estrategia": "ruptura",
       "p": 30,
-      "efectivo": 841.7020686089472,
-      "acciones": 21.780703,
+      "efectivo": 16828.199869437816,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -18,20 +18,20 @@
       "hoy": "2026-11-30",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 733.51,
-      "stop": 732.01,
-      "meta": 736.51,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
-      "perdidas": 0
+      "perdidas": 1
     },
     {
       "id": 2,
       "padre": null,
-      "activo": "NVDA",
+      "activo": null,
       "estrategia": "mañana",
       "p": 0.2,
-      "efectivo": 9967.025882621037,
-      "acciones": 47.09031,
+      "efectivo": 17085.13545391494,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -40,20 +40,20 @@
       "hoy": "2026-11-30",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 150.32,
-      "stop": 148.81,
-      "meta": 153.34,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
       "perdidas": 0
     },
     {
       "id": 3,
       "padre": null,
-      "activo": "GOOGL",
+      "activo": null,
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 8532.63530192147,
-      "acciones": 20.835851,
+      "efectivo": 14624.773935730791,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,11 +62,11 @@
       "hoy": "2026-11-30",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 291.985,
-      "stop": 289.06,
-      "meta": 297.84,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
-      "perdidas": 2
+      "perdidas": 0
     }
   ],
   "eurusd": 1.0894,
@@ -280,16 +280,12 @@
       "titulares": []
     }
   },
-  "precios": {
-    "SPY": 733.78,
-    "NVDA": 150.32,
-    "GOOGL": 292.06
-  },
+  "precios": {},
   "cerebro": {
     "a_favor": {
-      "n": 78,
-      "ganadas": 29,
-      "suma": -0.187574
+      "n": 81,
+      "ganadas": 31,
+      "suma": -0.182993
     },
     "en_contra": {
       "n": 24,
