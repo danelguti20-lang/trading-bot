@@ -273,8 +273,8 @@
     }
   },
   "precios": {
-    "NFLX": 60.905,
-    "AAPL": 355.085
+    "NFLX": 60.9,
+    "AAPL": 353.95
   },
   "cerebro": {
     "a_favor": {
