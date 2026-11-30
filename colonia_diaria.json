@@ -5,22 +5,22 @@
     {
       "id": 1,
       "padre": null,
-      "activo": null,
+      "activo": "CRWD",
       "estrategia": "ruptura",
       "p": 30,
-      "efectivo": 17022.082236006696,
-      "acciones": 0.0,
+      "efectivo": 9929.690929846536,
+      "acciones": 30.978078,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
       "nacido": "2026-11-09",
       "hijos": 0,
       "hoy": "2026-11-30",
-      "operado_hoy": false,
+      "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 228.72,
+      "stop": 226.43,
+      "meta": 233.3,
       "contra_cerebro": false,
       "perdidas": 2
     },
@@ -70,7 +70,8 @@
     }
   ],
   "precios": {
-    "WMT": 129.38
+    "CRWD": 228.72,
+    "WMT": 129.17
   },
   "eurusd": 1.0894,
   "eurusd_inicio": 1.1193,
@@ -230,6 +231,36 @@
       "media": -0.00751,
       "ganadores": 0.36842,
       "n": 19
+    },
+    "PANW-ruptura-30": {
+      "fecha": "2026-11-30",
+      "media": -0.00715,
+      "ganadores": 0.28571,
+      "n": 7
+    },
+    "SNOW-ruptura-30": {
+      "fecha": "2026-11-30",
+      "media": -0.00153,
+      "ganadores": 0.42857,
+      "n": 7
+    },
+    "CRWD-ruptura-30": {
+      "fecha": "2026-11-30",
+      "media": 0.00708,
+      "ganadores": 0.8,
+      "n": 5
+    },
+    "SPDN-ruptura-30": {
+      "fecha": "2026-11-30",
+      "media": 0.00689,
+      "ganadores": 0.7,
+      "n": 10
+    },
+    "CBIO-ruptura-30": {
+      "fecha": "2026-11-30",
+      "media": 0.0,
+      "ganadores": 0.0,
+      "n": 0
     }
   },
   "noticias": {
@@ -362,11 +393,9 @@
       "titulares": []
     },
     "CRWD": {
-      "hora": "2026-11-24T19:01:21.694918+00:00",
-      "malos": 1,
-      "titulares": [
-        "Don’t Panic, Buy These Instead: Jim Cramer’s Emergency 5-Stock Portfolio"
-      ]
+      "hora": "2026-11-30T15:31:09.012568+00:00",
+      "malos": 0,
+      "titulares": []
     },
     "WMT": {
       "hora": "2026-11-30T15:16:10.195610+00:00",

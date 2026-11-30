@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "AAPL",
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 14692.601328066767,
-      "acciones": 0.0,
+      "efectivo": 8573.947777447156,
+      "acciones": 17.177538,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,9 +62,9 @@
       "hoy": "2026-11-30",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 355.845,
+      "stop": 352.28,
+      "meta": 362.98,
       "contra_cerebro": false,
       "perdidas": 3
     }
@@ -262,7 +262,7 @@
       "titulares": []
     },
     "AAPL": {
-      "hora": "2026-11-24T17:01:21.157705+00:00",
+      "hora": "2026-11-30T15:31:28.253994+00:00",
       "malos": 0,
       "titulares": []
     },
@@ -273,7 +273,8 @@
     }
   },
   "precios": {
-    "NFLX": 60.9
+    "NFLX": 60.78,
+    "AAPL": 355.845
   },
   "cerebro": {
     "a_favor": {

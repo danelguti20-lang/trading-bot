@@ -5281,3 +5281,18 @@
 2026-11-30 16:17 | [SKILL] 🕰️ GOOGL: entrada 284.23 stop 281.06 objetivo 290.57 | objetivo antes 3%, stop antes 46% | con comisión: simulación -0.47R, historia -0.35R (31 casos) -> ❌ no
 2026-11-30 16:17 | [SKILL] 📰 MRK descartada por noticias: Summit Therapeutics stock soars on lung cancer drug trial results (earnings, regulatory)
 2026-11-30 16:17 | [SKILL] 🕰️ GDX: entrada 78.43 stop 77.88 objetivo 79.53 | objetivo antes 27%, stop antes 66% | con comisión: simulación -0.37R, historia -0.64R (33 casos) -> ❌ no
+2026-11-30 16:30 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 15, 0 con su regla ganando en 30 días
+2026-11-30 16:30 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 2, 0 con su regla ganando en 30 días
+2026-11-30 16:31 | [DIARIO] 🔎 Bot D1 (ruptura 30) investiga 164 valores: señal en 10, 6 con su regla ganando las últimas sesiones (SMMT +0.81%/día, CRWD +0.71%/día, SPDN +0.69%/día, NFLX +0.13%/día)
+2026-11-30 16:31 | [DIARIO] 📰 Bot D1 no compra SMMT: Summit Therapeutics stock soars on lung cancer drug trial results (earnings, regulatory)
+2026-11-30 16:31 | [DIARIO] 🕰️ Bot D1 CRWD: stop 226.43 objetivo 233.30 | con comisión: simulación -0.12R, historia -0.13R (31 casos) -> ✅ COMPRA
+2026-11-30 16:31 | [DIARIO] Bot D1 (ruptura 30) COMPRA 30.9781 CRWD a 228.72 | vida 17,015$
+2026-11-30 16:31 | [DIARIO] Orden enviada: buy 30.9781 CRWD (id 45918d81-e618-4062-bf6d-36b8c42bc097)
+2026-11-30 16:31 | [ACTIVA] 🔎 Bot A3 (rebote 20) investiga 164 valores: señal en 41, mira primero: AAPL, XLP, IWM, KRE
+2026-11-30 16:31 | [ACTIVA] 📋 Bot A3 AAPL: entra a 355.85, stop 352.28, objetivo 362.98 -> ✅ COMPRA
+2026-11-30 16:31 | [ACTIVA] Bot A3 (rebote 20) COMPRA 17.1775 AAPL a 355.85 | vida 14,686$
+2026-11-30 16:31 | [ACTIVA] Orden enviada: buy 17.1775 AAPL (id d5e4b932-015a-4b7e-9601-d1b964e6dc26)
+2026-11-30 16:32 | [SKILL] 🔎 Escáner 10:31: 28 roturas, 3 recientes para estudiar.
+2026-11-30 16:32 | [SKILL] 🕰️ SNOW: entrada 287.12 stop 283.74 objetivo 293.88 | objetivo antes 19%, stop antes 56% | con comisión: simulación -0.25R, historia -0.24R (32 casos) -> ❌ no
+2026-11-30 16:32 | [SKILL] 🕰️ PANW: entrada 394.92 stop 385.66 objetivo 413.44 | objetivo antes 3%, stop antes 22% | con comisión: simulación -0.04R, historia +0.03R (29 casos) -> ❌ no
+2026-11-30 16:32 | [SKILL]   trader-timemachine/timemachine.py sin respuesta: timemachine.py: only 19 full session(s) of SPDN before 2026-11-30 in the data; the time machine needs at least 20
