@@ -5373,3 +5373,8 @@
 2026-11-30 19:01 | [ACTIVA] 📋 Bot A3 XLE: entra a 62.41, stop 61.78, objetivo 63.66 -> ✅ COMPRA
 2026-11-30 19:01 | [ACTIVA] Bot A3 (rebote 20) COMPRA 97.6903 XLE a 62.41 | vida 14,644$
 2026-11-30 19:01 | [ACTIVA] Orden enviada: buy 97.6903 XLE (id 2ff43f22-1625-427c-bcde-a4428ec5d7d0)
+2026-11-30 19:15 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 18, 0 con su regla ganando en 30 días
+2026-11-30 19:15 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 164 valores: señal en 51, 8 con su regla ganando las últimas sesiones (SOXL +1.55%/día, NVDA +0.29%/día, MU +0.23%/día, DELL -0.05%/día)
+2026-11-30 19:15 | [DIARIO] 🕰️ Bot D2 SOXL: stop 40.32 objetivo 41.55 | con comisión: simulación -0.16R, historia -0.25R (41 casos) -> ❌ no
+2026-11-30 19:15 | [DIARIO] 🕰️ Bot D2 NVDA: stop 149.84 objetivo 154.40 | con comisión: simulación -0.41R, historia -0.58R (28 casos) -> ❌ no
+2026-11-30 19:15 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 164 valores: señal en 4, 0 con su regla ganando las últimas sesiones

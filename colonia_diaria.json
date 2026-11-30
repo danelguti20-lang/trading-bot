@@ -414,6 +414,24 @@
       "media": -0.00283,
       "ganadores": 0.33333,
       "n": 15
+    },
+    "SNDK-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.01967,
+      "ganadores": 0.11111,
+      "n": 18
+    },
+    "CAT-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.0091,
+      "ganadores": 0.33333,
+      "n": 18
+    },
+    "USO-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.0055,
+      "ganadores": 0.42857,
+      "n": 14
     }
   },
   "noticias": {
