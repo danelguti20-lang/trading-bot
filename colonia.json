@@ -46,11 +46,11 @@
     }
   ],
   "precios": {
-    "PLTR": 172.03,
-    "ABBV": 291.79,
-    "XOM": 160.48
+    "PLTR": 168.4,
+    "ABBV": 290.915,
+    "XOM": 161.45
   },
-  "eurusd": 1.0957,
+  "eurusd": 1.0894,
   "eurusd_inicio": 1.1193,
   "noticias": {
     "DELL": {
