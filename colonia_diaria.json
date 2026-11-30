@@ -480,6 +480,54 @@
       "media": -0.00473,
       "ganadores": 0.23529,
       "n": 17
+    },
+    "SMH-mañana-0.3": {
+      "fecha": "2026-11-30",
+      "media": 0.0034,
+      "ganadores": 0.5,
+      "n": 6
+    },
+    "SPCX-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.00961,
+      "ganadores": 0.2,
+      "n": 15
+    },
+    "AMD-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.01351,
+      "ganadores": 0.25,
+      "n": 16
+    },
+    "SOXL-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.0412,
+      "ganadores": 0.23529,
+      "n": 17
+    },
+    "INTC-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.01125,
+      "ganadores": 0.17647,
+      "n": 17
+    },
+    "SMH-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.00719,
+      "ganadores": 0.38889,
+      "n": 18
+    },
+    "AMAT-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.01305,
+      "ganadores": 0.29412,
+      "n": 17
+    },
+    "MS-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.00519,
+      "ganadores": 0.41176,
+      "n": 17
     }
   },
   "noticias": {
