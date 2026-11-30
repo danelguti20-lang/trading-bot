@@ -5324,3 +5324,15 @@
 2026-11-30 17:17 | [SKILL] 🕰️ XLK: entrada 162.62 stop 161.68 objetivo 164.50 | objetivo antes 19%, stop antes 57% | con comisión: simulación -0.42R, historia -0.49R (38 casos) -> ❌ no
 2026-11-30 17:30 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 11, 0 con su regla ganando en 30 días
 2026-11-30 17:45 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 11, 0 con su regla ganando en 30 días
+2026-11-30 18:00 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 14, 0 con su regla ganando en 30 días
+2026-11-30 18:00 | [CRIPTO] 🔚 Bot C3 (rebote 10) VENDE 24437.992186 TRUMP/USD a 0.7176 (su señal se acabó): +3.88% | vida 35,914$
+2026-11-30 18:00 | [CRIPTO] Orden enviada: sell todo TRUMP/USD (24408.557208)
+2026-11-30 18:01 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 165 valores: señal en 50, 7 con su regla ganando las últimas sesiones (SOXL +1.55%/día, NVDA +0.29%/día, MU +0.23%/día, DELL -0.05%/día)
+2026-11-30 18:01 | [DIARIO] 🕰️ Bot D2 SOXL: stop 39.99 objetivo 41.21 | con comisión: simulación -0.17R, historia -0.26R (41 casos) -> ❌ no
+2026-11-30 18:01 | [DIARIO] 🕰️ Bot D2 NVDA: stop 149.83 objetivo 154.39 | con comisión: simulación -0.39R, historia -0.58R (28 casos) -> ❌ no
+2026-11-30 18:01 | [ACTIVA] 🔎 Bot A2 (mañana 0.2) investiga 165 valores: señal en 52, mira primero: ANT, NVDA, MU, GOOGL
+2026-11-30 18:01 | [ACTIVA] 📋 Bot A2 ANT: entra a 100.97, stop 99.96, objetivo 102.99 -> ✅ COMPRA
+2026-11-30 18:01 | [ACTIVA] 🧠 Noticias de pánico en ANT: The AI chip war has become a tale of two CEOs | Bitcoin closes its worst month since 2022 as Trump's token sinks
+2026-11-30 18:01 | [ACTIVA] 🧠 Bot A2 compra aunque el cerebro diría NO (noticias).
+2026-11-30 18:01 | [ACTIVA] Bot A2 (mañana 0.2) COMPRA 69.5963 ANT a 100.97 | vida 16,862$
+2026-11-30 18:01 | [ACTIVA] Orden enviada: buy 69.5963 ANT (id e14b298c-26ab-4242-a68d-37df3aaa9088)
