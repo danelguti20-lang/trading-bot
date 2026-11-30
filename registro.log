@@ -5403,3 +5403,17 @@
 2026-11-30 20:01 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 164 valores: señal en 21, 0 con su regla ganando las últimas sesiones
 2026-11-30 20:01 | [ACTIVA] Bot A3 (rebote 20) VENDE 97.6903 XLE a 62.41 | vida 14,638$
 2026-11-30 20:01 | [ACTIVA] Orden enviada: sell 97.6903 XLE (id 1d3b5625-d5e5-4743-ad16-28d5df416a46)
+2026-11-30 20:15 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 15, 0 con su regla ganando en 30 días
+2026-11-30 20:15 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 1, 0 con su regla ganando en 30 días
+2026-11-30 20:16 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 164 valores: señal en 57, 7 con su regla ganando las últimas sesiones (SOXL +1.55%/día, NVDA +0.29%/día, MU +0.23%/día, QQQ -0.06%/día)
+2026-11-30 20:16 | [DIARIO] 🕰️ Bot D2 SOXL: stop 40.07 objetivo 41.29 | con comisión: simulación -0.36R, historia -0.26R (41 casos) -> ❌ no
+2026-11-30 20:16 | [DIARIO] 📰 Bot D2 no compra NVDA: Trump's Nvidia Connections Run Deeper Than Stock Holdings. Report Shows Financia (legal, people)
+2026-11-30 20:16 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 164 valores: señal en 7, 2 con su regla ganando las últimas sesiones (ANT +0.95%/día, HD +0.12%/día)
+2026-11-30 20:16 | [SKILL]   trader-timemachine/timemachine.py sin respuesta: timemachine.py: only 4 full session(s) of ANT before 2026-11-30 in the data; the time machine needs at least 20
+2026-11-30 20:16 | [DIARIO] 🕰️ Bot D3 HD: stop 355.78 objetivo 366.58 | con comisión: simulación -0.22R, historia -0.06R (33 casos) -> ✅ COMPRA
+2026-11-30 20:16 | [DIARIO] Bot D3 (rebote 10) COMPRA 18.4418 HD a 359.38 | vida 15,923$
+2026-11-30 20:16 | [DIARIO] Orden enviada: buy 18.4418 HD (id 438ea70f-472e-40e0-a915-0e28abbcd405)
+2026-11-30 20:16 | [ACTIVA] 🔎 Bot A3 (rebote 20) investiga 164 valores: señal en 23, mira primero: KRE, IBIT, CRWD, BAC
+2026-11-30 20:16 | [ACTIVA] 📋 Bot A3 KRE: entra a 69.79, stop 69.09, objetivo 71.19 -> ✅ COMPRA
+2026-11-30 20:16 | [ACTIVA] Bot A3 (rebote 20) COMPRA 87.1753 KRE a 69.79 | vida 14,632$
+2026-11-30 20:16 | [ACTIVA] Orden enviada: buy 87.1753 KRE (id 652b9ff1-27c1-4b14-9b00-01f5b274f726)
