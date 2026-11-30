@@ -5386,3 +5386,12 @@
 2026-11-30 19:31 | [ACTIVA] 🎯 Bot A1 OBJETIVO: NFLX a 61.63 (entró a 60.70).
 2026-11-30 19:31 | [ACTIVA] Bot A1 (ruptura 30) VENDE 148.8583 NFLX a 61.63 | vida 16,834$
 2026-11-30 19:31 | [ACTIVA] Orden enviada: sell 148.8583 NFLX (id 2c0d2812-e265-44c9-838e-17f764face17)
+2026-11-30 19:45 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 18, 0 con su regla ganando en 30 días
+2026-11-30 19:45 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 164 valores: señal en 57, 7 con su regla ganando las últimas sesiones (SOXL +1.55%/día, NVDA +0.29%/día, MU +0.23%/día, QQQ -0.06%/día)
+2026-11-30 19:45 | [DIARIO] 🕰️ Bot D2 SOXL: stop 40.36 objetivo 41.59 | con comisión: simulación -0.32R, historia -0.25R (41 casos) -> ❌ no
+2026-11-30 19:45 | [DIARIO] 🕰️ Bot D2 NVDA: stop 149.67 objetivo 154.22 | con comisión: simulación -0.42R, historia -0.58R (28 casos) -> ❌ no
+2026-11-30 19:46 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 164 valores: señal en 7, 0 con su regla ganando las últimas sesiones
+2026-11-30 19:46 | [ACTIVA] 🔎 Bot A1 (ruptura 30) investiga 164 valores: señal en 39, mira primero: SPY, NVDA, MU, GOOGL
+2026-11-30 19:46 | [ACTIVA] 📋 Bot A1 SPY: entra a 733.51, stop 732.01, objetivo 736.51 -> ✅ COMPRA
+2026-11-30 19:46 | [ACTIVA] Bot A1 (ruptura 30) COMPRA 21.7807 SPY a 733.51 | vida 16,818$
+2026-11-30 19:46 | [ACTIVA] Orden enviada: buy 21.7807 SPY (id 4d1a2956-6f33-4847-b83a-29d5a3bedcf7)

@@ -456,6 +456,30 @@
       "media": -0.00649,
       "ganadores": 0.35714,
       "n": 14
+    },
+    "AMZN-mañana-0.3": {
+      "fecha": "2026-11-30",
+      "media": -0.0037,
+      "ganadores": 0.3,
+      "n": 10
+    },
+    "MSFT-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.00771,
+      "ganadores": 0.375,
+      "n": 16
+    },
+    "MRK-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.0066,
+      "ganadores": 0.26667,
+      "n": 15
+    },
+    "CVX-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.00473,
+      "ganadores": 0.23529,
+      "n": 17
     }
   },
   "noticias": {
