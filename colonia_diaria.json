@@ -390,6 +390,30 @@
       "media": -0.00347,
       "ganadores": 0.46667,
       "n": 15
+    },
+    "SPY-mañana-0.3": {
+      "fecha": "2026-11-30",
+      "media": -0.0018,
+      "ganadores": 0.125,
+      "n": 8
+    },
+    "META-mañana-0.3": {
+      "fecha": "2026-11-30",
+      "media": -0.00087,
+      "ganadores": 0.22222,
+      "n": 9
+    },
+    "SOXS-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.01162,
+      "ganadores": 0.46667,
+      "n": 15
+    },
+    "SPDN-rebote-10": {
+      "fecha": "2026-11-30",
+      "media": -0.00283,
+      "ganadores": 0.33333,
+      "n": 15
     }
   },
   "noticias": {

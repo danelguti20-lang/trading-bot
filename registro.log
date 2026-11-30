@@ -5364,3 +5364,12 @@
 2026-11-30 18:45 | [DIARIO] Orden enviada: sell 38.4883 PG (id 7ebf9ce2-ee80-49f5-86ad-b83b2ffe5781)
 2026-11-30 18:46 | [ACTIVA] Bot A3 (rebote 20) VENDE 33.3728 XLV a 182.66 | vida 14,650$
 2026-11-30 18:46 | [ACTIVA] Orden enviada: sell 33.3728 XLV (id 4827b197-41f4-4300-b1a5-857e16920bf2)
+2026-11-30 19:01 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 18, 0 con su regla ganando en 30 días
+2026-11-30 19:01 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 164 valores: señal en 59, 9 con su regla ganando las últimas sesiones (SOXL +1.55%/día, NVDA +0.29%/día, MU +0.23%/día, QQQ -0.06%/día)
+2026-11-30 19:01 | [DIARIO] 🕰️ Bot D2 SOXL: stop 40.86 objetivo 42.12 | con comisión: simulación -0.21R, historia -0.32R (41 casos) -> ❌ no
+2026-11-30 19:01 | [DIARIO] 🕰️ Bot D2 NVDA: stop 149.92 objetivo 154.48 | con comisión: simulación -0.35R, historia -0.58R (28 casos) -> ❌ no
+2026-11-30 19:01 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 164 valores: señal en 2, 0 con su regla ganando las últimas sesiones
+2026-11-30 19:01 | [ACTIVA] 🔎 Bot A3 (rebote 20) investiga 164 valores: señal en 6, mira primero: XLE, IBIT, EWZ, SOXS
+2026-11-30 19:01 | [ACTIVA] 📋 Bot A3 XLE: entra a 62.41, stop 61.78, objetivo 63.66 -> ✅ COMPRA
+2026-11-30 19:01 | [ACTIVA] Bot A3 (rebote 20) COMPRA 97.6903 XLE a 62.41 | vida 14,644$
+2026-11-30 19:01 | [ACTIVA] Orden enviada: buy 97.6903 XLE (id 2ff43f22-1625-427c-bcde-a4428ec5d7d0)
