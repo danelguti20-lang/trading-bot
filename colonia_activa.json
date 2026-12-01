@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": "SNDK",
+      "activo": null,
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 8557.948757526901,
-      "acciones": 65.858038,
+      "efectivo": 14671.358119595941,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,11 +62,11 @@
       "hoy": "2026-12-01",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 91.605,
-      "stop": 90.68,
-      "meta": 93.45,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
-      "perdidas": 3
+      "perdidas": 0
     }
   ],
   "eurusd": 1.0907,
@@ -287,15 +287,14 @@
     }
   },
   "precios": {
-    "AMZN": 260.415,
-    "ANT": 111.48,
-    "SNDK": 91.605
+    "AMZN": 260.725,
+    "ANT": 112.07
   },
   "cerebro": {
     "a_favor": {
-      "n": 88,
-      "ganadas": 34,
-      "suma": -0.135336
+      "n": 89,
+      "ganadas": 35,
+      "suma": -0.12301
     },
     "en_contra": {
       "n": 24,

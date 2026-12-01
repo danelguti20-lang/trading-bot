@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "HD",
       "estrategia": "rebote",
       "p": 10,
-      "efectivo": 15841.852850416286,
-      "acciones": 0.0,
+      "efectivo": 9243.891154730925,
+      "acciones": 18.494824,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -62,15 +62,15 @@
       "hoy": "2026-12-01",
       "operado_hoy": true,
       "descansa": true,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 356.39,
+      "stop": 352.82,
+      "meta": 363.53,
       "contra_cerebro": true,
       "perdidas": 1
     }
   ],
   "precios": {
-    "HD": 356.67
+    "HD": 356.39
   },
   "eurusd": 1.0907,
   "eurusd_inicio": 1.1193,
@@ -536,6 +536,48 @@
       "media": -0.00729,
       "ganadores": 0.33333,
       "n": 9
+    },
+    "MA-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00485,
+      "ganadores": 0.05556,
+      "n": 18
+    },
+    "HOOD-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.01001,
+      "ganadores": 0.29412,
+      "n": 17
+    },
+    "MS-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00576,
+      "ganadores": 0.35294,
+      "n": 17
+    },
+    "HD-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": 0.00114,
+      "ganadores": 0.5,
+      "n": 14
+    },
+    "XLF-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.0052,
+      "ganadores": 0.13333,
+      "n": 15
+    },
+    "TXN-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00625,
+      "ganadores": 0.4375,
+      "n": 16
+    },
+    "JPM-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00695,
+      "ganadores": 0.0625,
+      "n": 16
     }
   },
   "noticias": {
@@ -678,7 +720,7 @@
       "titulares": []
     },
     "HD": {
-      "hora": "2026-12-01T15:31:10.537884+00:00",
+      "hora": "2026-12-01T20:30:56.455265+00:00",
       "malos": 0,
       "titulares": []
     },

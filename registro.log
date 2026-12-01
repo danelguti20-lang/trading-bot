@@ -5765,3 +5765,15 @@
 2026-12-01 21:16 | [ACTIVA] 📋 Bot A3 SNDK: entra a 91.61, stop 90.68, objetivo 93.45 -> ✅ COMPRA
 2026-12-01 21:16 | [ACTIVA] Bot A3 (rebote 20) COMPRA 65.8580 SNDK a 91.61 | vida 14,591$
 2026-12-01 21:16 | [ACTIVA] Orden enviada: buy 65.8580 SNDK (id 805e4cf7-fdd7-4ad1-870f-af9aebf7e10d)
+2026-12-01 21:30 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 28, 0 con su regla ganando en 30 días
+2026-12-01 21:30 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 1, 0 con su regla ganando en 30 días
+2026-12-01 21:30 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 161 valores: señal en 65, 6 con su regla ganando las últimas sesiones (SMH +0.11%/día, META +0.02%/día, MU -0.01%/día, TSLA -0.07%/día)
+2026-12-01 21:30 | [DIARIO] 🕰️ Bot D2 SMH: stop 463.09 objetivo 477.13 | con comisión: simulación -0.19R, historia -0.31R (38 casos) -> ❌ no
+2026-12-01 21:30 | [DIARIO] 🕰️ Bot D2 META: stop 643.37 objetivo 662.87 | con comisión: simulación -0.25R, historia -0.42R (29 casos) -> ❌ no
+2026-12-01 21:30 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 161 valores: señal en 17, 1 con su regla ganando las últimas sesiones (HD +0.11%/día)
+2026-12-01 21:30 | [DIARIO] 🕰️ Bot D3 HD: stop 352.82 objetivo 363.53 | con comisión: simulación -0.20R, historia -0.08R (32 casos) -> ✅ COMPRA
+2026-12-01 21:30 | [DIARIO] 🧠 Bot D3 compra aunque el cerebro diría NO (descanso).
+2026-12-01 21:30 | [DIARIO] Bot D3 (rebote 10) COMPRA 18.4948 HD a 356.39 | vida 15,835$
+2026-12-01 21:30 | [DIARIO] Orden enviada: buy 18.4948 HD (id cd461dd0-3634-4948-9db5-e2eb006208a5)
+2026-12-01 21:31 | [ACTIVA] Bot A3 (rebote 20) VENDE 65.8580 SNDK a 92.92 | vida 14,671$
+2026-12-01 21:31 | [ACTIVA] Orden enviada: sell 65.8580 SNDK (id 65974c09-df49-4d45-a754-25aa47e63de4)
