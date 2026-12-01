@@ -5,22 +5,22 @@
     {
       "id": 1,
       "padre": null,
-      "activo": null,
+      "activo": "HD",
       "estrategia": "ruptura",
       "p": 30,
-      "efectivo": 17167.28918860468,
-      "acciones": 0.0,
+      "efectivo": 7515.2361694761585,
+      "acciones": 27.053506,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
       "nacido": "2026-11-09",
       "hijos": 0,
       "hoy": "2026-12-01",
-      "operado_hoy": false,
+      "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 356.42,
+      "stop": 353.96,
+      "meta": 361.34,
       "contra_cerebro": false,
       "perdidas": 0
     },
@@ -70,7 +70,8 @@
     }
   ],
   "precios": {
-    "WMT": 127.68
+    "HD": 356.42,
+    "WMT": 127.47
   },
   "eurusd": 1.0907,
   "eurusd_inicio": 1.1193,
@@ -140,6 +141,36 @@
       "media": -0.0098,
       "ganadores": 0.25,
       "n": 8
+    },
+    "XLC-ruptura-30": {
+      "fecha": "2026-12-01",
+      "media": -0.00205,
+      "ganadores": 0.38462,
+      "n": 13
+    },
+    "DELL-ruptura-30": {
+      "fecha": "2026-12-01",
+      "media": 0.01284,
+      "ganadores": 0.75,
+      "n": 4
+    },
+    "HD-ruptura-30": {
+      "fecha": "2026-12-01",
+      "media": 0.00014,
+      "ganadores": 0.57143,
+      "n": 14
+    },
+    "IBM-ruptura-30": {
+      "fecha": "2026-12-01",
+      "media": -0.00313,
+      "ganadores": 0.2,
+      "n": 10
+    },
+    "PYPL-ruptura-30": {
+      "fecha": "2026-12-01",
+      "media": -0.00333,
+      "ganadores": 0.30769,
+      "n": 13
     }
   },
   "noticias": {
@@ -282,7 +313,7 @@
       "titulares": []
     },
     "HD": {
-      "hora": "2026-11-30T19:16:10.534818+00:00",
+      "hora": "2026-12-01T15:31:10.537884+00:00",
       "malos": 0,
       "titulares": []
     },

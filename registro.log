@@ -5577,3 +5577,14 @@
 2026-12-01 16:17 | [SKILL]   trader-timemachine/timemachine.py sin respuesta: timemachine.py: only 0 full session(s) of JEM before 2026-12-01 in the data; the time machine needs at least 20
 2026-12-01 16:17 | [SKILL] 📰 MU descartada por noticias: NLST Stock Rises Overnight: Netlist’s Nasdaq Return Sparks Bullish Turn Among Retail Trade (regulatory)
 2026-12-01 16:17 | [SKILL] 🕰️ NOW: entrada 91.04 stop 90.14 objetivo 92.84 | objetivo antes 20%, stop antes 66% | con comisión: simulación -0.40R, historia -0.42R (28 casos) -> ❌ no
+2026-12-01 16:30 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 31, 0 con su regla ganando en 30 días
+2026-12-01 16:30 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 1, 0 con su regla ganando en 30 días
+2026-12-01 16:31 | [DIARIO] 🔎 Bot D1 (ruptura 30) investiga 160 valores: señal en 9, 3 con su regla ganando las últimas sesiones (DELL +1.28%/día, HD +0.01%/día, BA -0.16%/día)
+2026-12-01 16:31 | [DIARIO] 🕰️ Bot D1 DELL: stop 341.25 objetivo 351.60 | con comisión: simulación -0.36R, historia -0.37R (26 casos) -> ❌ no
+2026-12-01 16:31 | [DIARIO] 🕰️ Bot D1 HD: stop 353.96 objetivo 361.34 | con comisión: simulación -0.15R, historia -0.12R (32 casos) -> ✅ COMPRA
+2026-12-01 16:31 | [DIARIO] Bot D1 (ruptura 30) COMPRA 27.0535 HD a 356.42 | vida 17,158$
+2026-12-01 16:31 | [DIARIO] Orden enviada: buy 27.0535 HD (id 9f0bc64f-6e97-40a3-906f-d59f29166b64)
+2026-12-01 16:32 | [SKILL] 🔎 Escáner 10:31: 66 roturas, 3 recientes para estudiar.
+2026-12-01 16:32 | [SKILL] 🕰️ IBM: entrada 246.23 stop 244.89 objetivo 248.91 | objetivo antes 32%, stop antes 60% | con comisión: simulación -0.30R, historia -0.27R (33 casos) -> ❌ no
+2026-12-01 16:32 | [SKILL] 🕰️ DELL: entrada 341.73 stop 337.39 objetivo 350.41 | objetivo antes 22%, stop antes 67% | con comisión: simulación -0.34R, historia -0.32R (26 casos) -> ❌ no
+2026-12-01 16:32 | [SKILL] 🕰️ SPDN: entrada 8.85 stop 8.82 objetivo 8.91 | objetivo antes 52%, stop antes 47% | con comisión: simulación -0.01R, historia +0.34R (14 casos) -> ❌ no
