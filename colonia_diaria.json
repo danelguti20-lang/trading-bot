@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": "INDA",
+      "activo": null,
       "estrategia": "rebote",
       "p": 10,
-      "efectivo": 9302.171718825237,
-      "acciones": 123.71213,
+      "efectivo": 15841.852850416286,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -62,16 +62,15 @@
       "hoy": "2026-12-01",
       "operado_hoy": true,
       "descansa": true,
-      "entrada": 52.925,
-      "stop": 52.39,
-      "meta": 53.99,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": true,
-      "perdidas": 0
+      "perdidas": 1
     }
   ],
   "precios": {
-    "HD": 357.05,
-    "INDA": 52.9
+    "HD": 357.33
   },
   "eurusd": 1.0907,
   "eurusd_inicio": 1.1193,
@@ -716,9 +715,9 @@
       "suma": -0.02801
     },
     "en_contra": {
-      "n": 4,
+      "n": 5,
       "ganadas": 2,
-      "suma": -0.016704
+      "suma": -0.018893
     }
   }
 }
