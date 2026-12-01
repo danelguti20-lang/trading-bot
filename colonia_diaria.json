@@ -70,7 +70,7 @@
     }
   ],
   "precios": {
-    "HD": 357.03
+    "HD": 357.66
   },
   "eurusd": 1.0907,
   "eurusd_inicio": 1.1193,
@@ -188,6 +188,18 @@
       "media": -0.00227,
       "ganadores": 0.25,
       "n": 16
+    },
+    "LMT-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00477,
+      "ganadores": 0.21429,
+      "n": 14
+    },
+    "ABBV-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00381,
+      "ganadores": 0.41176,
+      "n": 17
     }
   },
   "noticias": {
