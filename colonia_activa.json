@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "SPCX",
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 14653.30084020566,
-      "acciones": 0.0,
+      "efectivo": 8559.98459919366,
+      "acciones": 43.951112,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,9 +62,9 @@
       "hoy": "2026-12-01",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 138.5,
+      "stop": 137.11,
+      "meta": 141.28,
       "contra_cerebro": false,
       "perdidas": 1
     }
@@ -119,12 +119,9 @@
       "titulares": []
     },
     "SPCX": {
-      "hora": "2026-11-24T19:31:34.851041+00:00",
-      "malos": 2,
-      "titulares": [
-        "Anthropic tumbles below $83 IPO price as AI concerns mount: ‘Trying to find its footing’",
-        "Anthropic Stock Sinks Below IPO Price. What History Says Happens Next."
-      ]
+      "hora": "2026-12-01T17:31:39.386344+00:00",
+      "malos": 0,
+      "titulares": []
     },
     "TLT": {
       "hora": "2026-12-01T16:01:50.514995+00:00",
@@ -283,8 +280,9 @@
     }
   },
   "precios": {
-    "DDOG": 173.97,
-    "ANT": 109.86
+    "DDOG": 175.47,
+    "ANT": 111.165,
+    "SPCX": 138.5
   },
   "cerebro": {
     "a_favor": {
