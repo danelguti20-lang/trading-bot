@@ -70,9 +70,9 @@
     }
   ],
   "precios": {
-    "WMT": 128.64
+    "WMT": 128.07
   },
-  "eurusd": 1.0894,
+  "eurusd": 1.0907,
   "eurusd_inicio": 1.1193,
   "memoria": {
     "TLT-rebote-10": {
@@ -110,6 +110,18 @@
       "media": -0.00105,
       "ganadores": 0.44444,
       "n": 18
+    },
+    "DDOG-ruptura-30": {
+      "fecha": "2026-12-01",
+      "media": -0.00524,
+      "ganadores": 0.28571,
+      "n": 7
+    },
+    "USO-ruptura-30": {
+      "fecha": "2026-12-01",
+      "media": -0.00399,
+      "ganadores": 0.33333,
+      "n": 12
     }
   },
   "noticias": {

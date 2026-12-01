@@ -40,30 +40,12 @@
   "trades_hoy": 0,
   "resultado_hoy": 0.0,
   "vistos_hoy": {
-    "2026-11-30": [
-      "COP",
-      "RETO",
-      "T",
-      "CBIO",
-      "GLD",
-      "GOOGL",
-      "MRK",
-      "GDX",
-      "SNOW",
-      "PANW",
-      "SPDN",
-      "AMZN",
-      "MSFT",
-      "XLC",
-      "BA",
-      "DDOG",
-      "EEM",
+    "2026-12-01": [
+      "ABTC",
       "AMAT",
-      "KLAC",
-      "MU",
-      "SMH",
-      "SOXL",
-      "XLK"
+      "CRM",
+      "GDX",
+      "LRCX"
     ]
   }
 }

@@ -5554,3 +5554,16 @@
 2026-12-01 15:46 | [ACTIVA] 📋 Bot A3 AMZN: entra a 255.26, stop 252.70, objetivo 260.38 -> ✅ COMPRA
 2026-12-01 15:46 | [ACTIVA] Bot A3 (rebote 20) COMPRA 23.8148 AMZN a 255.26 | vida 14,619$
 2026-12-01 15:46 | [ACTIVA] Orden enviada: buy 23.8148 AMZN (id 87c1481c-96b1-4bde-a9d4-b861f552544b)
+2026-12-01 16:00 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 31, 0 con su regla ganando en 30 días
+2026-12-01 16:00 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 1, 0 con su regla ganando en 30 días
+2026-12-01 16:01 | [DIARIO] 🔎 Bot D1 (ruptura 30) investiga 162 valores: señal en 2, 0 con su regla ganando las últimas sesiones
+2026-12-01 16:01 | [ACTIVA] 🔎 Bot A1 (ruptura 30) investiga 161 valores: señal en 2, mira primero: DDOG, USO
+2026-12-01 16:01 | [ACTIVA] 📋 Bot A1 DDOG: entra a 174.35, stop 172.66, objetivo 177.73 -> ✅ COMPRA
+2026-12-01 16:01 | [ACTIVA] Bot A1 (ruptura 30) COMPRA 41.2719 DDOG a 174.35 | vida 16,821$
+2026-12-01 16:01 | [ACTIVA] Orden enviada: buy 41.2719 DDOG (id 6a4a7a58-e2fb-4cc7-92c1-074c362a8db5)
+2026-12-01 16:02 | [SKILL] 🔎 Escáner 10:01: 58 roturas, 55 recientes para estudiar.
+2026-12-01 16:02 | [SKILL] 🕰️ ABTC: entrada 5.52 stop 5.10 objetivo 6.36 | objetivo antes 0%, stop antes 12% | con comisión: simulación -0.19R, historia +0.17R (20 casos) -> ❌ no
+2026-12-01 16:02 | [SKILL] 🕰️ AMAT: entrada 340.70 stop 336.35 objetivo 349.40 | objetivo antes 20%, stop antes 63% | con comisión: simulación -0.31R, historia -0.28R (31 casos) -> ❌ no
+2026-12-01 16:02 | [SKILL] 🕰️ CRM: entrada 194.21 stop 192.13 objetivo 198.37 | objetivo antes 12%, stop antes 58% | con comisión: simulación -0.40R, historia -0.57R (27 casos) -> ❌ no
+2026-12-01 16:02 | [SKILL] 🕰️ GDX: entrada 79.06 stop 78.55 objetivo 80.08 | objetivo antes 27%, stop antes 69% | con comisión: simulación -0.44R, historia -0.61R (33 casos) -> ❌ no
+2026-12-01 16:02 | [SKILL] 🕰️ LRCX: entrada 203.99 stop 201.17 objetivo 209.63 | objetivo antes 18%, stop antes 65% | con comisión: simulación -0.34R, historia -0.03R (29 casos) -> ❌ no
