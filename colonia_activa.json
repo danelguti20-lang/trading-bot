@@ -5,11 +5,11 @@
     {
       "id": 1,
       "padre": null,
-      "activo": "AMZN",
+      "activo": null,
       "estrategia": "ruptura",
       "p": 30,
-      "efectivo": 10025.233893618428,
-      "acciones": 27.518797,
+      "efectivo": 17202.38189407564,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -18,20 +18,20 @@
       "hoy": "2026-12-01",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 259.06,
-      "stop": 256.46,
-      "meta": 264.26,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
       "perdidas": 0
     },
     {
       "id": 2,
       "padre": null,
-      "activo": "ANT",
+      "activo": null,
       "estrategia": "mañana",
       "p": 0.2,
-      "efectivo": 10026.026538205162,
-      "acciones": 63.791456,
+      "efectivo": 17179.456883269162,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -40,11 +40,11 @@
       "hoy": "2026-12-01",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 111.2,
-      "stop": 110.08,
-      "meta": 113.44,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
-      "perdidas": 1
+      "perdidas": 0
     },
     {
       "id": 3,
@@ -286,15 +286,12 @@
       ]
     }
   },
-  "precios": {
-    "AMZN": 260.725,
-    "ANT": 112.07
-  },
+  "precios": {},
   "cerebro": {
     "a_favor": {
-      "n": 89,
-      "ganadas": 35,
-      "suma": -0.12301
+      "n": 91,
+      "ganadas": 37,
+      "suma": -0.109843
     },
     "en_contra": {
       "n": 24,

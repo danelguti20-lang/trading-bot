@@ -5,11 +5,11 @@
     {
       "id": 1,
       "padre": null,
-      "activo": "HD",
+      "activo": null,
       "estrategia": "ruptura",
       "p": 30,
-      "efectivo": 7515.2361694761585,
-      "acciones": 27.053506,
+      "efectivo": 17138.950505802146,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -18,11 +18,11 @@
       "hoy": "2026-12-01",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 356.42,
-      "stop": 353.96,
-      "meta": 361.34,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
-      "perdidas": 0
+      "perdidas": 1
     },
     {
       "id": 2,
@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": "HD",
+      "activo": null,
       "estrategia": "rebote",
       "p": 10,
-      "efectivo": 9243.891154730925,
-      "acciones": 18.494824,
+      "efectivo": 15823.034829366887,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -62,16 +62,14 @@
       "hoy": "2026-12-01",
       "operado_hoy": true,
       "descansa": true,
-      "entrada": 356.39,
-      "stop": 352.82,
-      "meta": 363.53,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": true,
-      "perdidas": 1
+      "perdidas": 2
     }
   ],
-  "precios": {
-    "HD": 356.39
-  },
+  "precios": {},
   "eurusd": 1.0907,
   "eurusd_inicio": 1.1193,
   "memoria": {
@@ -776,14 +774,14 @@
   },
   "cerebro": {
     "a_favor": {
-      "n": 54,
+      "n": 55,
       "ganadas": 27,
-      "suma": -0.02801
+      "suma": -0.030948
     },
     "en_contra": {
-      "n": 5,
+      "n": 6,
       "ganadas": 2,
-      "suma": -0.018893
+      "suma": -0.021747
     }
   }
 }
