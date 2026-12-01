@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": "SPCX",
+      "activo": null,
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 8559.98459919366,
-      "acciones": 43.951112,
+      "efectivo": 14611.7085843867,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,11 +62,11 @@
       "hoy": "2026-12-01",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 138.5,
-      "stop": 137.11,
-      "meta": 141.28,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
-      "perdidas": 1
+      "perdidas": 2
     }
   ],
   "eurusd": 1.0907,
@@ -280,15 +280,14 @@
     }
   },
   "precios": {
-    "AMZN": 259.765,
-    "ANT": 111.04,
-    "SPCX": 137.26
+    "AMZN": 260.3,
+    "ANT": 112.12
   },
   "cerebro": {
     "a_favor": {
-      "n": 86,
+      "n": 87,
       "ganadas": 34,
-      "suma": -0.126075
+      "suma": -0.132903
     },
     "en_contra": {
       "n": 24,
