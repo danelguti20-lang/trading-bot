@@ -5567,3 +5567,13 @@
 2026-12-01 16:02 | [SKILL] 🕰️ CRM: entrada 194.21 stop 192.13 objetivo 198.37 | objetivo antes 12%, stop antes 58% | con comisión: simulación -0.40R, historia -0.57R (27 casos) -> ❌ no
 2026-12-01 16:02 | [SKILL] 🕰️ GDX: entrada 79.06 stop 78.55 objetivo 80.08 | objetivo antes 27%, stop antes 69% | con comisión: simulación -0.44R, historia -0.61R (33 casos) -> ❌ no
 2026-12-01 16:02 | [SKILL] 🕰️ LRCX: entrada 203.99 stop 201.17 objetivo 209.63 | objetivo antes 18%, stop antes 65% | con comisión: simulación -0.34R, historia -0.03R (29 casos) -> ❌ no
+2026-12-01 16:15 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 31, 0 con su regla ganando en 30 días
+2026-12-01 16:15 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 1, 0 con su regla ganando en 30 días
+2026-12-01 16:16 | [DIARIO] 🔎 Bot D1 (ruptura 30) investiga 160 valores: señal en 4, 1 con su regla ganando las últimas sesiones (BA -0.16%/día)
+2026-12-01 16:16 | [DIARIO] 🕰️ Bot D1 BA: stop 170.12 objetivo 173.03 | con comisión: simulación -0.48R, historia -0.48R (35 casos) -> ❌ no
+2026-12-01 16:17 | [SKILL] 🔎 Escáner 10:16: 63 roturas, 8 recientes para estudiar.
+2026-12-01 16:17 | [SKILL] 🕰️ BA: entrada 171.40 stop 170.05 objetivo 174.10 | objetivo antes 20%, stop antes 61% | con comisión: simulación -0.40R, historia -0.43R (35 casos) -> ❌ no
+2026-12-01 16:17 | [SKILL] 🕰️ DIS: entrada 129.07 stop 128.51 objetivo 130.19 | objetivo antes 32%, stop antes 59% | con comisión: simulación -0.35R, historia -0.25R (38 casos) -> ❌ no
+2026-12-01 16:17 | [SKILL]   trader-timemachine/timemachine.py sin respuesta: timemachine.py: only 0 full session(s) of JEM before 2026-12-01 in the data; the time machine needs at least 20
+2026-12-01 16:17 | [SKILL] 📰 MU descartada por noticias: NLST Stock Rises Overnight: Netlist’s Nasdaq Return Sparks Bullish Turn Among Retail Trade (regulatory)
+2026-12-01 16:17 | [SKILL] 🕰️ NOW: entrada 91.04 stop 90.14 objetivo 92.84 | objetivo antes 20%, stop antes 66% | con comisión: simulación -0.40R, historia -0.42R (28 casos) -> ❌ no

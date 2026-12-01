@@ -70,7 +70,7 @@
     }
   ],
   "precios": {
-    "WMT": 128.07
+    "WMT": 127.68
   },
   "eurusd": 1.0907,
   "eurusd_inicio": 1.1193,
@@ -122,6 +122,24 @@
       "media": -0.00399,
       "ganadores": 0.33333,
       "n": 12
+    },
+    "BA-ruptura-30": {
+      "fecha": "2026-12-01",
+      "media": -0.00157,
+      "ganadores": 0.4,
+      "n": 10
+    },
+    "RBLX-ruptura-30": {
+      "fecha": "2026-12-01",
+      "media": -0.00374,
+      "ganadores": 0.33333,
+      "n": 9
+    },
+    "ABTC-ruptura-30": {
+      "fecha": "2026-12-01",
+      "media": -0.0098,
+      "ganadores": 0.25,
+      "n": 8
     }
   },
   "noticias": {
