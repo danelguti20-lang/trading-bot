@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "SNDK",
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 14596.907254087891,
-      "acciones": 0.0,
+      "efectivo": 8557.948757526901,
+      "acciones": 65.858038,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,9 +62,9 @@
       "hoy": "2026-12-01",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 91.605,
+      "stop": 90.68,
+      "meta": 93.45,
       "contra_cerebro": false,
       "perdidas": 3
     }
@@ -277,11 +277,19 @@
       "hora": "2026-12-01T15:01:42.067674+00:00",
       "malos": 0,
       "titulares": []
+    },
+    "SNDK": {
+      "hora": "2026-12-01T20:16:08.799162+00:00",
+      "malos": 1,
+      "titulares": [
+        "Memory Selloff Gives Investors a Shot at Market’s High Flyers"
+      ]
     }
   },
   "precios": {
-    "AMZN": 260.14,
-    "ANT": 112.27
+    "AMZN": 260.415,
+    "ANT": 111.48,
+    "SNDK": 91.605
   },
   "cerebro": {
     "a_favor": {

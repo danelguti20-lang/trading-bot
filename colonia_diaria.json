@@ -70,7 +70,7 @@
     }
   ],
   "precios": {
-    "HD": 357.33
+    "HD": 356.67
   },
   "eurusd": 1.0907,
   "eurusd_inicio": 1.1193,
@@ -512,6 +512,30 @@
       "media": -0.00692,
       "ganadores": 0.16667,
       "n": 6
+    },
+    "LLY-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.0039,
+      "ganadores": 0.375,
+      "n": 16
+    },
+    "MSTR-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00919,
+      "ganadores": 0.31579,
+      "n": 19
+    },
+    "C-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00446,
+      "ganadores": 0.29412,
+      "n": 17
+    },
+    "UPS-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00729,
+      "ganadores": 0.33333,
+      "n": 9
     }
   },
   "noticias": {
