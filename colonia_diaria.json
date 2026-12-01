@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "DKNG",
       "estrategia": "rebote",
       "p": 10,
-      "efectivo": 15848.808223696371,
-      "acciones": 0.0,
+      "efectivo": 9401.530879378563,
+      "acciones": 368.679823,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -62,15 +62,16 @@
       "hoy": "2026-12-01",
       "operado_hoy": true,
       "descansa": true,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 17.47,
+      "stop": 17.29,
+      "meta": 17.83,
       "contra_cerebro": true,
       "perdidas": 0
     }
   ],
   "precios": {
-    "HD": 357.95
+    "HD": 358.32,
+    "DKNG": 17.47
   },
   "eurusd": 1.0907,
   "eurusd_inicio": 1.1193,
@@ -224,6 +225,126 @@
       "media": -0.00199,
       "ganadores": 0.53333,
       "n": 15
+    },
+    "ANT-mañana-0.3": {
+      "fecha": "2026-12-01",
+      "media": -8e-05,
+      "ganadores": 0.5,
+      "n": 2
+    },
+    "SPY-mañana-0.3": {
+      "fecha": "2026-12-01",
+      "media": -0.00218,
+      "ganadores": 0.11111,
+      "n": 9
+    },
+    "AMZN-mañana-0.3": {
+      "fecha": "2026-12-01",
+      "media": -0.00405,
+      "ganadores": 0.2,
+      "n": 10
+    },
+    "MU-mañana-0.3": {
+      "fecha": "2026-12-01",
+      "media": -7e-05,
+      "ganadores": 0.33333,
+      "n": 6
+    },
+    "GOOGL-mañana-0.3": {
+      "fecha": "2026-12-01",
+      "media": -0.00439,
+      "ganadores": 0.22222,
+      "n": 9
+    },
+    "TSLA-mañana-0.3": {
+      "fecha": "2026-12-01",
+      "media": -0.00072,
+      "ganadores": 0.33333,
+      "n": 9
+    },
+    "AMD-mañana-0.3": {
+      "fecha": "2026-12-01",
+      "media": -0.00215,
+      "ganadores": 0.36364,
+      "n": 11
+    },
+    "AVGO-mañana-0.3": {
+      "fecha": "2026-12-01",
+      "media": -0.00187,
+      "ganadores": 0.23077,
+      "n": 13
+    },
+    "META-mañana-0.3": {
+      "fecha": "2026-12-01",
+      "media": 0.00024,
+      "ganadores": 0.22222,
+      "n": 9
+    },
+    "SMH-mañana-0.3": {
+      "fecha": "2026-12-01",
+      "media": 0.00113,
+      "ganadores": 0.42857,
+      "n": 7
+    },
+    "QQQ-mañana-0.3": {
+      "fecha": "2026-12-01",
+      "media": -0.00102,
+      "ganadores": 0.14286,
+      "n": 7
+    },
+    "IWM-mañana-0.3": {
+      "fecha": "2026-12-01",
+      "media": -0.00079,
+      "ganadores": 0.33333,
+      "n": 6
+    },
+    "NVDA-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00944,
+      "ganadores": 0.36842,
+      "n": 19
+    },
+    "MSFT-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00796,
+      "ganadores": 0.3125,
+      "n": 16
+    },
+    "SPCX-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.0082,
+      "ganadores": 0.26667,
+      "n": 15
+    },
+    "CRWD-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00035,
+      "ganadores": 0.33333,
+      "n": 15
+    },
+    "MRK-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00622,
+      "ganadores": 0.33333,
+      "n": 15
+    },
+    "ADBE-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00369,
+      "ganadores": 0.41176,
+      "n": 17
+    },
+    "IBM-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.0065,
+      "ganadores": 0.30769,
+      "n": 13
+    },
+    "DKNG-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": 0.00105,
+      "ganadores": 0.72222,
+      "n": 18
     }
   },
   "noticias": {
@@ -371,7 +492,7 @@
       "titulares": []
     },
     "DKNG": {
-      "hora": "2026-11-19T19:01:05.605169+00:00",
+      "hora": "2026-12-01T17:01:33.734581+00:00",
       "malos": 0,
       "titulares": []
     },
