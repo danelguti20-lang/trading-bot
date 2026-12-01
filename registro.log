@@ -5687,3 +5687,16 @@
 2026-12-01 19:01 | [ACTIVA] Bot A2 (mañana 0.2) COMPRA 64.0998 ANT a 111.40 | vida 17,208$
 2026-12-01 19:01 | [ACTIVA] Orden enviada: buy 64.0998 ANT (id cd1bfc8e-1129-448f-95e2-c114b8ca886f)
 2026-12-01 19:01 | [ACTIVA] Orden enviada: sell 41.2719 DDOG (id 133ab9c5-03b1-4f64-9123-e4d64958a212)
+2026-12-01 19:15 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 27, 0 con su regla ganando en 30 días
+2026-12-01 19:15 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 5, 0 con su regla ganando en 30 días
+2026-12-01 19:16 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 160 valores: señal en 68, 7 con su regla ganando las últimas sesiones (SMH +0.11%/día, META +0.02%/día, MU -0.01%/día, TSLA -0.07%/día)
+2026-12-01 19:16 | [DIARIO] 🕰️ Bot D2 SMH: stop 460.36 objetivo 474.34 | con comisión: simulación -0.24R, historia -0.31R (38 casos) -> ❌ no
+2026-12-01 19:16 | [DIARIO] 🕰️ Bot D2 META: stop 644.76 objetivo 664.30 | con comisión: simulación -0.35R, historia -0.42R (29 casos) -> ❌ no
+2026-12-01 19:16 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 160 valores: señal en 18, 0 con su regla ganando las últimas sesiones
+2026-12-01 19:16 | [ACTIVA] 🔎 Bot A1 (ruptura 30) investiga 160 valores: señal en 57, mira primero: AMZN, GOOGL, MU, AMD
+2026-12-01 19:16 | [ACTIVA] 📋 Bot A1 AMZN: entra a 259.06, stop 256.46, objetivo 264.26 -> ✅ COMPRA
+2026-12-01 19:16 | [ACTIVA] Bot A1 (ruptura 30) COMPRA 27.5188 AMZN a 259.06 | vida 17,154$
+2026-12-01 19:16 | [ACTIVA] 🛑 Bot A2 STOP: ANT a 110.25 (entró a 111.40).
+2026-12-01 19:16 | [ACTIVA] Bot A2 (mañana 0.2) VENDE 64.0998 ANT a 110.25 | vida 17,127$
+2026-12-01 19:16 | [ACTIVA] Orden enviada: buy 27.5188 AMZN (id fb5211f2-a506-43c1-97c5-02ca5adf5909)
+2026-12-01 19:16 | [ACTIVA] Orden enviada: sell 64.0998 ANT (id b151e322-9640-4733-a37d-7b851218a364)

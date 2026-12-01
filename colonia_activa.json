@@ -5,10 +5,32 @@
     {
       "id": 1,
       "padre": null,
-      "activo": null,
+      "activo": "AMZN",
       "estrategia": "ruptura",
       "p": 30,
-      "efectivo": 17161.38246398925,
+      "efectivo": 10025.233893618428,
+      "acciones": 27.518797,
+      "referencia": 16666.67,
+      "inicial": 16666.67,
+      "estado": "vivo",
+      "nacido": "2026-11-11",
+      "hijos": 0,
+      "hoy": "2026-12-01",
+      "operado_hoy": true,
+      "descansa": false,
+      "entrada": 259.06,
+      "stop": 256.46,
+      "meta": 264.26,
+      "contra_cerebro": false,
+      "perdidas": 0
+    },
+    {
+      "id": 2,
+      "padre": null,
+      "activo": null,
+      "estrategia": "mañana",
+      "p": 0.2,
+      "efectivo": 17126.73005531236,
       "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
@@ -22,29 +44,7 @@
       "stop": null,
       "meta": null,
       "contra_cerebro": false,
-      "perdidas": 0
-    },
-    {
-      "id": 2,
-      "padre": null,
-      "activo": "ANT",
-      "estrategia": "mañana",
-      "p": 0.2,
-      "efectivo": 10066.78992295186,
-      "acciones": 64.099838,
-      "referencia": 16666.67,
-      "inicial": 16666.67,
-      "estado": "vivo",
-      "nacido": "2026-11-11",
-      "hijos": 0,
-      "hoy": "2026-12-01",
-      "operado_hoy": true,
-      "descansa": false,
-      "entrada": 111.4,
-      "stop": 110.28,
-      "meta": 113.64,
-      "contra_cerebro": false,
-      "perdidas": 0
+      "perdidas": 1
     },
     {
       "id": 3,
@@ -167,7 +167,7 @@
       "titulares": []
     },
     "AMZN": {
-      "hora": "2026-12-01T14:46:31.175218+00:00",
+      "hora": "2026-12-01T18:16:30.876242+00:00",
       "malos": 0,
       "titulares": []
     },
@@ -280,14 +280,14 @@
     }
   },
   "precios": {
-    "ANT": 111.4,
-    "SPCX": 137.5
+    "AMZN": 259.06,
+    "SPCX": 137.965
   },
   "cerebro": {
     "a_favor": {
-      "n": 85,
+      "n": 86,
       "ganadas": 34,
-      "suma": -0.113772
+      "suma": -0.126075
     },
     "en_contra": {
       "n": 24,
