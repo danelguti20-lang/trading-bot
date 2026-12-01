@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "SCHW",
       "estrategia": "rebote",
       "p": 10,
-      "efectivo": 15838.271825222211,
-      "acciones": 0.0,
+      "efectivo": 9284.045459244922,
+      "acciones": 69.574739,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -62,15 +62,16 @@
       "hoy": "2026-12-01",
       "operado_hoy": true,
       "descansa": true,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 94.11,
+      "stop": 93.16,
+      "meta": 96.01,
       "contra_cerebro": true,
       "perdidas": 1
     }
   ],
   "precios": {
-    "HD": 357.66
+    "HD": 358.66,
+    "SCHW": 94.11
   },
   "eurusd": 1.0907,
   "eurusd_inicio": 1.1193,
@@ -200,6 +201,30 @@
       "media": -0.00381,
       "ganadores": 0.41176,
       "n": 17
+    },
+    "KO-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00265,
+      "ganadores": 0.25,
+      "n": 16
+    },
+    "NOW-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00489,
+      "ganadores": 0.47059,
+      "n": 17
+    },
+    "INTU-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00374,
+      "ganadores": 0.44444,
+      "n": 18
+    },
+    "SCHW-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00199,
+      "ganadores": 0.53333,
+      "n": 15
     }
   },
   "noticias": {
@@ -384,6 +409,11 @@
         "The Memory Shortage Has a New Victim: Ambarella Stock Crashes 37%",
         "Impinj (PI) Stock Is Down 10.9% Today: Chip Selloff Amid AI Spending Fears"
       ]
+    },
+    "SCHW": {
+      "hora": "2026-12-01T16:31:21.356772+00:00",
+      "malos": 0,
+      "titulares": []
     }
   },
   "cerebro": {
