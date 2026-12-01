@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "TLT",
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 14667.81111861335,
-      "acciones": 0.0,
+      "efectivo": 8551.38612459401,
+      "acciones": 76.398033,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,9 +62,9 @@
       "hoy": "2026-12-01",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 79.98,
+      "stop": 79.18,
+      "meta": 81.58,
       "contra_cerebro": false,
       "perdidas": 0
     }
@@ -127,7 +127,7 @@
       ]
     },
     "TLT": {
-      "hora": "2026-11-27T15:31:13.169994+00:00",
+      "hora": "2026-12-01T16:01:50.514995+00:00",
       "malos": 0,
       "titulares": []
     },
@@ -284,7 +284,8 @@
     }
   },
   "precios": {
-    "DDOG": 176.55
+    "DDOG": 177.3,
+    "TLT": 79.98
   },
   "cerebro": {
     "a_favor": {

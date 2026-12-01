@@ -5601,3 +5601,16 @@
 2026-12-01 16:47 | [SKILL] 🕰️ HON: entrada 231.74 stop 229.53 objetivo 236.16 | objetivo antes 13%, stop antes 29% | con comisión: simulación +0.01R, historia -0.25R (34 casos) -> ❌ no
 2026-12-01 16:47 | [SKILL] 🕰️ LMT: entrada 612.88 stop 608.77 objetivo 621.10 | objetivo antes 21%, stop antes 45% | con comisión: simulación -0.16R, historia -0.06R (34 casos) -> ❌ no
 2026-12-01 16:47 | [SKILL] 🕰️ LOW: entrada 237.86 stop 236.12 objetivo 241.34 | objetivo antes 18%, stop antes 38% | con comisión: simulación -0.08R, historia -0.16R (29 casos) -> ❌ no
+2026-12-01 17:01 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 30, 0 con su regla ganando en 30 días
+2026-12-01 17:01 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 2, 0 con su regla ganando en 30 días
+2026-12-01 17:01 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 159 valores: señal en 4, 0 con su regla ganando las últimas sesiones
+2026-12-01 17:01 | [ACTIVA] 🔎 Bot A3 (rebote 20) investiga 159 valores: señal en 10, mira primero: TLT, V, KO, SPDN
+2026-12-01 17:01 | [ACTIVA] 📋 Bot A3 TLT: entra a 79.98, stop 79.18, objetivo 81.58 -> ✅ COMPRA
+2026-12-01 17:01 | [ACTIVA] Bot A3 (rebote 20) COMPRA 76.3980 TLT a 79.98 | vida 14,662$
+2026-12-01 17:01 | [ACTIVA] Orden enviada: buy 76.3980 TLT (id e77fa187-67d2-4f2e-82dd-6698b7dacb91)
+2026-12-01 17:02 | [SKILL] 🔎 Escáner 11:01: 80 roturas, 6 recientes para estudiar.
+2026-12-01 17:02 | [SKILL] 🕰️ GE: entrada 333.19 stop 331.16 objetivo 337.25 | objetivo antes 24%, stop antes 57% | con comisión: simulación -0.32R, historia -0.08R (32 casos) -> ❌ no
+2026-12-01 17:02 | [SKILL] 🕰️ CAT: entrada 587.53 stop 585.24 objetivo 592.11 | objetivo antes 32%, stop antes 68% | con comisión: simulación -0.55R, historia -0.51R (25 casos) -> ❌ no
+2026-12-01 17:02 | [SKILL] 🕰️ GS: entrada 842.73 stop 837.75 objetivo 852.69 | objetivo antes 27%, stop antes 59% | con comisión: simulación -0.32R, historia -0.63R (29 casos) -> ❌ no
+2026-12-01 17:02 | [SKILL] 🕰️ IWM: entrada 275.17 stop 274.29 objetivo 276.93 | objetivo antes 27%, stop antes 61% | con comisión: simulación -0.64R, historia -0.48R (32 casos) -> ❌ no
+2026-12-01 17:02 | [SKILL] 🕰️ SHOP: entrada 138.58 stop 136.65 objetivo 142.44 | objetivo antes 16%, stop antes 40% | con comisión: simulación -0.03R, historia -0.31R (35 casos) -> ❌ no

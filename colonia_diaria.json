@@ -70,7 +70,7 @@
     }
   ],
   "precios": {
-    "HD": 356.745
+    "HD": 357.03
   },
   "eurusd": 1.0907,
   "eurusd_inicio": 1.1193,
@@ -170,6 +170,24 @@
       "media": -0.00333,
       "ganadores": 0.30769,
       "n": 13
+    },
+    "GLD-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00603,
+      "ganadores": 0.05882,
+      "n": 17
+    },
+    "IEF-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00305,
+      "ganadores": 0.0,
+      "n": 17
+    },
+    "MCD-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00227,
+      "ganadores": 0.25,
+      "n": 16
     }
   },
   "noticias": {

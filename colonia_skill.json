@@ -58,7 +58,12 @@
       "MDY",
       "HON",
       "LMT",
-      "LOW"
+      "LOW",
+      "GE",
+      "CAT",
+      "GS",
+      "IWM",
+      "SHOP"
     ]
   }
 }
