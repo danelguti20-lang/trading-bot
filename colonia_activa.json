@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "GOOGL",
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 14611.7085843867,
-      "acciones": 0.0,
+      "efectivo": 8522.99591547783,
+      "acciones": 20.297761,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,9 +62,9 @@
       "hoy": "2026-12-01",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 299.67,
+      "stop": 296.67,
+      "meta": 305.67,
       "contra_cerebro": false,
       "perdidas": 2
     }
@@ -222,7 +222,7 @@
       "titulares": []
     },
     "GOOGL": {
-      "hora": "2026-11-30T20:16:35.240682+00:00",
+      "hora": "2026-12-01T19:16:16.055260+00:00",
       "malos": 0,
       "titulares": []
     },
@@ -280,8 +280,9 @@
     }
   },
   "precios": {
-    "AMZN": 260.3,
-    "ANT": 112.12
+    "AMZN": 259.65,
+    "ANT": 112.49,
+    "GOOGL": 299.67
   },
   "cerebro": {
     "a_favor": {
