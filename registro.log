@@ -5736,3 +5736,8 @@
 2026-12-01 20:16 | [ACTIVA] 📋 Bot A3 GOOGL: entra a 299.67, stop 296.67, objetivo 305.67 -> ✅ COMPRA
 2026-12-01 20:16 | [ACTIVA] Bot A3 (rebote 20) COMPRA 20.2978 GOOGL a 299.67 | vida 14,606$
 2026-12-01 20:16 | [ACTIVA] Orden enviada: buy 20.2978 GOOGL (id 1dc4e17e-651d-49c7-8fe6-5d191e712f74)
+2026-12-01 20:30 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 30, 0 con su regla ganando en 30 días
+2026-12-01 20:30 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 2, 0 con su regla ganando en 30 días
+2026-12-01 20:31 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 160 valores: señal en 69, 6 con su regla ganando las últimas sesiones (SMH +0.11%/día, META +0.02%/día, MU -0.01%/día, TSLA -0.07%/día)
+2026-12-01 20:31 | [DIARIO] 🕰️ Bot D2 SMH: stop 462.45 objetivo 476.48 | con comisión: simulación -0.23R, historia -0.31R (38 casos) -> ❌ no
+2026-12-01 20:31 | [DIARIO] 🕰️ Bot D2 META: stop 643.56 objetivo 663.09 | con comisión: simulación -0.30R, historia -0.42R (29 casos) -> ❌ no

@@ -280,9 +280,9 @@
     }
   },
   "precios": {
-    "AMZN": 259.65,
-    "ANT": 112.49,
-    "GOOGL": 299.67
+    "AMZN": 258.945,
+    "ANT": 112.675,
+    "GOOGL": 299.7
   },
   "cerebro": {
     "a_favor": {
