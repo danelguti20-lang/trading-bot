@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": "DKNG",
+      "activo": null,
       "estrategia": "rebote",
       "p": 10,
-      "efectivo": 9401.530879378563,
-      "acciones": 368.679823,
+      "efectivo": 15856.183663555486,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -62,16 +62,15 @@
       "hoy": "2026-12-01",
       "operado_hoy": true,
       "descansa": true,
-      "entrada": 17.47,
-      "stop": 17.29,
-      "meta": 17.83,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": true,
       "perdidas": 0
     }
   ],
   "precios": {
-    "HD": 358.53,
-    "DKNG": 17.505
+    "HD": 358.31
   },
   "eurusd": 1.0907,
   "eurusd_inicio": 1.1193,
@@ -549,9 +548,9 @@
       "suma": -0.02801
     },
     "en_contra": {
-      "n": 3,
-      "ganadas": 1,
-      "suma": -0.017846
+      "n": 4,
+      "ganadas": 2,
+      "suma": -0.016704
     }
   }
 }

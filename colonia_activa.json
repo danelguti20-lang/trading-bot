@@ -27,11 +27,11 @@
     {
       "id": 2,
       "padre": null,
-      "activo": "ANT",
+      "activo": null,
       "estrategia": "mañana",
       "p": 0.2,
-      "efectivo": 9997.039292568741,
-      "acciones": 64.785134,
+      "efectivo": 17214.65259810506,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -40,9 +40,9 @@
       "hoy": "2026-12-01",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 109.3,
-      "stop": 108.2,
-      "meta": 111.5,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
       "perdidas": 0
     },
@@ -280,15 +280,14 @@
     }
   },
   "precios": {
-    "DDOG": 175.47,
-    "ANT": 111.165,
-    "SPCX": 138.5
+    "DDOG": 177.67,
+    "SPCX": 137.92
   },
   "cerebro": {
     "a_favor": {
-      "n": 83,
-      "ganadas": 32,
-      "suma": -0.178296
+      "n": 84,
+      "ganadas": 33,
+      "suma": -0.160026
     },
     "en_contra": {
       "n": 24,
