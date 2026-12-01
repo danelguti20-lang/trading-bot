@@ -53,7 +53,12 @@
       "NOW",
       "IBM",
       "DELL",
-      "SPDN"
+      "SPDN",
+      "DIA",
+      "MDY",
+      "HON",
+      "LMT",
+      "LOW"
     ]
   }
 }

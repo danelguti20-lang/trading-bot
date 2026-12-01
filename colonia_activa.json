@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": "AMZN",
+      "activo": null,
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 8539.725033638631,
-      "acciones": 23.814816,
+      "efectivo": 14667.81111861335,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,9 +62,9 @@
       "hoy": "2026-12-01",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 255.26,
-      "stop": 252.7,
-      "meta": 260.38,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
       "perdidas": 0
     }
@@ -284,14 +284,13 @@
     }
   },
   "precios": {
-    "DDOG": 174.39,
-    "AMZN": 255.43
+    "DDOG": 176.55
   },
   "cerebro": {
     "a_favor": {
-      "n": 81,
-      "ganadas": 31,
-      "suma": -0.182993
+      "n": 82,
+      "ganadas": 32,
+      "suma": -0.175922
     },
     "en_contra": {
       "n": 24,
