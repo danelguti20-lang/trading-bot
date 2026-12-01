@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": "SCHW",
+      "activo": null,
       "estrategia": "rebote",
       "p": 10,
-      "efectivo": 9284.045459244922,
-      "acciones": 69.574739,
+      "efectivo": 15848.808223696371,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -62,16 +62,15 @@
       "hoy": "2026-12-01",
       "operado_hoy": true,
       "descansa": true,
-      "entrada": 94.11,
-      "stop": 93.16,
-      "meta": 96.01,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": true,
-      "perdidas": 1
+      "perdidas": 0
     }
   ],
   "precios": {
-    "HD": 358.66,
-    "SCHW": 94.11
+    "HD": 357.95
   },
   "eurusd": 1.0907,
   "eurusd_inicio": 1.1193,
@@ -423,9 +422,9 @@
       "suma": -0.02801
     },
     "en_contra": {
-      "n": 2,
-      "ganadas": 0,
-      "suma": -0.019452
+      "n": 3,
+      "ganadas": 1,
+      "suma": -0.017846
     }
   }
 }
