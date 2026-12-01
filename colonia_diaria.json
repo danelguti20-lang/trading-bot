@@ -70,7 +70,7 @@
     }
   ],
   "precios": {
-    "HD": 358.2
+    "HD": 358.39
   },
   "eurusd": 1.0907,
   "eurusd_inicio": 1.1193,
@@ -422,6 +422,48 @@
       "media": -0.00326,
       "ganadores": 0.1875,
       "n": 16
+    },
+    "EFA-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00556,
+      "ganadores": 0.11111,
+      "n": 18
+    },
+    "XLE-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00295,
+      "ganadores": 0.41176,
+      "n": 17
+    },
+    "EEM-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00613,
+      "ganadores": 0.125,
+      "n": 16
+    },
+    "BAC-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00611,
+      "ganadores": 0.25,
+      "n": 16
+    },
+    "ORCL-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00974,
+      "ganadores": 0.4375,
+      "n": 16
+    },
+    "XOM-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00273,
+      "ganadores": 0.3125,
+      "n": 16
+    },
+    "IREN-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.01005,
+      "ganadores": 0.44444,
+      "n": 18
     }
   },
   "noticias": {

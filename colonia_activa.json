@@ -27,11 +27,11 @@
     {
       "id": 2,
       "padre": null,
-      "activo": null,
+      "activo": "ANT",
       "estrategia": "mañana",
       "p": 0.2,
-      "efectivo": 17126.73005531236,
-      "acciones": 0.0,
+      "efectivo": 10026.026538205162,
+      "acciones": 63.791456,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -40,9 +40,9 @@
       "hoy": "2026-12-01",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 111.2,
+      "stop": 110.08,
+      "meta": 113.44,
       "contra_cerebro": false,
       "perdidas": 1
     },
@@ -242,10 +242,10 @@
       "titulares": []
     },
     "ANT": {
-      "hora": "2026-12-01T17:01:56.447120+00:00",
+      "hora": "2026-12-01T18:31:24.356346+00:00",
       "malos": 1,
       "titulares": [
-        "How Anthropic Is Boosting Strategy and Crypto Stocks a Day After Causing Panic"
+        "Rubrik Stock’s 13% Plunge After Earnings Misses Its Big Growth in AI Safety"
       ]
     },
     "SOXL": {
@@ -280,8 +280,9 @@
     }
   },
   "precios": {
-    "AMZN": 259.06,
-    "SPCX": 137.965
+    "AMZN": 258.35,
+    "ANT": 111.2,
+    "SPCX": 137.775
   },
   "cerebro": {
     "a_favor": {
