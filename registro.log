@@ -5648,3 +5648,10 @@
 2026-12-01 18:01 | [ACTIVA] 📋 Bot A2 ANT: entra a 109.30, stop 108.20, objetivo 111.50 -> ✅ COMPRA
 2026-12-01 18:01 | [ACTIVA] Bot A2 (mañana 0.2) COMPRA 64.7851 ANT a 109.30 | vida 17,078$
 2026-12-01 18:01 | [ACTIVA] Orden enviada: buy 64.7851 ANT (id e82472e4-2a6e-476b-b2f5-d58a3f0780ab)
+2026-12-01 18:15 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 27, 0 con su regla ganando en 30 días
+2026-12-01 18:15 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 4, 0 con su regla ganando en 30 días
+2026-12-01 18:16 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 160 valores: señal en 68, 8 con su regla ganando las últimas sesiones (SMH +0.11%/día, META +0.02%/día, MU -0.01%/día, TSLA -0.07%/día)
+2026-12-01 18:16 | [DIARIO] 🕰️ Bot D2 SMH: stop 458.45 objetivo 472.35 | con comisión: simulación -0.30R, historia -0.31R (38 casos) -> ❌ no
+2026-12-01 18:16 | [DIARIO] 🕰️ Bot D2 META: stop 642.21 objetivo 661.70 | con comisión: simulación -0.34R, historia -0.42R (29 casos) -> ❌ no
+2026-12-01 18:16 | [ACTIVA] Bot A3 (rebote 20) VENDE 76.3980 TLT a 79.95 | vida 14,653$
+2026-12-01 18:16 | [ACTIVA] Orden enviada: sell 76.3980 TLT (id df4e29fb-5983-473a-88ba-6986de13d302)

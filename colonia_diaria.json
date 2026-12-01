@@ -70,8 +70,8 @@
     }
   ],
   "precios": {
-    "HD": 358.32,
-    "DKNG": 17.47
+    "HD": 358.36,
+    "DKNG": 17.495
   },
   "eurusd": 1.0907,
   "eurusd_inicio": 1.1193,
@@ -345,6 +345,12 @@
       "media": 0.00105,
       "ganadores": 0.72222,
       "n": 18
+    },
+    "INTC-mañana-0.3": {
+      "fecha": "2026-12-01",
+      "media": -0.00172,
+      "ganadores": 0.375,
+      "n": 8
     }
   },
   "noticias": {
