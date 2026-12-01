@@ -5,32 +5,10 @@
     {
       "id": 1,
       "padre": null,
-      "activo": "DDOG",
+      "activo": null,
       "estrategia": "ruptura",
       "p": 30,
-      "efectivo": 9625.250268440666,
-      "acciones": 41.271889,
-      "referencia": 16666.67,
-      "inicial": 16666.67,
-      "estado": "vivo",
-      "nacido": "2026-11-11",
-      "hijos": 0,
-      "hoy": "2026-12-01",
-      "operado_hoy": true,
-      "descansa": false,
-      "entrada": 174.35,
-      "stop": 172.66,
-      "meta": 177.73,
-      "contra_cerebro": false,
-      "perdidas": 1
-    },
-    {
-      "id": 2,
-      "padre": null,
-      "activo": null,
-      "estrategia": "mañana",
-      "p": 0.2,
-      "efectivo": 17214.65259810506,
+      "efectivo": 17161.38246398925,
       "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
@@ -43,6 +21,28 @@
       "entrada": null,
       "stop": null,
       "meta": null,
+      "contra_cerebro": false,
+      "perdidas": 0
+    },
+    {
+      "id": 2,
+      "padre": null,
+      "activo": "ANT",
+      "estrategia": "mañana",
+      "p": 0.2,
+      "efectivo": 10066.78992295186,
+      "acciones": 64.099838,
+      "referencia": 16666.67,
+      "inicial": 16666.67,
+      "estado": "vivo",
+      "nacido": "2026-11-11",
+      "hijos": 0,
+      "hoy": "2026-12-01",
+      "operado_hoy": true,
+      "descansa": false,
+      "entrada": 111.4,
+      "stop": 110.28,
+      "meta": 113.64,
       "contra_cerebro": false,
       "perdidas": 0
     },
@@ -280,14 +280,14 @@
     }
   },
   "precios": {
-    "DDOG": 177.67,
-    "SPCX": 137.92
+    "ANT": 111.4,
+    "SPCX": 137.5
   },
   "cerebro": {
     "a_favor": {
-      "n": 84,
-      "ganadas": 33,
-      "suma": -0.160026
+      "n": 85,
+      "ganadas": 34,
+      "suma": -0.113772
     },
     "en_contra": {
       "n": 24,

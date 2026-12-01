@@ -5674,3 +5674,16 @@
 2026-12-01 18:46 | [ACTIVA] 🎯 Bot A2 OBJETIVO: ANT a 111.52 (entró a 109.30).
 2026-12-01 18:46 | [ACTIVA] Bot A2 (mañana 0.2) VENDE 64.7851 ANT a 111.52 | vida 17,215$
 2026-12-01 18:46 | [ACTIVA] Orden enviada: sell 64.7851 ANT (id 56ab739e-628f-47ea-9851-63099c7562d9)
+2026-12-01 19:00 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 27, 0 con su regla ganando en 30 días
+2026-12-01 19:00 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 5, 0 con su regla ganando en 30 días
+2026-12-01 19:01 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 160 valores: señal en 66, 7 con su regla ganando las últimas sesiones (SMH +0.11%/día, META +0.02%/día, MU -0.01%/día, TSLA -0.07%/día)
+2026-12-01 19:01 | [DIARIO] 🕰️ Bot D2 SMH: stop 459.83 objetivo 473.78 | con comisión: simulación -0.26R, historia -0.31R (38 casos) -> ❌ no
+2026-12-01 19:01 | [DIARIO] 🕰️ Bot D2 META: stop 645.28 objetivo 664.85 | con comisión: simulación -0.37R, historia -0.42R (29 casos) -> ❌ no
+2026-12-01 19:01 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 160 valores: señal en 7, 0 con su regla ganando las últimas sesiones
+2026-12-01 19:01 | [ACTIVA] 🎯 Bot A1 OBJETIVO: DDOG a 182.78 (entró a 174.35).
+2026-12-01 19:01 | [ACTIVA] Bot A1 (ruptura 30) VENDE 41.2719 DDOG a 182.78 | vida 17,161$
+2026-12-01 19:01 | [ACTIVA] 🔎 Bot A2 (mañana 0.2) investiga 160 valores: señal en 71, mira primero: ANT, SPY, AMZN, GOOGL
+2026-12-01 19:01 | [ACTIVA] 📋 Bot A2 ANT: entra a 111.40, stop 110.28, objetivo 113.64 -> ✅ COMPRA
+2026-12-01 19:01 | [ACTIVA] Bot A2 (mañana 0.2) COMPRA 64.0998 ANT a 111.40 | vida 17,208$
+2026-12-01 19:01 | [ACTIVA] Orden enviada: buy 64.0998 ANT (id cd1bfc8e-1129-448f-95e2-c114b8ca886f)
+2026-12-01 19:01 | [ACTIVA] Orden enviada: sell 41.2719 DDOG (id 133ab9c5-03b1-4f64-9123-e4d64958a212)

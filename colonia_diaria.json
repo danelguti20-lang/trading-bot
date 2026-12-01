@@ -70,7 +70,7 @@
     }
   ],
   "precios": {
-    "HD": 358.31
+    "HD": 357.915
   },
   "eurusd": 1.0907,
   "eurusd_inicio": 1.1193,
@@ -350,6 +350,36 @@
       "media": -0.00172,
       "ganadores": 0.375,
       "n": 8
+    },
+    "IWM-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00788,
+      "ganadores": 0.06667,
+      "n": 15
+    },
+    "CVX-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00466,
+      "ganadores": 0.23529,
+      "n": 17
+    },
+    "SLV-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00652,
+      "ganadores": 0.3125,
+      "n": 16
+    },
+    "COIN-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.00709,
+      "ganadores": 0.31579,
+      "n": 19
+    },
+    "WFC-rebote-10": {
+      "fecha": "2026-12-01",
+      "media": -0.0039,
+      "ganadores": 0.33333,
+      "n": 15
     }
   },
   "noticias": {
