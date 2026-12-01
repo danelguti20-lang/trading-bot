@@ -5710,3 +5710,13 @@
 2026-12-01 19:31 | [ACTIVA] 📋 Bot A2 ANT: entra a 111.20, stop 110.08, objetivo 113.44 -> ✅ COMPRA
 2026-12-01 19:31 | [ACTIVA] Bot A2 (mañana 0.2) COMPRA 63.7915 ANT a 111.20 | vida 17,120$
 2026-12-01 19:31 | [ACTIVA] Orden enviada: buy 63.7915 ANT (id 813a6339-e0b9-4648-9d89-6011df619efa)
+2026-12-01 19:45 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 27, 0 con su regla ganando en 30 días
+2026-12-01 19:45 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 5, 0 con su regla ganando en 30 días
+2026-12-01 19:45 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 160 valores: señal en 74, 7 con su regla ganando las últimas sesiones (SMH +0.11%/día, META +0.02%/día, MU -0.01%/día, TSLA -0.07%/día)
+2026-12-01 19:45 | [DIARIO] 🕰️ Bot D2 SMH: stop 460.32 objetivo 474.27 | con comisión: simulación -0.31R, historia -0.31R (38 casos) -> ❌ no
+2026-12-01 19:45 | [DIARIO] 🕰️ Bot D2 META: stop 644.61 objetivo 664.17 | con comisión: simulación -0.36R, historia -0.42R (29 casos) -> ❌ no
+2026-12-01 19:45 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 160 valores: señal en 9, 1 con su regla ganando las últimas sesiones (INDA -0.16%/día)
+2026-12-01 19:45 | [DIARIO] 🕰️ Bot D3 INDA: stop 52.39 objetivo 53.99 | con comisión: simulación -0.20R, historia -0.20R (40 casos) -> ✅ COMPRA
+2026-12-01 19:45 | [DIARIO] 🧠 Bot D3 compra aunque el cerebro diría NO (descanso).
+2026-12-01 19:45 | [DIARIO] Bot D3 (rebote 10) COMPRA 123.7121 INDA a 52.92 | vida 15,850$
+2026-12-01 19:45 | [DIARIO] Orden enviada: buy 123.7121 INDA (id 273fdf30-08ad-4051-a8ce-1dae7a669cee)
