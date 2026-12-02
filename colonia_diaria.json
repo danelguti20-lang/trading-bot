@@ -70,7 +70,7 @@
     }
   ],
   "precios": {
-    "CRWD": 232.97
+    "CRWD": 233.82
   },
   "eurusd": 1.0856,
   "eurusd_inicio": 1.1193,
@@ -332,6 +332,42 @@
       "media": 0.00182,
       "ganadores": 0.5,
       "n": 8
+    },
+    "AVGO-mañana-0.3": {
+      "fecha": "2026-12-02",
+      "media": -0.00119,
+      "ganadores": 0.23077,
+      "n": 13
+    },
+    "MRK-rebote-10": {
+      "fecha": "2026-12-02",
+      "media": -0.00767,
+      "ganadores": 0.26667,
+      "n": 15
+    },
+    "AMGN-rebote-10": {
+      "fecha": "2026-12-02",
+      "media": -0.00529,
+      "ganadores": 0.22222,
+      "n": 18
+    },
+    "ABNB-rebote-10": {
+      "fecha": "2026-12-02",
+      "media": -0.00654,
+      "ganadores": 0.25,
+      "n": 16
+    },
+    "MSTR-rebote-10": {
+      "fecha": "2026-12-02",
+      "media": -0.008,
+      "ganadores": 0.36842,
+      "n": 19
+    },
+    "SOFI-rebote-10": {
+      "fecha": "2026-12-02",
+      "media": -0.00876,
+      "ganadores": 0.44444,
+      "n": 18
     }
   },
   "noticias": {
