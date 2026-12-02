@@ -5,71 +5,71 @@
     {
       "id": 1,
       "padre": null,
-      "activo": null,
+      "activo": "TSLA",
       "estrategia": "ruptura",
       "p": 30,
-      "efectivo": 17202.38189407564,
-      "acciones": 0.0,
+      "efectivo": 8890.799721552008,
+      "acciones": 19.661573,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
       "nacido": "2026-11-11",
       "hijos": 0,
-      "hoy": "2026-12-01",
+      "hoy": "2026-12-02",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 422.31,
+      "stop": 418.78,
+      "meta": 429.37,
       "contra_cerebro": false,
       "perdidas": 0
     },
     {
       "id": 2,
       "padre": null,
-      "activo": null,
+      "activo": "ANT",
       "estrategia": "mañana",
       "p": 0.2,
-      "efectivo": 17179.456883269162,
-      "acciones": 0.0,
+      "efectivo": 10059.717201694642,
+      "acciones": 65.754156,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
       "nacido": "2026-11-11",
       "hijos": 0,
-      "hoy": "2026-12-01",
+      "hoy": "2026-12-02",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 108.17,
+      "stop": 107.08,
+      "meta": 110.35,
       "contra_cerebro": false,
       "perdidas": 0
     },
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "EFA",
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 14671.358119595941,
-      "acciones": 0.0,
+      "efectivo": 8563.681991542442,
+      "acciones": 59.95455,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
       "nacido": "2026-11-11",
       "hijos": 0,
-      "hoy": "2026-12-01",
+      "hoy": "2026-12-02",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 101.77,
+      "stop": 100.75,
+      "meta": 103.81,
       "contra_cerebro": false,
       "perdidas": 0
     }
   ],
-  "eurusd": 1.0907,
+  "eurusd": 1.0856,
   "eurusd_inicio": 1.1127,
   "memoria": {},
   "noticias": {
@@ -242,11 +242,9 @@
       "titulares": []
     },
     "ANT": {
-      "hora": "2026-12-01T18:31:24.356346+00:00",
-      "malos": 1,
-      "titulares": [
-        "Rubrik Stock’s 13% Plunge After Earnings Misses Its Big Growth in AI Safety"
-      ]
+      "hora": "2026-12-02T17:16:46.532410+00:00",
+      "malos": 0,
+      "titulares": []
     },
     "SOXL": {
       "hora": "2026-11-24T14:46:12.942595+00:00",
@@ -284,9 +282,23 @@
       "titulares": [
         "Memory Selloff Gives Investors a Shot at Market’s High Flyers"
       ]
+    },
+    "TSLA": {
+      "hora": "2026-12-02T17:16:46.065172+00:00",
+      "malos": 0,
+      "titulares": []
+    },
+    "EFA": {
+      "hora": "2026-12-02T17:16:47.159358+00:00",
+      "malos": 0,
+      "titulares": []
     }
   },
-  "precios": {},
+  "precios": {
+    "TSLA": 422.31,
+    "ANT": 108.17,
+    "EFA": 101.77
+  },
   "cerebro": {
     "a_favor": {
       "n": 91,

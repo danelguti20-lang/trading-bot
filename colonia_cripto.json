@@ -50,108 +50,94 @@
   ],
   "dia": "2026-12-02",
   "memoria": {
-    "DOGE/USD-tendencia-48": {
-      "hora": "2026-12-02 09:00:00+00:00",
-      "n": 23,
-      "media": -0.00933,
-      "total": -0.1947,
-      "ganadores": 0.08696
-    },
-    "AAVE/USD-tendencia-48": {
-      "hora": "2026-12-02 10:00:00+00:00",
-      "n": 27,
-      "media": -0.01303,
-      "total": -0.29955,
-      "ganadores": 0.03704
-    },
-    "DOT/USD-tendencia-48": {
-      "hora": "2026-12-02 09:00:00+00:00",
-      "n": 25,
-      "media": -0.01326,
-      "total": -0.28445,
-      "ganadores": 0.04
-    },
     "UNI/USD-tendencia-48": {
-      "hora": "2026-12-02 09:00:00+00:00",
+      "hora": "2026-12-02 16:00:00+00:00",
       "n": 27,
-      "media": -0.00771,
-      "total": -0.19031,
+      "media": -0.00767,
+      "total": -0.18939,
       "ganadores": 0.18519
     },
     "ARB/USD-tendencia-48": {
-      "hora": "2026-12-02 10:00:00+00:00",
+      "hora": "2026-12-02 16:00:00+00:00",
       "n": 20,
       "media": -0.01143,
       "total": -0.20622,
       "ganadores": 0.15
     },
     "BONK/USD-tendencia-48": {
-      "hora": "2026-12-02 10:00:00+00:00",
+      "hora": "2026-12-02 16:00:00+00:00",
       "n": 25,
       "media": -0.01037,
       "total": -0.23167,
       "ganadores": 0.16
     },
-    "LDO/USD-tendencia-48": {
-      "hora": "2026-12-02 09:00:00+00:00",
-      "n": 31,
-      "media": -0.00926,
-      "total": -0.25122,
-      "ganadores": 0.06452
-    },
     "SUSHI/USD-tendencia-48": {
-      "hora": "2026-12-02 10:00:00+00:00",
-      "n": 27,
-      "media": -0.01096,
-      "total": -0.25894,
-      "ganadores": 0.07407
-    },
-    "BCH/USD-rebote-10": {
-      "hora": "2026-12-02 10:00:00+00:00",
-      "n": 45,
-      "media": -0.00441,
-      "total": -0.18393,
-      "ganadores": 0.37778
-    },
-    "SKY/USD-rebote-10": {
-      "hora": "2026-12-02 10:00:00+00:00",
-      "n": 49,
-      "media": -0.00725,
-      "total": -0.32168,
-      "ganadores": 0.40816
+      "hora": "2026-12-02 16:00:00+00:00",
+      "n": 28,
+      "media": -0.01123,
+      "total": -0.27279,
+      "ganadores": 0.07143
     },
     "PAXG/USD-tendencia-48": {
-      "hora": "2026-12-02 10:00:00+00:00",
+      "hora": "2026-12-02 16:00:00+00:00",
       "n": 24,
-      "media": -0.00528,
-      "total": -0.12011,
+      "media": -0.00577,
+      "total": -0.13057,
       "ganadores": 0.125
     },
-    "XRP/USD-rebote-10": {
-      "hora": "2026-12-02 10:00:00+00:00",
-      "n": 47,
-      "media": -0.00596,
-      "total": -0.24951,
-      "ganadores": 0.40426
+    "XTZ/USD-tendencia-48": {
+      "hora": "2026-12-02 16:00:00+00:00",
+      "n": 29,
+      "media": -0.00964,
+      "total": -0.24788,
+      "ganadores": 0.10345
     },
-    "POL/USD-rebote-10": {
-      "hora": "2026-12-02 10:00:00+00:00",
-      "n": 43,
-      "media": -0.00589,
-      "total": -0.22835,
-      "ganadores": 0.39535
+    "FIL/USD-tendencia-48": {
+      "hora": "2026-12-02 16:00:00+00:00",
+      "n": 23,
+      "media": -0.01284,
+      "total": -0.25883,
+      "ganadores": 0.08696
     },
-    "DOGE/USD-rebote-10": {
-      "hora": "2026-12-02 10:00:00+00:00",
-      "n": 47,
-      "media": -0.00314,
-      "total": -0.14462,
-      "ganadores": 0.48936
+    "BCH/USD-tendencia-48": {
+      "hora": "2026-12-02 16:00:00+00:00",
+      "n": 26,
+      "media": -0.00953,
+      "total": -0.22128,
+      "ganadores": 0.11538
+    },
+    "WIF/USD-tendencia-48": {
+      "hora": "2026-12-02 16:00:00+00:00",
+      "n": 27,
+      "media": -0.00634,
+      "total": -0.16634,
+      "ganadores": 0.11111
+    },
+    "CRV/USD-tendencia-48": {
+      "hora": "2026-12-02 16:00:00+00:00",
+      "n": 24,
+      "media": -0.012,
+      "total": -0.25261,
+      "ganadores": 0.08333
+    },
+    "YFI/USD-tendencia-48": {
+      "hora": "2026-12-02 16:00:00+00:00",
+      "n": 20,
+      "media": -0.00683,
+      "total": -0.12967,
+      "ganadores": 0.15
+    },
+    "ADA/USD-rebote-10": {
+      "hora": "2026-12-02 16:00:00+00:00",
+      "n": 45,
+      "media": -0.00242,
+      "total": -0.11006,
+      "ganadores": 0.48889
     }
   },
   "precios": {
-    "PAXG/USD": 3619.88
+    "PAXG/USD": 3628.54
   },
-  "eurusd": 1.0907,
+  "eurusd": 1.0856,
   "eurusd_inicio": 1.1193
 }

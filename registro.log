@@ -5892,3 +5892,33 @@
 2026-12-02 12:00 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 5, 0 con su regla ganando en 30 días
 2026-12-02 12:15 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 5, 0 con su regla ganando en 30 días
 2026-12-02 12:15 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 5, 0 con su regla ganando en 30 días
+2026-12-02 18:15 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 11, 0 con su regla ganando en 30 días
+2026-12-02 18:15 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 1, 0 con su regla ganando en 30 días
+2026-12-02 18:16 | [DIARIO] 🔎 Bot D1 (ruptura 30) investiga 160 valores: señal en 20, 4 con su regla ganando las últimas sesiones (CRWD +0.67%/día, DDOG +0.26%/día, AMGN -0.14%/día, TLT -0.16%/día)
+2026-12-02 18:16 | [DIARIO] 🕰️ Bot D1 CRWD: stop 228.48 objetivo 235.41 | con comisión: simulación -0.14R, historia -0.07R (32 casos) -> ✅ COMPRA
+2026-12-02 18:16 | [DIARIO] Bot D1 (ruptura 30) COMPRA 30.9191 CRWD a 230.79 | vida 17,132$
+2026-12-02 18:16 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 160 valores: señal en 66, 9 con su regla ganando las últimas sesiones (MRVL +0.40%/día, MU +0.25%/día, ANT +0.25%/día, PLTR +0.11%/día)
+2026-12-02 18:16 | [DIARIO] 📰 Bot D2 no compra MRVL: Stock Market Today: Nasdaq Falls On Nvidia Probe; BAAJA Boosts Energy Stocks (Li (earnings, legal, people)
+2026-12-02 18:16 | [DIARIO] 📰 Bot D2 no compra MU: Sandisk Sinks 8% as Nvidia China Probe Hits AI Stocks: Lawmakers Accuse Huang of (legal, people)
+2026-12-02 18:16 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 160 valores: señal en 15, 1 con su regla ganando las últimas sesiones (SCHW -0.19%/día)
+2026-12-02 18:16 | [DIARIO] 🕰️ Bot D3 SCHW: stop 92.29 objetivo 95.11 | con comisión: simulación -0.23R, historia -0.19R (26 casos) -> ✅ COMPRA
+2026-12-02 18:16 | [DIARIO] Bot D3 (rebote 10) COMPRA 70.2335 SCHW a 93.23 | vida 15,816$
+2026-12-02 18:16 | [DIARIO] Orden enviada: sell 65.9941 ANT (id 901e48bc-aef1-4657-8bb7-97183db8add2)
+2026-12-02 18:16 | [DIARIO] Orden enviada: buy 30.9191 CRWD (id 98a16d43-58c4-4293-a103-21f5dc1b6a2f)
+2026-12-02 18:16 | [DIARIO] Orden enviada: sell 60.0622 EFA (id fd11d21e-0161-47cf-a548-770850006dbf)
+2026-12-02 18:16 | [DIARIO] Orden enviada: sell 124.7914 INDA (id 41c6ad5e-f5a1-4aea-ae67-ffa5ea311852)
+2026-12-02 18:16 | [DIARIO] Orden enviada: sell 65.2664 SBUX (id c7a5f6d3-9e8d-41b5-9086-8e91b8ef4c16)
+2026-12-02 18:16 | [DIARIO] Orden enviada: buy 70.2335 SCHW (id 3785cff7-3ebf-44b7-bc08-9ee3b0b09d6d)
+2026-12-02 18:16 | [DIARIO] Orden enviada: sell 16.8005 TSLA (id f6683375-3a12-408c-9d3a-b83212224b05)
+2026-12-02 18:16 | [ACTIVA] 🔎 Bot A1 (ruptura 30) investiga 161 valores: señal en 20, mira primero: TSLA, KO, XLP, PANW
+2026-12-02 18:16 | [ACTIVA] 📋 Bot A1 TSLA: entra a 422.31, stop 418.78, objetivo 429.37 -> ✅ COMPRA
+2026-12-02 18:16 | [ACTIVA] Bot A1 (ruptura 30) COMPRA 19.6616 TSLA a 422.31 | vida 17,194$
+2026-12-02 18:16 | [ACTIVA] 🔎 Bot A2 (mañana 0.2) investiga 161 valores: señal en 73, mira primero: ANT, MU, AMD, MRVL
+2026-12-02 18:16 | [ACTIVA] 📋 Bot A2 ANT: entra a 108.17, stop 107.08, objetivo 110.35 -> ✅ COMPRA
+2026-12-02 18:16 | [ACTIVA] Bot A2 (mañana 0.2) COMPRA 65.7542 ANT a 108.17 | vida 17,172$
+2026-12-02 18:16 | [ACTIVA] 🔎 Bot A3 (rebote 20) investiga 161 valores: señal en 37, mira primero: EFA, RKT, UNH, MA
+2026-12-02 18:16 | [ACTIVA] 📋 Bot A3 EFA: entra a 101.77, stop 100.75, objetivo 103.81 -> ✅ COMPRA
+2026-12-02 18:16 | [ACTIVA] Bot A3 (rebote 20) COMPRA 59.9545 EFA a 101.77 | vida 14,665$
+2026-12-02 18:16 | [ACTIVA] Orden enviada: buy 65.7542 ANT (id 70662a5d-cdf0-461e-a053-5c7d8271ff71)
+2026-12-02 18:16 | [ACTIVA] Orden enviada: buy 59.9545 EFA (id 54e87936-27a1-4dfc-8028-71297165b70d)
+2026-12-02 18:16 | [ACTIVA] Orden enviada: buy 19.6616 TSLA (id 99acf058-f30d-40be-9766-f90130ece36f)
