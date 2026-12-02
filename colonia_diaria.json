@@ -70,8 +70,8 @@
     }
   ],
   "precios": {
-    "CRWD": 232.125,
-    "SCHW": 93.245
+    "CRWD": 232.55,
+    "SCHW": 93.45
   },
   "eurusd": 1.0856,
   "eurusd_inicio": 1.1193,
@@ -309,6 +309,30 @@
       "media": -0.00031,
       "ganadores": 0.28571,
       "n": 7
+    },
+    "SPY-mañana-0.3": {
+      "fecha": "2026-12-02",
+      "media": -0.00202,
+      "ganadores": 0.1,
+      "n": 10
+    },
+    "QQQ-mañana-0.3": {
+      "fecha": "2026-12-02",
+      "media": -0.00041,
+      "ganadores": 0.25,
+      "n": 8
+    },
+    "EFA-mañana-0.3": {
+      "fecha": "2026-12-02",
+      "media": 0.00047,
+      "ganadores": 0.4,
+      "n": 5
+    },
+    "SMH-mañana-0.3": {
+      "fecha": "2026-12-02",
+      "media": 0.00182,
+      "ganadores": 0.5,
+      "n": 8
     }
   },
   "noticias": {

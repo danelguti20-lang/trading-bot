@@ -5929,3 +5929,14 @@
 2026-12-02 18:30 | [DIARIO] 📰 Bot D2 no compra MRVL: Stock Market Today: Nasdaq Falls On Nvidia Probe; BAAJA Boosts Energy Stocks (Li (earnings, legal, people)
 2026-12-02 18:31 | [ACTIVA] Bot A3 (rebote 20) VENDE 59.9545 EFA a 101.81 | vida 14,661$
 2026-12-02 18:31 | [ACTIVA] Orden enviada: sell 59.9545 EFA (id ac31e5ea-28d2-4f05-b6bd-bfecf8ce9135)
+2026-12-02 18:45 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 11, 0 con su regla ganando en 30 días
+2026-12-02 18:45 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 1, 0 con su regla ganando en 30 días
+2026-12-02 18:45 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 161 valores: señal en 82, 10 con su regla ganando las últimas sesiones (SOXL +1.25%/día, MRVL +0.40%/día, MU +0.25%/día, ANT +0.25%/día)
+2026-12-02 18:45 | [DIARIO] 🕰️ Bot D2 SOXL: stop 43.18 objetivo 44.50 | con comisión: simulación -0.36R, historia -0.32R (41 casos) -> ❌ no
+2026-12-02 18:45 | [DIARIO] 📰 Bot D2 no compra MRVL: Stock Market Today: Nasdaq Falls On Nvidia Probe; BAAJA Boosts Energy Stocks (Li (earnings, legal, people)
+2026-12-02 18:46 | [ACTIVA] 🔎 Bot A3 (rebote 20) investiga 161 valores: señal en 13, mira primero: LLY, JNJ, SQQQ, SOXS
+2026-12-02 18:46 | [ACTIVA] 📰 Bot A3 no compra LLY: Illumina secures expanded FDA approval for TruSight™ Oncology Comprehensive as a (regulatory)
+2026-12-02 18:46 | [ACTIVA] 📰 Bot A3 no compra JNJ: J&J's Icotyde Meets Phase II Goal in Crohn's Disease Study (regulatory)
+2026-12-02 18:46 | [ACTIVA] 📋 Bot A3 SQQQ: entra a 42.14, stop 41.71, objetivo 43.00 -> ✅ COMPRA
+2026-12-02 18:46 | [ACTIVA] Bot A3 (rebote 20) COMPRA 142.5415 SQQQ a 42.14 | vida 14,655$
+2026-12-02 18:46 | [ACTIVA] Orden enviada: buy 142.5415 SQQQ (id 1f8d0e7c-9979-402c-b32b-4a7353ad2dbc)
