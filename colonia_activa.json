@@ -5,11 +5,11 @@
     {
       "id": 1,
       "padre": null,
-      "activo": "TSLA",
+      "activo": null,
       "estrategia": "ruptura",
       "p": 30,
-      "efectivo": 8890.799721552008,
-      "acciones": 19.661573,
+      "efectivo": 17273.967518595608,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -18,20 +18,20 @@
       "hoy": "2026-12-02",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 422.31,
-      "stop": 418.78,
-      "meta": 429.37,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
       "perdidas": 0
     },
     {
       "id": 2,
       "padre": null,
-      "activo": "ANT",
+      "activo": null,
       "estrategia": "mañana",
       "p": 0.2,
-      "efectivo": 10110.534957239626,
-      "acciones": 64.802167,
+      "efectivo": 17416.47026546784,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -40,20 +40,20 @@
       "hoy": "2026-12-02",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 111.445,
-      "stop": 110.33,
-      "meta": 113.67,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
       "perdidas": 0
     },
     {
       "id": 3,
       "padre": null,
-      "activo": "KO",
+      "activo": null,
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 8553.050993930905,
-      "acciones": 64.334257,
+      "efectivo": 14624.630595462113,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,11 +62,11 @@
       "hoy": "2026-12-02",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 94.93,
-      "stop": 93.98,
-      "meta": 96.83,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
-      "perdidas": 1
+      "perdidas": 2
     }
   ],
   "eurusd": 1.0856,
@@ -301,16 +301,12 @@
       ]
     }
   },
-  "precios": {
-    "TSLA": 427.07,
-    "ANT": 112.39,
-    "KO": 94.735
-  },
+  "precios": {},
   "cerebro": {
     "a_favor": {
-      "n": 95,
-      "ganadas": 39,
-      "suma": -0.088143
+      "n": 98,
+      "ganadas": 41,
+      "suma": -0.075741
     },
     "en_contra": {
       "n": 24,
