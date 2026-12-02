@@ -70,7 +70,7 @@
     }
   ],
   "precios": {
-    "CRWD": 233.82
+    "CRWD": 234.185
   },
   "eurusd": 1.0856,
   "eurusd_inicio": 1.1193,
@@ -368,6 +368,30 @@
       "media": -0.00876,
       "ganadores": 0.44444,
       "n": 18
+    },
+    "XLE-rebote-10": {
+      "fecha": "2026-12-02",
+      "media": -0.00276,
+      "ganadores": 0.41176,
+      "n": 17
+    },
+    "PFE-rebote-10": {
+      "fecha": "2026-12-02",
+      "media": -0.0053,
+      "ganadores": 0.23529,
+      "n": 17
+    },
+    "COP-rebote-10": {
+      "fecha": "2026-12-02",
+      "media": -0.0057,
+      "ganadores": 0.35714,
+      "n": 14
+    },
+    "COIN-rebote-10": {
+      "fecha": "2026-12-02",
+      "media": -0.00668,
+      "ganadores": 0.31579,
+      "n": 19
     }
   },
   "noticias": {
