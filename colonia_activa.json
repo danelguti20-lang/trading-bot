@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "KO",
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 14666.409261957915,
-      "acciones": 0.0,
+      "efectivo": 8553.050993930905,
+      "acciones": 64.334257,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,9 +62,9 @@
       "hoy": "2026-12-02",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 94.93,
+      "stop": 93.98,
+      "meta": 96.83,
       "contra_cerebro": false,
       "perdidas": 1
     }
@@ -292,11 +292,19 @@
       "hora": "2026-12-02T17:16:47.159358+00:00",
       "malos": 0,
       "titulares": []
+    },
+    "KO": {
+      "hora": "2026-12-02T20:01:24.108785+00:00",
+      "malos": 1,
+      "titulares": [
+        "Warren Buffett's Smartest Move After the 1987 Crash Is a Lesson for This Market Sell-Off"
+      ]
     }
   },
   "precios": {
-    "TSLA": 426.06,
-    "ANT": 111.445
+    "TSLA": 427.45,
+    "ANT": 112.11,
+    "KO": 94.93
   },
   "cerebro": {
     "a_favor": {
