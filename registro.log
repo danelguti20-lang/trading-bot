@@ -5977,3 +5977,8 @@
 2026-12-02 19:46 | [ACTIVA] 📋 Bot A3 AMZN: entra a 261.53, stop 258.91, objetivo 266.77 -> ✅ COMPRA
 2026-12-02 19:46 | [ACTIVA] Bot A3 (rebote 20) COMPRA 23.3358 AMZN a 261.53 | vida 14,663$
 2026-12-02 19:46 | [ACTIVA] Orden enviada: buy 23.3358 AMZN (id 64f74f9d-75e0-4167-ba11-22c355a20f7c)
+2026-12-02 20:00 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 5, 0 con su regla ganando en 30 días
+2026-12-02 20:00 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 11, 0 con su regla ganando en 30 días
+2026-12-02 20:00 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 161 valores: señal en 66, 10 con su regla ganando las últimas sesiones (SOXL +1.25%/día, MRVL +0.40%/día, MU +0.25%/día, ANT +0.25%/día)
+2026-12-02 20:00 | [DIARIO] 🕰️ Bot D2 SOXL: stop 42.60 objetivo 43.90 | con comisión: simulación -0.25R, historia -0.32R (41 casos) -> ❌ no
+2026-12-02 20:00 | [DIARIO] 🕰️ Bot D2 MRVL: stop 151.05 objetivo 155.66 | con comisión: simulación -0.29R, historia -0.50R (32 casos) -> ❌ no
