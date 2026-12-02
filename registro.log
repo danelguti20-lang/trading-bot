@@ -5995,3 +5995,14 @@
 2026-12-02 20:31 | [ACTIVA] 🎯 Bot A2 OBJETIVO: ANT a 110.83 (entró a 108.17).
 2026-12-02 20:31 | [ACTIVA] Bot A2 (mañana 0.2) VENDE 65.7542 ANT a 110.83 | vida 17,340$
 2026-12-02 20:31 | [ACTIVA] Orden enviada: sell 65.7542 ANT (id 306b4909-4cba-43ca-ae8d-0fe2ddedae21)
+2026-12-02 20:45 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 5, 0 con su regla ganando en 30 días
+2026-12-02 20:45 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 11, 0 con su regla ganando en 30 días
+2026-12-02 20:45 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 162 valores: señal en 73, 11 con su regla ganando las últimas sesiones (SOXL +1.25%/día, MRVL +0.40%/día, MU +0.25%/día, ANT +0.25%/día)
+2026-12-02 20:45 | [DIARIO] 🕰️ Bot D2 SOXL: stop 42.89 objetivo 44.21 | con comisión: simulación -0.30R, historia -0.32R (41 casos) -> ❌ no
+2026-12-02 20:45 | [DIARIO] 🕰️ Bot D2 MRVL: stop 151.55 objetivo 156.17 | con comisión: simulación -0.23R, historia -0.50R (32 casos) -> ❌ no
+2026-12-02 20:46 | [ACTIVA] 🔎 Bot A2 (mañana 0.2) investiga 162 valores: señal en 79, mira primero: ANT, SPY, MU, AMD
+2026-12-02 20:46 | [ACTIVA] 📋 Bot A2 ANT: entra a 111.44, stop 110.33, objetivo 113.67 -> ✅ COMPRA
+2026-12-02 20:46 | [ACTIVA] Bot A2 (mañana 0.2) COMPRA 64.8022 ANT a 111.44 | vida 17,332$
+2026-12-02 20:46 | [ACTIVA] Bot A3 (rebote 20) VENDE 23.3358 AMZN a 261.94 | vida 14,666$
+2026-12-02 20:46 | [ACTIVA] Orden enviada: sell 23.3358 AMZN (id 4f71f1dc-b43c-4a21-a0bd-13b09a9b960c)
+2026-12-02 20:46 | [ACTIVA] Orden enviada: buy 64.8022 ANT (id 5fdbb104-901b-491c-94ef-bd2e76f5481e)

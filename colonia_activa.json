@@ -27,14 +27,36 @@
     {
       "id": 2,
       "padre": null,
-      "activo": null,
+      "activo": "ANT",
       "estrategia": "mañana",
       "p": 0.2,
-      "efectivo": 17339.63433605594,
-      "acciones": 0.0,
+      "efectivo": 10110.534957239626,
+      "acciones": 64.802167,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
+      "nacido": "2026-11-11",
+      "hijos": 0,
+      "hoy": "2026-12-02",
+      "operado_hoy": true,
+      "descansa": false,
+      "entrada": 111.445,
+      "stop": 110.33,
+      "meta": 113.67,
+      "contra_cerebro": false,
+      "perdidas": 0
+    },
+    {
+      "id": 3,
+      "padre": null,
+      "activo": null,
+      "estrategia": "rebote",
+      "p": 20,
+      "efectivo": 14666.409261957915,
+      "acciones": 0.0,
+      "referencia": 16666.67,
+      "inicial": 16666.67,
+      "estado": "herido",
       "nacido": "2026-11-11",
       "hijos": 0,
       "hoy": "2026-12-02",
@@ -44,29 +66,7 @@
       "stop": null,
       "meta": null,
       "contra_cerebro": false,
-      "perdidas": 0
-    },
-    {
-      "id": 3,
-      "padre": null,
-      "activo": "AMZN",
-      "estrategia": "rebote",
-      "p": 20,
-      "efectivo": 8560.054764961875,
-      "acciones": 23.335816,
-      "referencia": 16666.67,
-      "inicial": 16666.67,
-      "estado": "herido",
-      "nacido": "2026-11-11",
-      "hijos": 0,
-      "hoy": "2026-12-02",
-      "operado_hoy": true,
-      "descansa": false,
-      "entrada": 261.53,
-      "stop": 258.91,
-      "meta": 266.77,
-      "contra_cerebro": false,
-      "perdidas": 0
+      "perdidas": 1
     }
   ],
   "eurusd": 1.0856,
@@ -242,7 +242,7 @@
       "titulares": []
     },
     "ANT": {
-      "hora": "2026-12-02T17:16:46.532410+00:00",
+      "hora": "2026-12-02T19:46:09.097270+00:00",
       "malos": 0,
       "titulares": []
     },
@@ -295,14 +295,14 @@
     }
   },
   "precios": {
-    "TSLA": 425.58,
-    "AMZN": 261.175
+    "TSLA": 426.06,
+    "ANT": 111.445
   },
   "cerebro": {
     "a_favor": {
-      "n": 94,
+      "n": 95,
       "ganadas": 39,
-      "suma": -0.087688
+      "suma": -0.088143
     },
     "en_contra": {
       "n": 24,
