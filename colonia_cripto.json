@@ -35,137 +35,129 @@
     {
       "id": 3,
       "padre": null,
-      "activo": "TRUMP/USD",
+      "activo": null,
       "estrategia": "rebote",
       "p": 10,
-      "efectivo": 918.8972435805008,
-      "acciones": 20858.645462369,
+      "efectivo": 18351.414238986268,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
       "nacido": "2026-11-09",
       "hijos": 0,
-      "entrada": 0.83493
+      "entrada": null
     }
   ],
   "dia": "2026-12-02",
   "memoria": {
     "DOGE/USD-tendencia-48": {
-      "hora": "2026-12-01 23:00:00+00:00",
+      "hora": "2026-12-02 00:00:00+00:00",
       "n": 23,
       "media": -0.01023,
       "total": -0.21119,
       "ganadores": 0.04348
     },
     "HYPE/USD-tendencia-48": {
-      "hora": "2026-12-01 23:00:00+00:00",
-      "n": 26,
-      "media": -0.00888,
-      "total": -0.20859,
-      "ganadores": 0.15385
-    },
-    "SUSHI/USD-tendencia-48": {
-      "hora": "2026-12-01 22:00:00+00:00",
-      "n": 27,
-      "media": -0.01189,
-      "total": -0.27743,
-      "ganadores": 0.03704
+      "hora": "2026-12-02 00:00:00+00:00",
+      "n": 25,
+      "media": -0.00884,
+      "total": -0.20073,
+      "ganadores": 0.16
     },
     "SKY/USD-tendencia-48": {
-      "hora": "2026-12-01 23:00:00+00:00",
+      "hora": "2026-12-02 00:00:00+00:00",
       "n": 17,
       "media": -0.00511,
       "total": -0.10308,
       "ganadores": 0.11765
     },
     "AAVE/USD-tendencia-48": {
-      "hora": "2026-12-01 23:00:00+00:00",
+      "hora": "2026-12-02 00:00:00+00:00",
       "n": 28,
-      "media": -0.01269,
-      "total": -0.30198,
+      "media": -0.01288,
+      "total": -0.30563,
       "ganadores": 0.03571
     },
     "DOT/USD-tendencia-48": {
-      "hora": "2026-12-01 23:00:00+00:00",
+      "hora": "2026-12-02 00:00:00+00:00",
       "n": 27,
       "media": -0.01321,
       "total": -0.3024,
       "ganadores": 0.03704
     },
     "TRUMP/USD-tendencia-48": {
-      "hora": "2026-12-01 23:00:00+00:00",
+      "hora": "2026-12-02 00:00:00+00:00",
       "n": 41,
-      "media": -0.10749,
-      "total": -0.9945,
+      "media": -0.10763,
+      "total": -0.99453,
       "ganadores": 0.0
     },
     "UNI/USD-tendencia-48": {
-      "hora": "2026-12-01 23:00:00+00:00",
+      "hora": "2026-12-02 00:00:00+00:00",
       "n": 25,
-      "media": -0.00884,
-      "total": -0.20039,
+      "media": -0.00924,
+      "total": -0.20851,
       "ganadores": 0.16
     },
     "SOL/USD-tendencia-48": {
-      "hora": "2026-12-01 23:00:00+00:00",
+      "hora": "2026-12-02 00:00:00+00:00",
       "n": 22,
       "media": -0.00978,
       "total": -0.19521,
       "ganadores": 0.13636
     },
     "ARB/USD-tendencia-48": {
-      "hora": "2026-12-01 23:00:00+00:00",
+      "hora": "2026-12-02 00:00:00+00:00",
       "n": 20,
       "media": -0.01143,
       "total": -0.20622,
       "ganadores": 0.15
     },
     "CRV/USD-tendencia-48": {
-      "hora": "2026-12-01 23:00:00+00:00",
+      "hora": "2026-12-02 00:00:00+00:00",
       "n": 21,
       "media": -0.01297,
       "total": -0.24067,
       "ganadores": 0.04762
     },
     "ADA/USD-tendencia-48": {
-      "hora": "2026-12-01 23:00:00+00:00",
+      "hora": "2026-12-02 00:00:00+00:00",
       "n": 34,
       "media": -0.01122,
       "total": -0.31912,
       "ganadores": 0.05882
     },
     "LDO/USD-tendencia-48": {
-      "hora": "2026-12-01 22:00:00+00:00",
-      "n": 29,
-      "media": -0.01019,
-      "total": -0.25762,
-      "ganadores": 0.06897
+      "hora": "2026-12-02 00:00:00+00:00",
+      "n": 30,
+      "media": -0.00976,
+      "total": -0.25561,
+      "ganadores": 0.06667
     },
     "ONDO/USD-tendencia-48": {
-      "hora": "2026-12-01 23:00:00+00:00",
+      "hora": "2026-12-02 00:00:00+00:00",
       "n": 23,
       "media": -0.00927,
       "total": -0.19377,
       "ganadores": 0.13043
     },
     "XRP/USD-tendencia-48": {
-      "hora": "2026-12-01 23:00:00+00:00",
+      "hora": "2026-12-02 00:00:00+00:00",
       "n": 28,
       "media": -0.0097,
       "total": -0.23933,
       "ganadores": 0.14286
     },
-    "XTZ/USD-tendencia-48": {
-      "hora": "2026-12-01 22:00:00+00:00",
-      "n": 26,
-      "media": -0.00958,
-      "total": -0.22444,
-      "ganadores": 0.11538
+    "BCH/USD-tendencia-48": {
+      "hora": "2026-12-02 00:00:00+00:00",
+      "n": 25,
+      "media": -0.00966,
+      "total": -0.21624,
+      "ganadores": 0.12
     }
   },
   "precios": {
-    "PAXG/USD": 3597.2133525,
-    "TRUMP/USD": 0.8346555
+    "PAXG/USD": 3597.7633525
   },
   "eurusd": 1.0907,
   "eurusd_inicio": 1.1193
