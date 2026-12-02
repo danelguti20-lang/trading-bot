@@ -5922,3 +5922,10 @@
 2026-12-02 18:16 | [ACTIVA] Orden enviada: buy 65.7542 ANT (id 70662a5d-cdf0-461e-a053-5c7d8271ff71)
 2026-12-02 18:16 | [ACTIVA] Orden enviada: buy 59.9545 EFA (id 54e87936-27a1-4dfc-8028-71297165b70d)
 2026-12-02 18:16 | [ACTIVA] Orden enviada: buy 19.6616 TSLA (id 99acf058-f30d-40be-9766-f90130ece36f)
+2026-12-02 18:30 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 11, 0 con su regla ganando en 30 días
+2026-12-02 18:30 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 1, 0 con su regla ganando en 30 días
+2026-12-02 18:30 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 161 valores: señal en 71, 9 con su regla ganando las últimas sesiones (SOXL +1.25%/día, MRVL +0.40%/día, MU +0.25%/día, ANT +0.25%/día)
+2026-12-02 18:30 | [DIARIO] 🕰️ Bot D2 SOXL: stop 42.63 objetivo 43.95 | con comisión: simulación -0.36R, historia -0.32R (41 casos) -> ❌ no
+2026-12-02 18:30 | [DIARIO] 📰 Bot D2 no compra MRVL: Stock Market Today: Nasdaq Falls On Nvidia Probe; BAAJA Boosts Energy Stocks (Li (earnings, legal, people)
+2026-12-02 18:31 | [ACTIVA] Bot A3 (rebote 20) VENDE 59.9545 EFA a 101.81 | vida 14,661$
+2026-12-02 18:31 | [ACTIVA] Orden enviada: sell 59.9545 EFA (id ac31e5ea-28d2-4f05-b6bd-bfecf8ce9135)

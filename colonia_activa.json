@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": "EFA",
+      "activo": null,
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 8563.681991542442,
-      "acciones": 59.95455,
+      "efectivo": 14661.251281329693,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,11 +62,11 @@
       "hoy": "2026-12-02",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 101.77,
-      "stop": 100.75,
-      "meta": 103.81,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
-      "perdidas": 0
+      "perdidas": 1
     }
   ],
   "eurusd": 1.0856,
@@ -295,15 +295,14 @@
     }
   },
   "precios": {
-    "TSLA": 422.31,
-    "ANT": 108.17,
-    "EFA": 101.77
+    "TSLA": 421.555,
+    "ANT": 108.88
   },
   "cerebro": {
     "a_favor": {
-      "n": 91,
+      "n": 92,
       "ganadas": 37,
-      "suma": -0.109843
+      "suma": -0.1115
     },
     "en_contra": {
       "n": 24,
