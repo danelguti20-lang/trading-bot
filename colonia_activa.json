@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "AMZN",
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 14669.173739400354,
-      "acciones": 0.0,
+      "efectivo": 8560.054764961875,
+      "acciones": 23.335816,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,9 +62,9 @@
       "hoy": "2026-12-02",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 261.53,
+      "stop": 258.91,
+      "meta": 266.77,
       "contra_cerebro": false,
       "perdidas": 0
     }
@@ -167,7 +167,7 @@
       "titulares": []
     },
     "AMZN": {
-      "hora": "2026-12-01T18:16:30.876242+00:00",
+      "hora": "2026-12-02T18:46:11.201583+00:00",
       "malos": 0,
       "titulares": []
     },
@@ -295,8 +295,9 @@
     }
   },
   "precios": {
-    "TSLA": 424.6,
-    "ANT": 109.96
+    "TSLA": 424.53,
+    "ANT": 109.96,
+    "AMZN": 261.53
   },
   "cerebro": {
     "a_favor": {

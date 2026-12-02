@@ -5961,3 +5961,19 @@
 2026-12-02 19:30 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 161 valores: señal en 7, 0 con su regla ganando las últimas sesiones
 2026-12-02 19:31 | [ACTIVA] Bot A3 (rebote 20) VENDE 142.5415 SQQQ a 42.28 | vida 14,669$
 2026-12-02 19:31 | [ACTIVA] Orden enviada: sell 142.5415 SQQQ (id 74400c8b-25f8-4918-879d-7dd94d3d84a7)
+2026-12-02 19:45 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 11, 0 con su regla ganando en 30 días
+2026-12-02 19:45 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 1, 0 con su regla ganando en 30 días
+2026-12-02 19:45 | [DIARIO] 🎯 Bot D1 OBJETIVO: CRWD a 235.78 (entró a 230.79).
+2026-12-02 19:45 | [DIARIO] Bot D1 (ruptura 30) VENDE 30.9191 CRWD a 235.78 | vida 17,279$
+2026-12-02 19:45 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 161 valores: señal en 71, 11 con su regla ganando las últimas sesiones (SOXL +1.25%/día, MRVL +0.40%/día, MU +0.25%/día, ANT +0.25%/día)
+2026-12-02 19:45 | [DIARIO] 🕰️ Bot D2 SOXL: stop 42.91 objetivo 44.23 | con comisión: simulación -0.27R, historia -0.32R (41 casos) -> ❌ no
+2026-12-02 19:45 | [DIARIO] 🕰️ Bot D2 MRVL: stop 151.87 objetivo 156.47 | con comisión: simulación -0.27R, historia -0.50R (32 casos) -> ❌ no
+2026-12-02 19:45 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 161 valores: señal en 17, 2 con su regla ganando las últimas sesiones (WMT -0.17%/día, SCHW -0.19%/día)
+2026-12-02 19:45 | [DIARIO] 🕰️ Bot D3 WMT: stop 126.36 objetivo 130.20 | con comisión: simulación -0.22R, historia -0.02R (35 casos) -> ✅ COMPRA
+2026-12-02 19:45 | [DIARIO] Bot D3 (rebote 10) COMPRA 51.5848 WMT a 127.64 | vida 15,833$
+2026-12-02 19:45 | [DIARIO] Orden enviada: sell 30.9191 CRWD (id 7d1e181f-9dda-42a7-ab58-05bbda207d5f)
+2026-12-02 19:45 | [DIARIO] Orden enviada: buy 51.5848 WMT (id c081038d-13bc-424e-8442-a104b7d6d359)
+2026-12-02 19:46 | [ACTIVA] 🔎 Bot A3 (rebote 20) investiga 161 valores: señal en 47, mira primero: AMZN, GOOGL, META, XLV
+2026-12-02 19:46 | [ACTIVA] 📋 Bot A3 AMZN: entra a 261.53, stop 258.91, objetivo 266.77 -> ✅ COMPRA
+2026-12-02 19:46 | [ACTIVA] Bot A3 (rebote 20) COMPRA 23.3358 AMZN a 261.53 | vida 14,663$
+2026-12-02 19:46 | [ACTIVA] Orden enviada: buy 23.3358 AMZN (id 64f74f9d-75e0-4167-ba11-22c355a20f7c)
