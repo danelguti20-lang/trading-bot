@@ -51,17 +51,17 @@
   "dia": "2026-12-03",
   "memoria": {
     "ARB/USD-tendencia-48": {
-      "hora": "2026-12-02 22:00:00+00:00",
-      "n": 20,
-      "media": -0.01143,
-      "total": -0.20622,
-      "ganadores": 0.15
+      "hora": "2026-12-03 00:00:00+00:00",
+      "n": 21,
+      "media": -0.00876,
+      "total": -0.17087,
+      "ganadores": 0.19048
     },
     "PAXG/USD-tendencia-48": {
-      "hora": "2026-12-02 23:00:00+00:00",
+      "hora": "2026-12-03 00:00:00+00:00",
       "n": 24,
-      "media": -0.00578,
-      "total": -0.13087,
+      "media": -0.00573,
+      "total": -0.1297,
       "ganadores": 0.125
     },
     "PEPE/USD-rebote-10": {
@@ -273,11 +273,25 @@
       "media": -0.00501,
       "total": -0.17817,
       "ganadores": 0.48649
+    },
+    "BCH/USD-tendencia-48": {
+      "hora": "2026-12-03 00:00:00+00:00",
+      "n": 27,
+      "media": -0.00935,
+      "total": -0.22479,
+      "ganadores": 0.11111
+    },
+    "XTZ/USD-tendencia-48": {
+      "hora": "2026-12-03 00:00:00+00:00",
+      "n": 31,
+      "media": -0.00948,
+      "total": -0.25845,
+      "ganadores": 0.09677
     }
   },
   "precios": {
-    "PAXG/USD": 3626.075,
-    "TRUMP/USD": 0.768875
+    "PAXG/USD": 3622.635,
+    "TRUMP/USD": 0.77148
   },
   "eurusd": 1.0856,
   "eurusd_inicio": 1.1193
