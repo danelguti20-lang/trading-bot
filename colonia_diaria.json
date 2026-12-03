@@ -576,6 +576,66 @@
       "media": -0.00407,
       "ganadores": 0.47059,
       "n": 17
+    },
+    "PANW-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": 0.00372,
+      "ganadores": 0.5,
+      "n": 14
+    },
+    "CSCO-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00635,
+      "ganadores": 0.375,
+      "n": 16
+    },
+    "XLK-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00751,
+      "ganadores": 0.375,
+      "n": 16
+    },
+    "HOOD-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00775,
+      "ganadores": 0.33333,
+      "n": 18
+    },
+    "DELL-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.0122,
+      "ganadores": 0.22222,
+      "n": 18
+    },
+    "COIN-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00503,
+      "ganadores": 0.36842,
+      "n": 19
+    },
+    "GS-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00659,
+      "ganadores": 0.33333,
+      "n": 15
+    },
+    "QCOM-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.0069,
+      "ganadores": 0.33333,
+      "n": 18
+    },
+    "SMCI-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": 0.00067,
+      "ganadores": 0.5,
+      "n": 18
+    },
+    "IONQ-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00091,
+      "ganadores": 0.58824,
+      "n": 17
     }
   },
   "noticias": {
