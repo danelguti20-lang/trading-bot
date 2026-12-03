@@ -6218,3 +6218,15 @@
 2026-12-03 16:32 | [SKILL] 🕰️ IBIT: entrada 30.39 stop 30.04 objetivo 31.09 | objetivo antes 7%, stop antes 44% | con comisión: simulación -0.29R, historia -0.28R (37 casos) -> ❌ no
 2026-12-03 16:32 | [SKILL] 🕰️ PANW: entrada 467.09 stop 455.43 objetivo 490.41 | objetivo antes 2%, stop antes 17% | con comisión: simulación +0.00R, historia +0.09R (31 casos) -> ❌ no
 2026-12-03 16:32 | [SKILL] 🕰️ KRE: entrada 66.78 stop 66.40 objetivo 67.54 | objetivo antes 9%, stop antes 55% | con comisión: simulación -0.57R, historia -0.63R (24 casos) -> ❌ no
+2026-12-03 16:45 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 6, 0 con su regla ganando en 30 días
+2026-12-03 16:46 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 167 valores: señal en 7, 0 con su regla ganando las últimas sesiones
+2026-12-03 16:46 | [ACTIVA] 🔎 Bot A3 (rebote 20) investiga 169 valores: señal en 23, mira primero: CRM, BAC, XLV, LLY
+2026-12-03 16:46 | [ACTIVA] 📋 Bot A3 CRM: entra a 172.59, stop 170.86, objetivo 176.05 -> ✅ COMPRA
+2026-12-03 16:46 | [ACTIVA] Bot A3 (rebote 20) COMPRA 35.3419 CRM a 172.59 | vida 14,662$
+2026-12-03 16:46 | [ACTIVA] Orden enviada: buy 35.3419 CRM (id 2032c859-c980-4392-933f-f1be7821df2d)
+2026-12-03 16:47 | [SKILL] 🔎 Escáner 10:46: 82 roturas, 7 recientes para estudiar.
+2026-12-03 16:47 | [SKILL]   trader-timemachine/timemachine.py sin respuesta: timemachine.py: only 7 full session(s) of ANT before 2026-12-03 in the data; the time machine needs at least 20
+2026-12-03 16:47 | [SKILL] 🕰️ ARM: entrada 179.91 stop 176.89 objetivo 185.95 | objetivo antes 20%, stop antes 47% | con comisión: simulación -0.04R, historia -0.39R (28 casos) -> ❌ no
+2026-12-03 16:47 | [SKILL]   trader-timemachine/timemachine.py sin respuesta: timemachine.py: only 7 full session(s) of ARQQ before 2026-12-03 in the data; the time machine needs at least 20
+2026-12-03 16:47 | [SKILL] 🕰️ CRWD: entrada 273.87 stop 266.82 objetivo 287.97 | objetivo antes 2%, stop antes 16% | con comisión: simulación +0.04R, historia +0.16R (33 casos) -> ❌ no
+2026-12-03 16:47 | [SKILL] 🕰️ EWJ: entrada 91.51 stop 91.32 objetivo 91.89 | objetivo antes 29%, stop antes 71% | con comisión: simulación -1.10R, historia -0.87R (40 casos) -> ❌ no

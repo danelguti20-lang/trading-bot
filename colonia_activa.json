@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "CRM",
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 14668.145471842285,
-      "acciones": 0.0,
+      "efectivo": 8562.393684537115,
+      "acciones": 35.341863,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,9 +62,9 @@
       "hoy": "2026-12-03",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 172.59,
+      "stop": 170.86,
+      "meta": 176.05,
       "contra_cerebro": false,
       "perdidas": 0
     }
@@ -304,10 +304,18 @@
       "hora": "2026-12-03T15:02:43.522019+00:00",
       "malos": 0,
       "titulares": []
+    },
+    "CRM": {
+      "hora": "2026-12-03T15:46:35.718639+00:00",
+      "malos": 1,
+      "titulares": [
+        "Salesforce Sinks 10% on Soft Fourth-Quarter Guidance: Analyst Calls It “A Good House in a Bad Neighborhood”"
+      ]
     }
   },
   "precios": {
-    "HYG": 76.315
+    "HYG": 76.3,
+    "CRM": 172.59
   },
   "cerebro": {
     "a_favor": {
