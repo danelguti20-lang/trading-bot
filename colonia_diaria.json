@@ -774,6 +774,24 @@
       "media": -0.0076,
       "ganadores": 0.07143,
       "n": 14
+    },
+    "C-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00473,
+      "ganadores": 0.3125,
+      "n": 16
+    },
+    "MS-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00628,
+      "ganadores": 0.29412,
+      "n": 17
+    },
+    "SBUX-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.0034,
+      "ganadores": 0.35294,
+      "n": 17
     }
   },
   "noticias": {
