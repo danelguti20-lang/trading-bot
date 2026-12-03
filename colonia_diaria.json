@@ -648,6 +648,66 @@
       "media": -0.00906,
       "ganadores": 0.33333,
       "n": 15
+    },
+    "QQQ-mañana-0.3": {
+      "fecha": "2026-12-03",
+      "media": -0.00051,
+      "ganadores": 0.25,
+      "n": 8
+    },
+    "MU-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.01015,
+      "ganadores": 0.35294,
+      "n": 17
+    },
+    "AMD-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00945,
+      "ganadores": 0.4,
+      "n": 15
+    },
+    "AMZN-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00344,
+      "ganadores": 0.33333,
+      "n": 18
+    },
+    "INTC-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.01079,
+      "ganadores": 0.125,
+      "n": 16
+    },
+    "QQQ-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.0057,
+      "ganadores": 0.375,
+      "n": 16
+    },
+    "CRWD-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": 0.00132,
+      "ganadores": 0.4,
+      "n": 15
+    },
+    "SMH-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.0047,
+      "ganadores": 0.47059,
+      "n": 17
+    },
+    "MRVL-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00982,
+      "ganadores": 0.3125,
+      "n": 16
+    },
+    "SOXL-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.03484,
+      "ganadores": 0.3125,
+      "n": 16
     }
   },
   "noticias": {
