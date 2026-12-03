@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "SQQQ",
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 14726.73574245163,
-      "acciones": 0.0,
+      "efectivo": 8658.98115113321,
+      "acciones": 146.453078,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,9 +62,9 @@
       "hoy": "2026-12-03",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 41.39,
+      "stop": 40.97,
+      "meta": 42.23,
       "contra_cerebro": false,
       "perdidas": 0
     }
@@ -202,7 +202,7 @@
       "titulares": []
     },
     "SQQQ": {
-      "hora": "2026-12-02T17:46:09.135862+00:00",
+      "hora": "2026-12-03T16:16:59.042805+00:00",
       "malos": 0,
       "titulares": []
     },
@@ -314,7 +314,8 @@
     }
   },
   "precios": {
-    "HYG": 76.295
+    "HYG": 76.305,
+    "SQQQ": 41.39
   },
   "cerebro": {
     "a_favor": {

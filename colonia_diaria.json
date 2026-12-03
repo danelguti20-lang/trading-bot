@@ -5,11 +5,11 @@
     {
       "id": 1,
       "padre": null,
-      "activo": "KLAC",
+      "activo": null,
       "estrategia": "ruptura",
       "p": 30,
-      "efectivo": 10078.034385305235,
-      "acciones": 47.372953,
+      "efectivo": 17441.421384817964,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -18,9 +18,9 @@
       "hoy": "2026-12-03",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 151.85,
-      "stop": 150.33,
-      "meta": 154.89,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
       "perdidas": 0
     },
@@ -69,9 +69,7 @@
       "perdidas": 1
     }
   ],
-  "precios": {
-    "KLAC": 154.26
-  },
+  "precios": {},
   "eurusd": 1.0827,
   "eurusd_inicio": 1.1193,
   "memoria": {
@@ -392,6 +390,24 @@
       "media": -0.00387,
       "ganadores": 0.35294,
       "n": 17
+    },
+    "SPDN-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.0026,
+      "ganadores": 0.3125,
+      "n": 16
+    },
+    "TLT-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00319,
+      "ganadores": 0.0,
+      "n": 15
+    },
+    "PEP-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00229,
+      "ganadores": 0.27778,
+      "n": 18
     }
   },
   "noticias": {
@@ -595,9 +611,9 @@
   },
   "cerebro": {
     "a_favor": {
-      "n": 58,
-      "ganadas": 29,
-      "suma": -0.014823
+      "n": 59,
+      "ganadas": 30,
+      "suma": 0.007757
     },
     "en_contra": {
       "n": 6,

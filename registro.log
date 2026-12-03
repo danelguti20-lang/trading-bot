@@ -6240,3 +6240,18 @@
 2026-12-03 17:03 | [SKILL] 🕰️ USO: entrada 142.01 stop 141.50 objetivo 143.03 | objetivo antes 39%, stop antes 61% | con comisión: simulación -0.38R, historia -0.43R (47 casos) -> ❌ no
 2026-12-03 17:03 | [SKILL] 🕰️ MU: entrada 757.52 stop 746.97 objetivo 778.62 | objetivo antes 19%, stop antes 50% | con comisión: simulación -0.12R, historia -0.11R (30 casos) -> ❌ no
 2026-12-03 17:03 | [SKILL] 🕰️ NVDA: entrada 150.05 stop 147.82 objetivo 154.51 | objetivo antes 5%, stop antes 40% | con comisión: simulación -0.29R, historia -0.37R (29 casos) -> ❌ no
+2026-12-03 17:16 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 9, 0 con su regla ganando en 30 días
+2026-12-03 17:16 | [DIARIO] 🎯 Bot D1 OBJETIVO: KLAC a 155.59 (entró a 151.85).
+2026-12-03 17:16 | [DIARIO] Bot D1 (ruptura 30) VENDE 47.3730 KLAC a 155.59 | vida 17,441$
+2026-12-03 17:16 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 165 valores: señal en 8, 0 con su regla ganando las últimas sesiones
+2026-12-03 17:16 | [DIARIO] Orden enviada: sell 47.3730 KLAC (id b0903349-f0bd-4ae2-b81e-a52f0518085a)
+2026-12-03 17:16 | [ACTIVA] 🔎 Bot A3 (rebote 20) investiga 165 valores: señal en 18, mira primero: SQQQ, SPDN, TLT, EWZ
+2026-12-03 17:16 | [ACTIVA] 📋 Bot A3 SQQQ: entra a 41.39, stop 40.97, objetivo 42.23 -> ✅ COMPRA
+2026-12-03 17:16 | [ACTIVA] Bot A3 (rebote 20) COMPRA 146.4531 SQQQ a 41.39 | vida 14,721$
+2026-12-03 17:16 | [ACTIVA] Orden enviada: buy 146.4531 SQQQ (id 30326108-0b8d-4959-b0d3-28eeeecdf2d9)
+2026-12-03 17:17 | [SKILL] 🔎 Escáner 11:17: 90 roturas, 5 recientes para estudiar.
+2026-12-03 17:17 | [SKILL] 🕰️ AMZN: entrada 259.85 stop 257.08 objetivo 265.39 | objetivo antes 4%, stop antes 31% | con comisión: simulación -0.22R, historia -0.30R (38 casos) -> ❌ no
+2026-12-03 17:17 | [SKILL] 🕰️ DELL: entrada 382.42 stop 373.66 objetivo 399.94 | objetivo antes 3%, stop antes 29% | con comisión: simulación -0.18R, historia -0.03R (26 casos) -> ❌ no
+2026-12-03 17:17 | [SKILL] 📰 JPM descartada por noticias: AstraZeneca tops JPMorgan's pharma picks as $20 billion drug pipeline offers growth potent (regulatory)
+2026-12-03 17:17 | [SKILL] 🕰️ GOOGL: entrada 291.46 stop 290.09 objetivo 294.20 | objetivo antes 26%, stop antes 66% | con comisión: simulación -0.54R, historia -0.58R (32 casos) -> ❌ no
+2026-12-03 17:17 | [SKILL] 🕰️ MS: entrada 174.17 stop 172.57 objetivo 177.37 | objetivo antes 8%, stop antes 35% | con comisión: simulación -0.19R, historia -0.45R (26 casos) -> ❌ no
