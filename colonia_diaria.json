@@ -636,6 +636,18 @@
       "media": -0.00091,
       "ganadores": 0.58824,
       "n": 17
+    },
+    "ANET-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00709,
+      "ganadores": 0.47059,
+      "n": 17
+    },
+    "NKE-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00906,
+      "ganadores": 0.33333,
+      "n": 15
     }
   },
   "noticias": {

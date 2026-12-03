@@ -6321,3 +6321,9 @@
 2026-12-03 19:16 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 163 valores: señal en 19, 3 con su regla ganando las últimas sesiones (PANW +0.37%/día, SMCI +0.07%/día, IONQ -0.09%/día)
 2026-12-03 19:16 | [DIARIO] 📰 Bot D3 no compra PANW: CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle (risk)
 2026-12-03 19:16 | [DIARIO] 🕰️ Bot D3 SMCI: stop 25.91 objetivo 26.71 | con comisión: simulación -0.15R, historia -0.30R (31 casos) -> ❌ no
+2026-12-03 19:31 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 4, 0 con su regla ganando en 30 días
+2026-12-03 19:31 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 1, 0 con su regla ganando en 30 días
+2026-12-03 19:31 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 163 valores: señal en 93, 9 con su regla ganando las últimas sesiones (ANT +0.96%/día, NVDA +0.26%/día, SNDK +0.21%/día, TSLA +0.12%/día)
+2026-12-03 19:31 | [SKILL]   trader-timemachine/timemachine.py sin respuesta: timemachine.py: only 7 full session(s) of ANT before 2026-12-03 in the data; the time machine needs at least 20
+2026-12-03 19:31 | [DIARIO] 📰 Bot D2 no compra NVDA: California’s AG Bonta Bets “NO” on Kalshi in Latest Lawsuit (legal)
+2026-12-03 19:31 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 163 valores: señal en 8, 0 con su regla ganando las últimas sesiones
