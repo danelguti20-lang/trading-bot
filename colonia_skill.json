@@ -50,7 +50,12 @@
       "WMT",
       "XBI",
       "IWM",
-      "PG"
+      "PG",
+      "BITX",
+      "EWG",
+      "IBIT",
+      "PANW",
+      "KRE"
     ]
   }
 }

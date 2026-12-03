@@ -70,7 +70,7 @@
     }
   ],
   "precios": {
-    "KLAC": 151.85
+    "KLAC": 153.01
   },
   "eurusd": 1.0827,
   "eurusd_inicio": 1.1193,
@@ -320,6 +320,36 @@
       "media": -0.00834,
       "ganadores": 0.26667,
       "n": 15
+    },
+    "SCHW-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00226,
+      "ganadores": 0.53333,
+      "n": 15
+    },
+    "SOXS-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.01297,
+      "ganadores": 0.4,
+      "n": 15
+    },
+    "BBW-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.01566,
+      "ganadores": 0.25,
+      "n": 4
+    },
+    "JEM-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": 0.14104,
+      "ganadores": 1.0,
+      "n": 1
+    },
+    "IONZ-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": 0.0,
+      "ganadores": 0.0,
+      "n": 0
     }
   },
   "noticias": {
