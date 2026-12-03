@@ -40,35 +40,12 @@
   "trades_hoy": 0,
   "resultado_hoy": 0.0,
   "vistos_hoy": {
-    "2026-12-01": [
-      "ABTC",
+    "2026-12-03": [
       "AMAT",
-      "CRM",
-      "GDX",
-      "LRCX",
-      "BA",
-      "DIS",
-      "JEM",
-      "MU",
-      "NOW",
-      "IBM",
-      "DELL",
-      "SPDN",
-      "DIA",
-      "MDY",
-      "HON",
-      "LMT",
-      "LOW",
-      "GE",
       "CAT",
-      "GS",
-      "IWM",
-      "SHOP",
-      "CRWD",
-      "FDX",
-      "TGT",
-      "TXN",
-      "GM"
+      "KLAC",
+      "QQQ",
+      "SNDK"
     ]
   }
 }

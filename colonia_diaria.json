@@ -70,7 +70,7 @@
     }
   ],
   "precios": {},
-  "eurusd": 1.0856,
+  "eurusd": 1.0827,
   "eurusd_inicio": 1.1193,
   "memoria": {
     "KRE-rebote-10": {
@@ -144,6 +144,90 @@
       "media": -0.00412,
       "ganadores": 0.47059,
       "n": 17
+    },
+    "HYG-ruptura-30": {
+      "fecha": "2026-12-03",
+      "media": -0.00176,
+      "ganadores": 0.125,
+      "n": 8
+    },
+    "PLTR-ruptura-30": {
+      "fecha": "2026-12-03",
+      "media": 0.00125,
+      "ganadores": 0.42857,
+      "n": 7
+    },
+    "XLRE-ruptura-30": {
+      "fecha": "2026-12-03",
+      "media": -0.00257,
+      "ganadores": 0.33333,
+      "n": 9
+    },
+    "KO-ruptura-30": {
+      "fecha": "2026-12-03",
+      "media": -0.00492,
+      "ganadores": 0.33333,
+      "n": 12
+    },
+    "KLAC-ruptura-30": {
+      "fecha": "2026-12-03",
+      "media": 0.00592,
+      "ganadores": 0.42857,
+      "n": 7
+    },
+    "C-ruptura-30": {
+      "fecha": "2026-12-03",
+      "media": -0.00327,
+      "ganadores": 0.375,
+      "n": 8
+    },
+    "VGK-ruptura-30": {
+      "fecha": "2026-12-03",
+      "media": 0.00043,
+      "ganadores": 0.5,
+      "n": 8
+    },
+    "ORCL-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00683,
+      "ganadores": 0.5,
+      "n": 16
+    },
+    "EWZ-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00675,
+      "ganadores": 0.25,
+      "n": 16
+    },
+    "CMCSA-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00372,
+      "ganadores": 0.16667,
+      "n": 18
+    },
+    "BA-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00566,
+      "ganadores": 0.375,
+      "n": 16
+    },
+    "OXY-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00529,
+      "ganadores": 0.28571,
+      "n": 14
+    },
+    "USO-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.0054,
+      "ganadores": 0.5,
+      "n": 14
+    },
+    "BITX-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.01053,
+      "ganadores": 0.44444,
+      "n": 18
     }
   },
   "noticias": {

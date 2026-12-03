@@ -6179,3 +6179,19 @@
 2026-12-03 15:47 | [ACTIVA] 📋 Bot A3 KRE: entra a 66.04, stop 65.37, objetivo 67.38 -> ✅ COMPRA
 2026-12-03 15:47 | [ACTIVA] Bot A3 (rebote 20) COMPRA 91.1669 KRE a 66.04 | vida 14,619$
 2026-12-03 15:47 | [ACTIVA] Orden enviada: buy 91.1669 KRE (id a8042fa1-14e0-487a-a12a-51f699a009fb)
+2026-12-03 16:01 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 6, 0 con su regla ganando en 30 días
+2026-12-03 16:02 | [DIARIO] 🔎 Bot D1 (ruptura 30) investiga 165 valores: señal en 7, 4 con su regla ganando las últimas sesiones (KLAC +0.59%/día, PLTR +0.12%/día, VGK +0.04%/día, HYG -0.18%/día)
+2026-12-03 16:02 | [DIARIO] 🕰️ Bot D1 KLAC: stop 149.92 objetivo 154.48 | con comisión: simulación -0.33R, historia -0.19R (33 casos) -> ❌ no
+2026-12-03 16:02 | [DIARIO] 🕰️ Bot D1 PLTR: stop 182.37 objetivo 187.47 | con comisión: simulación -0.29R, historia -0.34R (31 casos) -> ❌ no
+2026-12-03 16:02 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 165 valores: señal en 15, 0 con su regla ganando las últimas sesiones
+2026-12-03 16:02 | [DIARIO] Orden enviada: buy 91.1669 KRE (id 70930c11-0da8-45ea-8c6e-e988e8f0efb4)
+2026-12-03 16:02 | [ACTIVA] 🔎 Bot A1 (ruptura 30) investiga 165 valores: señal en 9, mira primero: HYG, EFA, XLRE, KO
+2026-12-03 16:02 | [ACTIVA] 📋 Bot A1 HYG: entra a 76.31, stop 76.27, objetivo 76.41 -> ✅ COMPRA
+2026-12-03 16:02 | [ACTIVA] Bot A1 (ruptura 30) COMPRA 214.8185 HYG a 76.31 | vida 17,258$
+2026-12-03 16:02 | [ACTIVA] Orden enviada: buy 214.8185 HYG (id 2cc36e6a-dd53-4f5d-a47c-203828a8b7e6)
+2026-12-03 16:03 | [SKILL] 🔎 Escáner 10:02: 45 roturas, 45 recientes para estudiar.
+2026-12-03 16:03 | [SKILL] 📰 AMAT descartada por noticias: Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines (legal)
+2026-12-03 16:03 | [SKILL] 🕰️ CAT: entrada 595.29 stop 591.00 objetivo 603.87 | objetivo antes 23%, stop antes 71% | con comisión: simulación -0.50R, historia -0.41R (27 casos) -> ❌ no
+2026-12-03 16:03 | [SKILL] 🕰️ KLAC: entrada 151.14 stop 149.42 objetivo 154.58 | objetivo antes 25%, stop antes 66% | con comisión: simulación -0.30R, historia -0.18R (33 casos) -> ❌ no
+2026-12-03 16:03 | [SKILL] 🕰️ QQQ: entrada 668.14 stop 665.66 objetivo 673.10 | objetivo antes 25%, stop antes 72% | con comisión: simulación -0.75R, historia -0.56R (42 casos) -> ❌ no
+2026-12-03 16:03 | [SKILL] 🕰️ SNDK: entrada 98.19 stop 95.79 objetivo 102.99 | objetivo antes 9%, stop antes 60% | con comisión: simulación -0.37R, historia -0.15R (24 casos) -> ❌ no
