@@ -49,22 +49,22 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "KRE",
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 14624.630595462113,
-      "acciones": 0.0,
+      "efectivo": 8597.947394643834,
+      "acciones": 91.166907,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
       "nacido": "2026-11-11",
       "hijos": 0,
       "hoy": "2026-12-03",
-      "operado_hoy": false,
+      "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 66.04,
+      "stop": 65.37,
+      "meta": 67.38,
       "contra_cerebro": false,
       "perdidas": 2
     }
@@ -267,7 +267,7 @@
       "titulares": []
     },
     "KRE": {
-      "hora": "2026-11-30T19:16:28.919494+00:00",
+      "hora": "2026-12-03T14:47:04.543696+00:00",
       "malos": 0,
       "titulares": []
     },
@@ -301,7 +301,9 @@
       ]
     }
   },
-  "precios": {},
+  "precios": {
+    "KRE": 66.04
+  },
   "cerebro": {
     "a_favor": {
       "n": 98,
