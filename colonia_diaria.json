@@ -5,22 +5,22 @@
     {
       "id": 1,
       "padre": null,
-      "activo": null,
+      "activo": "KLAC",
       "estrategia": "ruptura",
       "p": 30,
-      "efectivo": 17278.810881268284,
-      "acciones": 0.0,
+      "efectivo": 10078.034385305235,
+      "acciones": 47.372953,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
       "nacido": "2026-11-09",
       "hijos": 0,
       "hoy": "2026-12-03",
-      "operado_hoy": false,
+      "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 151.85,
+      "stop": 150.33,
+      "meta": 154.89,
       "contra_cerebro": false,
       "perdidas": 0
     },
@@ -69,7 +69,9 @@
       "perdidas": 1
     }
   ],
-  "precios": {},
+  "precios": {
+    "KLAC": 151.85
+  },
   "eurusd": 1.0827,
   "eurusd_inicio": 1.1193,
   "memoria": {
@@ -228,6 +230,96 @@
       "media": -0.01053,
       "ganadores": 0.44444,
       "n": 18
+    },
+    "XLP-ruptura-30": {
+      "fecha": "2026-12-03",
+      "media": -0.00362,
+      "ganadores": 0.30769,
+      "n": 13
+    },
+    "GDX-ruptura-30": {
+      "fecha": "2026-12-03",
+      "media": 0.01042,
+      "ganadores": 0.5,
+      "n": 6
+    },
+    "WMT-ruptura-30": {
+      "fecha": "2026-12-03",
+      "media": -0.00162,
+      "ganadores": 0.22222,
+      "n": 9
+    },
+    "XBI-ruptura-30": {
+      "fecha": "2026-12-03",
+      "media": 0.00023,
+      "ganadores": 0.54545,
+      "n": 11
+    },
+    "LRCX-ruptura-30": {
+      "fecha": "2026-12-03",
+      "media": -0.00549,
+      "ganadores": 0.25,
+      "n": 8
+    },
+    "WFC-ruptura-30": {
+      "fecha": "2026-12-03",
+      "media": -0.00147,
+      "ganadores": 0.4,
+      "n": 5
+    },
+    "MCD-ruptura-30": {
+      "fecha": "2026-12-03",
+      "media": -0.0008,
+      "ganadores": 0.53846,
+      "n": 13
+    },
+    "LOW-ruptura-30": {
+      "fecha": "2026-12-03",
+      "media": -0.0019,
+      "ganadores": 0.53846,
+      "n": 13
+    },
+    "DE-ruptura-30": {
+      "fecha": "2026-12-03",
+      "media": -0.00125,
+      "ganadores": 0.33333,
+      "n": 9
+    },
+    "SBUX-ruptura-30": {
+      "fecha": "2026-12-03",
+      "media": -0.00057,
+      "ganadores": 0.45455,
+      "n": 11
+    },
+    "NFLX-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00569,
+      "ganadores": 0.29412,
+      "n": 17
+    },
+    "INTU-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00267,
+      "ganadores": 0.52941,
+      "n": 17
+    },
+    "XOM-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00294,
+      "ganadores": 0.3125,
+      "n": 16
+    },
+    "COP-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00601,
+      "ganadores": 0.35714,
+      "n": 14
+    },
+    "MRK-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00834,
+      "ganadores": 0.26667,
+      "n": 15
     }
   },
   "noticias": {
@@ -420,6 +512,11 @@
     },
     "INDA": {
       "hora": "2026-12-01T18:45:59.218927+00:00",
+      "malos": 0,
+      "titulares": []
+    },
+    "KLAC": {
+      "hora": "2026-12-03T15:16:19.247205+00:00",
       "malos": 0,
       "titulares": []
     }
