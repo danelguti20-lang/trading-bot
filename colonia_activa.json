@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "IWM",
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 14649.51947110024,
-      "acciones": 0.0,
+      "efectivo": 8540.00254822087,
+      "acciones": 22.116221,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,9 +62,9 @@
       "hoy": "2026-12-03",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 275.97,
+      "stop": 273.21,
+      "meta": 281.49,
       "contra_cerebro": false,
       "perdidas": 0
     }
@@ -313,11 +313,17 @@
       "titulares": [
         "Salesforce Sinks 10% on Soft Fourth-Quarter Guidance: Analyst Calls It “A Good House in a Bad Neighborhood”"
       ]
+    },
+    "IWM": {
+      "hora": "2026-12-03T20:02:08.685990+00:00",
+      "malos": 0,
+      "titulares": []
     }
   },
   "precios": {
-    "HYG": 76.345,
-    "ANT": 118.735
+    "HYG": 76.325,
+    "ANT": 119.585,
+    "IWM": 275.97
   },
   "cerebro": {
     "a_favor": {

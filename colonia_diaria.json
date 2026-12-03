@@ -792,6 +792,30 @@
       "media": -0.0034,
       "ganadores": 0.35294,
       "n": 17
+    },
+    "JPM-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.0068,
+      "ganadores": 0.0625,
+      "n": 16
+    },
+    "PLTR-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00346,
+      "ganadores": 0.35294,
+      "n": 17
+    },
+    "XLY-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00514,
+      "ganadores": 0.1875,
+      "n": 16
+    },
+    "CVX-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00463,
+      "ganadores": 0.23529,
+      "n": 17
     }
   },
   "noticias": {

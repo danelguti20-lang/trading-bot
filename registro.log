@@ -6373,3 +6373,16 @@
 2026-12-03 20:46 | [DIARIO] 📰 Bot D3 no compra TSLA: Jensen faces the Senate as an AI encryption scare rocks bitcoin (risk)
 2026-12-03 20:46 | [ACTIVA] Bot A3 (rebote 20) VENDE 8.0839 MU a 756.27 | vida 14,650$
 2026-12-03 20:46 | [ACTIVA] Orden enviada: sell 8.0839 MU (id abb734a3-d73a-4087-be42-ce5e11575c94)
+2026-12-03 21:00 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 1, 0 con su regla ganando en 30 días
+2026-12-03 21:00 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 15, 0 con su regla ganando en 30 días
+2026-12-03 21:01 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 164 valores: señal en 88, 9 con su regla ganando las últimas sesiones (ANT +0.96%/día, NVDA +0.26%/día, SNDK +0.21%/día, TSLA +0.12%/día)
+2026-12-03 21:01 | [SKILL]   trader-timemachine/timemachine.py sin respuesta: timemachine.py: only 7 full session(s) of ANT before 2026-12-03 in the data; the time machine needs at least 20
+2026-12-03 21:01 | [DIARIO] 📰 Bot D2 no compra NVDA: Update: Nvidia CEO Jensen Huang Tells Senate Committee Alice Huang Affair Contin (legal, people)
+2026-12-03 21:01 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 164 valores: señal en 19, 2 con su regla ganando las últimas sesiones (PANW +0.37%/día, CRWD +0.13%/día)
+2026-12-03 21:01 | [DIARIO] 📰 Bot D3 no compra PANW: CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle (risk)
+2026-12-03 21:01 | [DIARIO] 📰 Bot D3 no compra CRWD: CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle (risk)
+2026-12-03 21:02 | [ACTIVA] 🔎 Bot A3 (rebote 20) investiga 164 valores: señal en 32, mira primero: PANW, IWM, CRWD, EFA
+2026-12-03 21:02 | [ACTIVA] 📰 Bot A3 no compra PANW: CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle (risk)
+2026-12-03 21:02 | [ACTIVA] 📋 Bot A3 IWM: entra a 275.97, stop 273.21, objetivo 281.49 -> ✅ COMPRA
+2026-12-03 21:02 | [ACTIVA] Bot A3 (rebote 20) COMPRA 22.1162 IWM a 275.97 | vida 14,643$
+2026-12-03 21:02 | [ACTIVA] Orden enviada: buy 22.1162 IWM (id 7da05b52-9888-446f-964f-68ac829b243f)
