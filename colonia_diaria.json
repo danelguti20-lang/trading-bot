@@ -708,6 +708,48 @@
       "media": -0.03484,
       "ganadores": 0.3125,
       "n": 16
+    },
+    "SNDK-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.01524,
+      "ganadores": 0.16667,
+      "n": 18
+    },
+    "TSLA-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00197,
+      "ganadores": 0.53333,
+      "n": 15
+    },
+    "XLI-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00785,
+      "ganadores": 0.14286,
+      "n": 14
+    },
+    "LRCX-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.01354,
+      "ganadores": 0.35294,
+      "n": 17
+    },
+    "UNH-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00476,
+      "ganadores": 0.66667,
+      "n": 15
+    },
+    "CAT-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00839,
+      "ganadores": 0.35294,
+      "n": 17
+    },
+    "AMAT-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.01207,
+      "ganadores": 0.3125,
+      "n": 16
     }
   },
   "noticias": {

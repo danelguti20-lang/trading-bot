@@ -51,10 +51,10 @@
   "dia": "2026-12-03",
   "memoria": {
     "PAXG/USD-tendencia-48": {
-      "hora": "2026-12-03 17:00:00+00:00",
+      "hora": "2026-12-03 18:00:00+00:00",
       "n": 23,
-      "media": -0.00532,
-      "total": -0.11632,
+      "media": -0.00527,
+      "total": -0.11532,
       "ganadores": 0.13043
     },
     "BAT/USD-tendencia-48": {
@@ -71,13 +71,6 @@
       "total": -0.99592,
       "ganadores": 0.02564
     },
-    "SUSHI/USD-tendencia-48": {
-      "hora": "2026-12-03 16:00:00+00:00",
-      "n": 30,
-      "media": -0.01139,
-      "total": -0.2924,
-      "ganadores": 0.06667
-    },
     "ARB/USD-tendencia-48": {
       "hora": "2026-12-03 17:00:00+00:00",
       "n": 21,
@@ -85,23 +78,23 @@
       "total": -0.18789,
       "ganadores": 0.19048
     },
-    "HYPE/USD-tendencia-48": {
-      "hora": "2026-12-03 16:00:00+00:00",
-      "n": 25,
-      "media": -0.00701,
-      "total": -0.16366,
-      "ganadores": 0.2
-    },
     "POL/USD-rebote-10": {
-      "hora": "2026-12-03 17:00:00+00:00",
+      "hora": "2026-12-03 18:00:00+00:00",
       "n": 45,
       "media": -0.0059,
       "total": -0.23779,
       "ganadores": 0.42222
+    },
+    "XRP/USD-rebote-10": {
+      "hora": "2026-12-03 18:00:00+00:00",
+      "n": 51,
+      "media": -0.00591,
+      "total": -0.26585,
+      "ganadores": 0.41176
     }
   },
   "precios": {
-    "PAXG/USD": 3728.745
+    "PAXG/USD": 3735.485
   },
   "eurusd": 1.0827,
   "eurusd_inicio": 1.1193
