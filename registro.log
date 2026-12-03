@@ -6294,3 +6294,15 @@
 2026-12-03 18:31 | [ACTIVA] Bot A3 (rebote 20) VENDE 146.4531 SQQQ a 41.16 | vida 14,682$
 2026-12-03 18:31 | [ACTIVA] Orden enviada: buy 60.4060 ANT (id 41b5690e-e9b1-4c29-aa07-4a08ca9831d8)
 2026-12-03 18:31 | [ACTIVA] Orden enviada: sell 146.4531 SQQQ (id 9a690d41-6fda-4482-84ff-6e5ba4e7e7c8)
+2026-12-03 18:45 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 6, 0 con su regla ganando en 30 días
+2026-12-03 18:46 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 164 valores: señal en 95, 10 con su regla ganando las últimas sesiones (ANT +0.96%/día, NVDA +0.26%/día, SNDK +0.21%/día, TSLA +0.12%/día)
+2026-12-03 18:46 | [SKILL]   trader-timemachine/timemachine.py sin respuesta: timemachine.py: only 7 full session(s) of ANT before 2026-12-03 in the data; the time machine needs at least 20
+2026-12-03 18:46 | [DIARIO] 📰 Bot D2 no compra NVDA: Nvidia CEO Jensen Huang Tells Senate Committee Alice Huang Affair Continued Desp (legal, people)
+2026-12-03 18:46 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 164 valores: señal en 7, 1 con su regla ganando las últimas sesiones (WMT -0.15%/día)
+2026-12-03 18:46 | [DIARIO] 🕰️ Bot D3 WMT: stop 124.18 objetivo 127.96 | con comisión: simulación -0.20R, historia -0.05R (35 casos) -> ✅ COMPRA
+2026-12-03 18:46 | [DIARIO] Bot D3 (rebote 10) COMPRA 52.2550 WMT a 125.44 | vida 15,784$
+2026-12-03 18:46 | [DIARIO] Orden enviada: buy 52.2550 WMT (id 6e06e2e7-2c52-4369-8c92-5d935955483f)
+2026-12-03 18:46 | [ACTIVA] 🔎 Bot A3 (rebote 20) investiga 164 valores: señal en 21, mira primero: PANW, IBIT, MSTR, IBM
+2026-12-03 18:46 | [ACTIVA] 📋 Bot A3 PANW: entra a 471.35, stop 466.63, objetivo 480.79 -> ✅ COMPRA
+2026-12-03 18:46 | [ACTIVA] Bot A3 (rebote 20) COMPRA 12.9635 PANW a 471.35 | vida 14,676$
+2026-12-03 18:46 | [ACTIVA] Orden enviada: buy 12.9635 PANW (id 5157d3d7-dbf6-4390-9ca3-c98ca9bc8eb0)

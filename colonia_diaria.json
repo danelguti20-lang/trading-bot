@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "WMT",
       "estrategia": "rebote",
       "p": 10,
-      "efectivo": 15790.20063486589,
-      "acciones": 0.0,
+      "efectivo": 9228.78120454013,
+      "acciones": 52.254979,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -62,14 +62,16 @@
       "hoy": "2026-12-03",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 125.44,
+      "stop": 124.18,
+      "meta": 127.96,
       "contra_cerebro": false,
       "perdidas": 2
     }
   ],
-  "precios": {},
+  "precios": {
+    "WMT": 125.44
+  },
   "eurusd": 1.0827,
   "eurusd_inicio": 1.1193,
   "memoria": {
@@ -558,6 +560,24 @@
       "media": -0.00339,
       "ganadores": 0.23529,
       "n": 17
+    },
+    "WMT-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.0015,
+      "ganadores": 0.44444,
+      "n": 18
+    },
+    "KWEB-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00433,
+      "ganadores": 0.22222,
+      "n": 18
+    },
+    "DE-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00407,
+      "ganadores": 0.47059,
+      "n": 17
     }
   },
   "noticias": {
@@ -695,7 +715,7 @@
       "titulares": []
     },
     "WMT": {
-      "hora": "2026-12-02T18:45:50.530895+00:00",
+      "hora": "2026-12-03T17:46:08.431573+00:00",
       "malos": 0,
       "titulares": []
     },

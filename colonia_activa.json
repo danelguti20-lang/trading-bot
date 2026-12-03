@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "PANW",
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 14681.69336604734,
-      "acciones": 0.0,
+      "efectivo": 8565.23257710884,
+      "acciones": 12.96351,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,9 +62,9 @@
       "hoy": "2026-12-03",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 471.35,
+      "stop": 466.63,
+      "meta": 480.79,
       "contra_cerebro": false,
       "perdidas": 1
     }
@@ -212,7 +212,7 @@
       "titulares": []
     },
     "PANW": {
-      "hora": "2026-11-19T17:01:44.698771+00:00",
+      "hora": "2026-12-03T17:46:22.869808+00:00",
       "malos": 0,
       "titulares": []
     },
@@ -316,8 +316,9 @@
     }
   },
   "precios": {
-    "HYG": 76.33,
-    "ANT": 118.665
+    "HYG": 76.325,
+    "ANT": 119.28,
+    "PANW": 471.35
   },
   "cerebro": {
     "a_favor": {
