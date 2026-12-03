@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": "CRM",
+      "activo": null,
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 8562.393684537115,
-      "acciones": 35.341863,
+      "efectivo": 14726.73574245163,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,9 +62,9 @@
       "hoy": "2026-12-03",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 172.59,
-      "stop": 170.86,
-      "meta": 176.05,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
       "perdidas": 0
     }
@@ -314,14 +314,13 @@
     }
   },
   "precios": {
-    "HYG": 76.3,
-    "CRM": 172.59
+    "HYG": 76.295
   },
   "cerebro": {
     "a_favor": {
-      "n": 99,
-      "ganadas": 42,
-      "suma": -0.068523
+      "n": 100,
+      "ganadas": 43,
+      "suma": -0.058929
     },
     "en_contra": {
       "n": 24,

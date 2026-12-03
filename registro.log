@@ -6230,3 +6230,13 @@
 2026-12-03 16:47 | [SKILL]   trader-timemachine/timemachine.py sin respuesta: timemachine.py: only 7 full session(s) of ARQQ before 2026-12-03 in the data; the time machine needs at least 20
 2026-12-03 16:47 | [SKILL] 🕰️ CRWD: entrada 273.87 stop 266.82 objetivo 287.97 | objetivo antes 2%, stop antes 16% | con comisión: simulación +0.04R, historia +0.16R (33 casos) -> ❌ no
 2026-12-03 16:47 | [SKILL] 🕰️ EWJ: entrada 91.51 stop 91.32 objetivo 91.89 | objetivo antes 29%, stop antes 71% | con comisión: simulación -1.10R, historia -0.87R (40 casos) -> ❌ no
+2026-12-03 17:01 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 9, 0 con su regla ganando en 30 días
+2026-12-03 17:01 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 166 valores: señal en 5, 0 con su regla ganando las últimas sesiones
+2026-12-03 17:02 | [ACTIVA] Bot A3 (rebote 20) VENDE 35.3419 CRM a 174.59 | vida 14,727$
+2026-12-03 17:02 | [ACTIVA] Orden enviada: sell 35.3419 CRM (id d6c1e47f-8212-4665-9c17-ae403b23fd4e)
+2026-12-03 17:03 | [SKILL] 🔎 Escáner 11:02: 87 roturas, 6 recientes para estudiar.
+2026-12-03 17:03 | [SKILL] 🕰️ COIN: entrada 100.60 stop 97.61 objetivo 106.58 | objetivo antes 1%, stop antes 21% | con comisión: simulación -0.20R, historia -0.21R (32 casos) -> ❌ no
+2026-12-03 17:03 | [SKILL] 🕰️ MSTR: entrada 73.89 stop 72.45 objetivo 76.77 | objetivo antes 10%, stop antes 48% | con comisión: simulación -0.24R, historia -0.14R (33 casos) -> ❌ no
+2026-12-03 17:03 | [SKILL] 🕰️ USO: entrada 142.01 stop 141.50 objetivo 143.03 | objetivo antes 39%, stop antes 61% | con comisión: simulación -0.38R, historia -0.43R (47 casos) -> ❌ no
+2026-12-03 17:03 | [SKILL] 🕰️ MU: entrada 757.52 stop 746.97 objetivo 778.62 | objetivo antes 19%, stop antes 50% | con comisión: simulación -0.12R, historia -0.11R (30 casos) -> ❌ no
+2026-12-03 17:03 | [SKILL] 🕰️ NVDA: entrada 150.05 stop 147.82 objetivo 154.51 | objetivo antes 5%, stop antes 40% | con comisión: simulación -0.29R, historia -0.37R (29 casos) -> ❌ no
