@@ -6273,3 +6273,12 @@
 2026-12-03 18:01 | [ACTIVA] 📋 Bot A2 ANT: entra a 120.28, stop 119.07, objetivo 122.70 -> ✅ COMPRA
 2026-12-03 18:01 | [ACTIVA] Bot A2 (mañana 0.2) COMPRA 60.0336 ANT a 120.28 | vida 17,409$
 2026-12-03 18:01 | [ACTIVA] Orden enviada: buy 60.0336 ANT (id a9ac826f-d2e5-4533-973d-3a3f7f765d86)
+2026-12-03 18:15 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 6, 0 con su regla ganando en 30 días
+2026-12-03 18:15 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 163 valores: señal en 95, 10 con su regla ganando las últimas sesiones (ANT +0.96%/día, NVDA +0.26%/día, SNDK +0.21%/día, CRWD +0.18%/día)
+2026-12-03 18:15 | [SKILL]   trader-timemachine/timemachine.py sin respuesta: timemachine.py: only 7 full session(s) of ANT before 2026-12-03 in the data; the time machine needs at least 20
+2026-12-03 18:15 | [DIARIO] 📰 Bot D2 no compra NVDA: Nvidia CEO Jensen Huang Tells Senate Committee Alice Huang Affair Continued Desp (legal, people)
+2026-12-03 18:16 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 163 valores: señal en 7, 1 con su regla ganando las últimas sesiones (ANT +1.34%/día)
+2026-12-03 18:16 | [SKILL]   trader-timemachine/timemachine.py sin respuesta: timemachine.py: only 7 full session(s) of ANT before 2026-12-03 in the data; the time machine needs at least 20
+2026-12-03 18:16 | [ACTIVA] 🛑 Bot A2 STOP: ANT a 118.65 (entró a 120.28).
+2026-12-03 18:16 | [ACTIVA] Bot A2 (mañana 0.2) VENDE 60.0336 ANT a 118.65 | vida 17,304$
+2026-12-03 18:16 | [ACTIVA] Orden enviada: sell 60.0336 ANT (id fe837d5d-9216-4baa-b41c-52b76cc268c8)

@@ -516,6 +516,30 @@
       "media": -0.00348,
       "ganadores": 0.27778,
       "n": 18
+    },
+    "CRWD-mañana-0.3": {
+      "fecha": "2026-12-03",
+      "media": 0.00184,
+      "ganadores": 0.5,
+      "n": 12
+    },
+    "ANT-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": 0.01337,
+      "ganadores": 0.66667,
+      "n": 6
+    },
+    "GDX-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00541,
+      "ganadores": 0.25,
+      "n": 16
+    },
+    "COST-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00267,
+      "ganadores": 0.3125,
+      "n": 16
     }
   },
   "noticias": {
