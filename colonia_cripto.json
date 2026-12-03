@@ -51,10 +51,10 @@
   "dia": "2026-12-03",
   "memoria": {
     "PAXG/USD-tendencia-48": {
-      "hora": "2026-12-03 12:00:00+00:00",
+      "hora": "2026-12-03 13:00:00+00:00",
       "n": 23,
-      "media": -0.00564,
-      "total": -0.1228,
+      "media": -0.00552,
+      "total": -0.12048,
       "ganadores": 0.13043
     },
     "BCH/USD-rebote-10": {
@@ -154,10 +154,24 @@
       "media": -0.00608,
       "total": -0.27346,
       "ganadores": 0.62
+    },
+    "BAT/USD-tendencia-48": {
+      "hora": "2026-12-03 13:00:00+00:00",
+      "n": 24,
+      "media": -0.01384,
+      "total": -0.28619,
+      "ganadores": 0.16667
+    },
+    "SKY/USD-rebote-10": {
+      "hora": "2026-12-03 13:00:00+00:00",
+      "n": 50,
+      "media": -0.00718,
+      "total": -0.32454,
+      "ganadores": 0.42
     }
   },
   "precios": {
-    "PAXG/USD": 3748.08
+    "PAXG/USD": 3738.41
   },
   "eurusd": 1.0856,
   "eurusd_inicio": 1.1193
