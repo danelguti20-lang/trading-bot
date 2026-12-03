@@ -6357,3 +6357,10 @@
 2026-12-03 20:16 | [ACTIVA] 📋 Bot A3 MU: entra a 754.28, stop 746.73, objetivo 769.38 -> ✅ COMPRA
 2026-12-03 20:16 | [ACTIVA] Bot A3 (rebote 20) COMPRA 8.0839 MU a 754.28 | vida 14,640$
 2026-12-03 20:16 | [ACTIVA] Orden enviada: buy 8.0839 MU (id acec0509-4044-4662-bfb0-6153e379ca0d)
+2026-12-03 20:30 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 1, 0 con su regla ganando en 30 días
+2026-12-03 20:30 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 2, 0 con su regla ganando en 30 días
+2026-12-03 20:31 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 164 valores: señal en 93, 9 con su regla ganando las últimas sesiones (ANT +0.96%/día, NVDA +0.26%/día, SNDK +0.21%/día, TSLA +0.12%/día)
+2026-12-03 20:31 | [SKILL]   trader-timemachine/timemachine.py sin respuesta: timemachine.py: only 7 full session(s) of ANT before 2026-12-03 in the data; the time machine needs at least 20
+2026-12-03 20:31 | [DIARIO] 📰 Bot D2 no compra NVDA: Update: Nvidia CEO Jensen Huang Tells Senate Committee Alice Huang Affair Contin (legal, people)
+2026-12-03 20:31 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 164 valores: señal en 24, 1 con su regla ganando las últimas sesiones (TSLA -0.20%/día)
+2026-12-03 20:31 | [DIARIO] 📰 Bot D3 no compra TSLA: Jensen faces the Senate as an AI encryption scare rocks bitcoin (risk)
