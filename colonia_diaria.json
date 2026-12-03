@@ -49,27 +49,29 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "INDA",
       "estrategia": "rebote",
       "p": 10,
-      "efectivo": 15800.214846746327,
-      "acciones": 0.0,
+      "efectivo": 9220.14885604312,
+      "acciones": 125.436361,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
       "nacido": "2026-11-09",
       "hijos": 0,
       "hoy": "2026-12-03",
-      "operado_hoy": false,
+      "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 52.405,
+      "stop": 51.88,
+      "meta": 53.45,
       "contra_cerebro": false,
       "perdidas": 1
     }
   ],
-  "precios": {},
+  "precios": {
+    "INDA": 52.405
+  },
   "eurusd": 1.0827,
   "eurusd_inicio": 1.1193,
   "memoria": {
@@ -408,6 +410,18 @@
       "media": -0.00229,
       "ganadores": 0.27778,
       "n": 18
+    },
+    "INDA-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00165,
+      "ganadores": 0.11765,
+      "n": 17
+    },
+    "FXI-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00346,
+      "ganadores": 0.23529,
+      "n": 17
     }
   },
   "noticias": {
@@ -599,7 +613,7 @@
       "titulares": []
     },
     "INDA": {
-      "hora": "2026-12-01T18:45:59.218927+00:00",
+      "hora": "2026-12-03T16:31:39.058098+00:00",
       "malos": 0,
       "titulares": []
     },
