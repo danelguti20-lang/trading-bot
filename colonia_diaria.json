@@ -420,6 +420,102 @@
       "media": -0.00346,
       "ganadores": 0.23529,
       "n": 17
+    },
+    "ANT-mañana-0.3": {
+      "fecha": "2026-12-03",
+      "media": 0.0096,
+      "ganadores": 0.75,
+      "n": 4
+    },
+    "NVDA-mañana-0.3": {
+      "fecha": "2026-12-03",
+      "media": 0.00256,
+      "ganadores": 0.6,
+      "n": 5
+    },
+    "KRE-mañana-0.3": {
+      "fecha": "2026-12-03",
+      "media": -0.00464,
+      "ganadores": 0.0,
+      "n": 5
+    },
+    "MU-mañana-0.3": {
+      "fecha": "2026-12-03",
+      "media": 2e-05,
+      "ganadores": 0.375,
+      "n": 8
+    },
+    "SPY-mañana-0.3": {
+      "fecha": "2026-12-03",
+      "media": -0.00214,
+      "ganadores": 0.1,
+      "n": 10
+    },
+    "PANW-mañana-0.3": {
+      "fecha": "2026-12-03",
+      "media": 0.00072,
+      "ganadores": 0.36364,
+      "n": 11
+    },
+    "AMD-mañana-0.3": {
+      "fecha": "2026-12-03",
+      "media": -0.00051,
+      "ganadores": 0.41667,
+      "n": 12
+    },
+    "IWM-mañana-0.3": {
+      "fecha": "2026-12-03",
+      "media": -0.00071,
+      "ganadores": 0.28571,
+      "n": 7
+    },
+    "AMZN-mañana-0.3": {
+      "fecha": "2026-12-03",
+      "media": -4e-05,
+      "ganadores": 0.33333,
+      "n": 9
+    },
+    "SNDK-mañana-0.3": {
+      "fecha": "2026-12-03",
+      "media": 0.00208,
+      "ganadores": 0.42857,
+      "n": 7
+    },
+    "TSLA-mañana-0.3": {
+      "fecha": "2026-12-03",
+      "media": 0.00124,
+      "ganadores": 0.5,
+      "n": 10
+    },
+    "INTC-mañana-0.3": {
+      "fecha": "2026-12-03",
+      "media": -0.00253,
+      "ganadores": 0.4,
+      "n": 10
+    },
+    "XLU-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00353,
+      "ganadores": 0.06667,
+      "n": 15
+    },
+    "AMGN-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.0054,
+      "ganadores": 0.22222,
+      "n": 18
+    },
+    "VZ-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00148,
+      "ganadores": 0.44444,
+      "n": 18
+    },
+    "T-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00348,
+      "ganadores": 0.27778,
+      "n": 18
     }
   },
   "noticias": {

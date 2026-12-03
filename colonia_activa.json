@@ -27,22 +27,22 @@
     {
       "id": 2,
       "padre": null,
-      "activo": null,
+      "activo": "ANT",
       "estrategia": "mañana",
       "p": 0.2,
-      "efectivo": 17416.47026546784,
-      "acciones": 0.0,
+      "efectivo": 10188.406932457321,
+      "acciones": 60.033609,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
       "nacido": "2026-11-11",
       "hijos": 0,
       "hoy": "2026-12-03",
-      "operado_hoy": false,
+      "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 120.28,
+      "stop": 119.07,
+      "meta": 122.7,
       "contra_cerebro": false,
       "perdidas": 0
     },
@@ -242,9 +242,11 @@
       "titulares": []
     },
     "ANT": {
-      "hora": "2026-12-02T19:46:09.097270+00:00",
-      "malos": 0,
-      "titulares": []
+      "hora": "2026-12-03T17:01:23.160015+00:00",
+      "malos": 1,
+      "titulares": [
+        "Zcash is flying as AI and quantum warnings rattle crypto — and bitcoin sinks to 2-year low"
+      ]
     },
     "SOXL": {
       "hora": "2026-11-24T14:46:12.942595+00:00",
@@ -314,8 +316,9 @@
     }
   },
   "precios": {
-    "HYG": 76.32,
-    "SQQQ": 41.07
+    "HYG": 76.335,
+    "ANT": 120.28,
+    "SQQQ": 41.08
   },
   "cerebro": {
     "a_favor": {
