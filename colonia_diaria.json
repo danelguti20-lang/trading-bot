@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": "WMT",
+      "activo": null,
       "estrategia": "rebote",
       "p": 10,
-      "efectivo": 9228.78120454013,
-      "acciones": 52.254979,
+      "efectivo": 15792.75172294067,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -62,16 +62,14 @@
       "hoy": "2026-12-03",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 125.44,
-      "stop": 124.18,
-      "meta": 127.96,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
-      "perdidas": 2
+      "perdidas": 0
     }
   ],
-  "precios": {
-    "WMT": 125.44
-  },
+  "precios": {},
   "eurusd": 1.0827,
   "eurusd_inicio": 1.1193,
   "memoria": {
@@ -781,9 +779,9 @@
   },
   "cerebro": {
     "a_favor": {
-      "n": 60,
-      "ganadas": 30,
-      "suma": 0.006233
+      "n": 61,
+      "ganadas": 31,
+      "suma": 0.00662
     },
     "en_contra": {
       "n": 6,
