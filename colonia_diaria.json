@@ -828,6 +828,30 @@
       "media": -0.03875,
       "ganadores": 0.33333,
       "n": 3
+    },
+    "DIS-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00191,
+      "ganadores": 0.38462,
+      "n": 13
+    },
+    "RTX-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00207,
+      "ganadores": 0.625,
+      "n": 16
+    },
+    "VGK-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00529,
+      "ganadores": 0.0,
+      "n": 16
+    },
+    "EWU-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00629,
+      "ganadores": 0.06667,
+      "n": 15
     }
   },
   "noticias": {
