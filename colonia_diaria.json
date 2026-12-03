@@ -816,6 +816,18 @@
       "media": -0.00463,
       "ganadores": 0.23529,
       "n": 17
+    },
+    "ADBE-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00256,
+      "ganadores": 0.47059,
+      "n": 17
+    },
+    "RETO-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.03875,
+      "ganadores": 0.33333,
+      "n": 3
     }
   },
   "noticias": {
