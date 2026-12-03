@@ -540,6 +540,24 @@
       "media": -0.00267,
       "ganadores": 0.3125,
       "n": 16
+    },
+    "IBIT-mañana-0.3": {
+      "fecha": "2026-12-03",
+      "media": -8e-05,
+      "ganadores": 0.375,
+      "n": 8
+    },
+    "ARM-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.01151,
+      "ganadores": 0.3125,
+      "n": 16
+    },
+    "KO-rebote-10": {
+      "fecha": "2026-12-03",
+      "media": -0.00339,
+      "ganadores": 0.23529,
+      "n": 17
     }
   },
   "noticias": {
