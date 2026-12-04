@@ -35,46 +35,51 @@
     {
       "id": 3,
       "padre": null,
-      "activo": "TRUMP/USD",
+      "activo": null,
       "estrategia": "rebote",
       "p": 10,
-      "efectivo": 918.8523625064008,
-      "acciones": 22268.316087173,
+      "efectivo": 18210.95247327998,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
       "nacido": "2026-11-09",
       "hijos": 0,
-      "entrada": 0.7820375
+      "entrada": null
     }
   ],
   "dia": "2026-12-04",
   "memoria": {
     "ARB/USD-tendencia-48": {
-      "hora": "2026-12-04 19:00:00+00:00",
+      "hora": "2026-12-04 20:00:00+00:00",
       "n": 24,
-      "media": -0.0122,
-      "total": -0.25748,
+      "media": -0.01213,
+      "total": -0.25621,
       "ganadores": 0.125
     },
     "PAXG/USD-tendencia-48": {
-      "hora": "2026-12-04 19:00:00+00:00",
+      "hora": "2026-12-04 20:00:00+00:00",
       "n": 23,
-      "media": -0.00619,
-      "total": -0.13363,
+      "media": -0.00621,
+      "total": -0.13397,
       "ganadores": 0.13043
     },
     "WIF/USD-tendencia-48": {
-      "hora": "2026-12-04 19:00:00+00:00",
+      "hora": "2026-12-04 20:00:00+00:00",
       "n": 31,
       "media": -0.00956,
       "total": -0.26573,
       "ganadores": 0.09677
+    },
+    "HYPE/USD-tendencia-48": {
+      "hora": "2026-12-04 20:00:00+00:00",
+      "n": 24,
+      "media": -0.00698,
+      "total": -0.15719,
+      "ganadores": 0.20833
     }
   },
-  "precios": {
-    "TRUMP/USD": 0.7659825
-  },
+  "precios": {},
   "eurusd": 1.0801,
   "eurusd_inicio": 1.1193
 }
