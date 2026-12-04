@@ -49,27 +49,29 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "LOW",
       "estrategia": "rebote",
       "p": 10,
-      "efectivo": 15792.75172294067,
-      "acciones": 0.0,
+      "efectivo": 9220.154134784068,
+      "acciones": 27.20318,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
       "nacido": "2026-11-09",
       "hijos": 0,
       "hoy": "2026-12-04",
-      "operado_hoy": false,
+      "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 241.37,
+      "stop": 238.95,
+      "meta": 246.21,
       "contra_cerebro": false,
       "perdidas": 0
     }
   ],
-  "precios": {},
+  "precios": {
+    "LOW": 241.37
+  },
   "eurusd": 1.0801,
   "eurusd_inicio": 1.1193,
   "memoria": {
@@ -342,6 +344,48 @@
       "media": -0.00253,
       "ganadores": 0.29412,
       "n": 17
+    },
+    "XLU-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00368,
+      "ganadores": 0.0,
+      "n": 15
+    },
+    "VZ-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00101,
+      "ganadores": 0.5,
+      "n": 18
+    },
+    "T-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00395,
+      "ganadores": 0.22222,
+      "n": 18
+    },
+    "TGT-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00088,
+      "ganadores": 0.55556,
+      "n": 18
+    },
+    "LOW-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": 0.00133,
+      "ganadores": 0.6875,
+      "n": 16
+    },
+    "PEP-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00274,
+      "ganadores": 0.22222,
+      "n": 18
+    },
+    "LMT-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00358,
+      "ganadores": 0.30769,
+      "n": 13
     }
   },
   "noticias": {
@@ -422,7 +466,7 @@
       "titulares": []
     },
     "LOW": {
-      "hora": "2026-11-25T15:00:57.925032+00:00",
+      "hora": "2026-12-04T16:16:09.850099+00:00",
       "malos": 0,
       "titulares": []
     },

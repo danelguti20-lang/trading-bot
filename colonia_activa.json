@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": "NVDA",
+      "activo": null,
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 8517.882717783676,
-      "acciones": 44.007598,
+      "efectivo": 14573.427659755156,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,11 +62,11 @@
       "hoy": "2026-12-04",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 137.18,
-      "stop": 135.8,
-      "meta": 139.94,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
-      "perdidas": 2
+      "perdidas": 0
     }
   ],
   "eurusd": 1.0801,
@@ -328,14 +328,13 @@
     }
   },
   "precios": {
-    "XLP": 93.34,
-    "NVDA": 137.225
+    "XLP": 93.085
   },
   "cerebro": {
     "a_favor": {
-      "n": 109,
-      "ganadas": 46,
-      "suma": -0.076779
+      "n": 110,
+      "ganadas": 47,
+      "suma": -0.074705
     },
     "en_contra": {
       "n": 24,
