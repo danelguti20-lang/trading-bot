@@ -20,17 +20,17 @@
     {
       "id": 2,
       "padre": null,
-      "activo": "PAXG/USD",
+      "activo": null,
       "estrategia": "ruptura",
       "p": 24,
-      "efectivo": 775.5940669687261,
-      "acciones": 4.066284863,
+      "efectivo": 15702.55871517572,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
       "nacido": "2026-11-09",
       "hijos": 0,
-      "entrada": 3614.98
+      "entrada": null
     },
     {
       "id": 3,
@@ -51,21 +51,21 @@
   "dia": "2026-12-04",
   "memoria": {
     "PAXG/USD-tendencia-48": {
-      "hora": "2026-12-04 01:00:00+00:00",
+      "hora": "2026-12-04 02:00:00+00:00",
       "n": 22,
-      "media": -0.00536,
-      "total": -0.11237,
+      "media": -0.00533,
+      "total": -0.11179,
       "ganadores": 0.13636
     },
     "ARB/USD-tendencia-48": {
-      "hora": "2026-12-04 01:00:00+00:00",
+      "hora": "2026-12-04 02:00:00+00:00",
       "n": 21,
       "media": -0.01014,
       "total": -0.19513,
       "ganadores": 0.19048
     },
     "SUSHI/USD-tendencia-48": {
-      "hora": "2026-12-04 01:00:00+00:00",
+      "hora": "2026-12-04 02:00:00+00:00",
       "n": 30,
       "media": -0.01166,
       "total": -0.2982,
@@ -85,31 +85,99 @@
       "total": -0.21656,
       "ganadores": 0.10714
     },
-    "BAT/USD-rebote-10": {
-      "hora": "2026-12-04 00:00:00+00:00",
-      "n": 49,
-      "media": -0.00893,
-      "total": -0.36539,
-      "ganadores": 0.5102
-    },
     "TRUMP/USD-tendencia-48": {
-      "hora": "2026-12-04 01:00:00+00:00",
+      "hora": "2026-12-04 02:00:00+00:00",
       "n": 41,
       "media": -0.11313,
       "total": -0.99613,
       "ganadores": 0.02439
     },
     "XTZ/USD-rebote-10": {
-      "hora": "2026-12-04 01:00:00+00:00",
+      "hora": "2026-12-04 02:00:00+00:00",
+      "n": 41,
+      "media": -0.00412,
+      "total": -0.16148,
+      "ganadores": 0.4878
+    },
+    "ETH/USD-rebote-10": {
+      "hora": "2026-12-04 02:00:00+00:00",
+      "n": 43,
+      "media": -0.00629,
+      "total": -0.24324,
+      "ganadores": 0.37209
+    },
+    "AAVE/USD-rebote-10": {
+      "hora": "2026-12-04 02:00:00+00:00",
+      "n": 44,
+      "media": -0.00576,
+      "total": -0.23191,
+      "ganadores": 0.52273
+    },
+    "LDO/USD-rebote-10": {
+      "hora": "2026-12-04 02:00:00+00:00",
+      "n": 46,
+      "media": -0.00565,
+      "total": -0.23826,
+      "ganadores": 0.45652
+    },
+    "BTC/USD-rebote-10": {
+      "hora": "2026-12-04 02:00:00+00:00",
+      "n": 46,
+      "media": -0.0063,
+      "total": -0.25799,
+      "ganadores": 0.43478
+    },
+    "DOT/USD-rebote-10": {
+      "hora": "2026-12-04 02:00:00+00:00",
+      "n": 47,
+      "media": -0.00367,
+      "total": -0.16648,
+      "ganadores": 0.57447
+    },
+    "SKY/USD-rebote-10": {
+      "hora": "2026-12-04 02:00:00+00:00",
+      "n": 50,
+      "media": -0.00642,
+      "total": -0.29867,
+      "ganadores": 0.44
+    },
+    "GRT/USD-rebote-10": {
+      "hora": "2026-12-04 02:00:00+00:00",
       "n": 42,
-      "media": -0.00375,
-      "total": -0.15189,
-      "ganadores": 0.5
+      "media": -0.00588,
+      "total": -0.22724,
+      "ganadores": 0.45238
+    },
+    "CRV/USD-rebote-10": {
+      "hora": "2026-12-04 02:00:00+00:00",
+      "n": 51,
+      "media": -0.00453,
+      "total": -0.21968,
+      "ganadores": 0.62745
+    },
+    "PAXG/USD-rebote-10": {
+      "hora": "2026-12-04 02:00:00+00:00",
+      "n": 42,
+      "media": -0.00424,
+      "total": -0.16482,
+      "ganadores": 0.2381
+    },
+    "HYPE/USD-rebote-10": {
+      "hora": "2026-12-04 02:00:00+00:00",
+      "n": 52,
+      "media": -0.00595,
+      "total": -0.27611,
+      "ganadores": 0.42308
+    },
+    "BCH/USD-rebote-10": {
+      "hora": "2026-12-04 02:00:00+00:00",
+      "n": 45,
+      "media": -0.00445,
+      "total": -0.1867,
+      "ganadores": 0.4
     }
   },
-  "precios": {
-    "PAXG/USD": 3688.6345
-  },
+  "precios": {},
   "eurusd": 1.0827,
   "eurusd_inicio": 1.1193
 }
