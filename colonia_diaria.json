@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "TGT",
       "estrategia": "rebote",
       "p": 10,
-      "efectivo": 15766.862093719097,
-      "acciones": 0.0,
+      "efectivo": 9196.959957321496,
+      "acciones": 37.122957,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -62,15 +62,16 @@
       "hoy": "2026-12-04",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 176.8,
+      "stop": 175.03,
+      "meta": 180.34,
       "contra_cerebro": false,
       "perdidas": 2
     }
   ],
   "precios": {
-    "SPDN": 8.92
+    "SPDN": 8.91,
+    "TGT": 176.8
   },
   "eurusd": 1.0801,
   "eurusd_inicio": 1.1193,
@@ -692,6 +693,24 @@
       "media": -0.0079,
       "ganadores": 0.3125,
       "n": 16
+    },
+    "SQQQ-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00381,
+      "ganadores": 0.5625,
+      "n": 16
+    },
+    "DE-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00419,
+      "ganadores": 0.47059,
+      "n": 17
+    },
+    "IEF-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00343,
+      "ganadores": 0.0,
+      "n": 18
     }
   },
   "noticias": {
@@ -894,6 +913,11 @@
     },
     "SPDN": {
       "hora": "2026-12-04T19:01:20.242569+00:00",
+      "malos": 0,
+      "titulares": []
+    },
+    "TGT": {
+      "hora": "2026-12-04T19:16:03.999465+00:00",
       "malos": 0,
       "titulares": []
     }

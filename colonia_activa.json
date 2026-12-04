@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": "MSFT",
+      "activo": null,
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 8513.836928469973,
-      "acciones": 13.58367,
+      "efectivo": 14617.051105819122,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,9 +62,9 @@
       "hoy": "2026-12-04",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 447.97,
-      "stop": 443.49,
-      "meta": 456.93,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": true,
       "perdidas": 0
     }
@@ -335,9 +335,8 @@
     }
   },
   "precios": {
-    "MU": 730.055,
-    "META": 628.03,
-    "MSFT": 448.2
+    "MU": 735.37,
+    "META": 629.0
   },
   "cerebro": {
     "a_favor": {
@@ -346,9 +345,9 @@
       "suma": -0.083846
     },
     "en_contra": {
-      "n": 25,
-      "ganadas": 9,
-      "suma": -0.039727
+      "n": 26,
+      "ganadas": 10,
+      "suma": -0.03775
     }
   }
 }

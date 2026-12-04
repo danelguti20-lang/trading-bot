@@ -6716,3 +6716,10 @@
 2026-12-04 20:01 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 163 valores: señal en 20, 1 con su regla ganando las últimas sesiones (ADBE -0.17%/día)
 2026-12-04 20:01 | [DIARIO] 🕰️ Bot D3 ADBE: stop 217.42 objetivo 224.02 | con comisión: simulación -0.27R, historia -0.68R (36 casos) -> ❌ no
 2026-12-04 20:01 | [DIARIO] Orden enviada: buy 771.1526 SPDN (id 94a391fa-0ea8-4ef1-bc30-6fb722869817)
+2026-12-04 20:15 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 2, 0 con su regla ganando en 30 días
+2026-12-04 20:16 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 163 valores: señal en 11, 2 con su regla ganando las últimas sesiones (TGT -0.09%/día, VZ -0.10%/día)
+2026-12-04 20:16 | [DIARIO] 🕰️ Bot D3 TGT: stop 175.03 objetivo 180.34 | con comisión: simulación -0.22R, historia -0.05R (32 casos) -> ✅ COMPRA
+2026-12-04 20:16 | [DIARIO] Bot D3 (rebote 10) COMPRA 37.1230 TGT a 176.80 | vida 15,760$
+2026-12-04 20:16 | [DIARIO] Orden enviada: buy 37.1230 TGT (id b5415236-6769-45f8-91c5-885ab4740d9c)
+2026-12-04 20:16 | [ACTIVA] Bot A3 (rebote 20) VENDE 13.5837 MSFT a 449.75 | vida 14,617$
+2026-12-04 20:16 | [ACTIVA] Orden enviada: sell 13.5837 MSFT (id cda77ab2-63fa-4a69-90fe-a3e2d097d8fd)
