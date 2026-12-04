@@ -5,11 +5,11 @@
     {
       "id": 1,
       "padre": null,
-      "activo": "XLP",
+      "activo": null,
       "estrategia": "ruptura",
       "p": 30,
-      "efectivo": 1662.5450054907215,
-      "acciones": 166.976679,
+      "efectivo": 17153.328011530386,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -18,11 +18,11 @@
       "hoy": "2026-12-04",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 93.25,
-      "stop": 92.92,
-      "meta": 93.91,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
-      "perdidas": 1
+      "perdidas": 2
     },
     {
       "id": 2,
@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "XLP",
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 14573.427659755156,
-      "acciones": 0.0,
+      "efectivo": 8529.533443940702,
+      "acciones": 65.017567,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,9 +62,9 @@
       "hoy": "2026-12-04",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 92.865,
+      "stop": 91.93,
+      "meta": 94.73,
       "contra_cerebro": false,
       "perdidas": 0
     }
@@ -144,7 +144,7 @@
       "titulares": []
     },
     "XLP": {
-      "hora": "2026-12-04T15:01:51.339261+00:00",
+      "hora": "2026-12-04T16:31:29.969972+00:00",
       "malos": 0,
       "titulares": []
     },
@@ -328,13 +328,13 @@
     }
   },
   "precios": {
-    "XLP": 93.085
+    "XLP": 92.865
   },
   "cerebro": {
     "a_favor": {
-      "n": 110,
+      "n": 111,
       "ganadas": 47,
-      "suma": -0.074705
+      "suma": -0.080825
     },
     "en_contra": {
       "n": 24,
