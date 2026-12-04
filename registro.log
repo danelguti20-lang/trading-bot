@@ -6657,3 +6657,12 @@
 2026-12-04 18:16 | [DIARIO] 🕰️ Bot D2 MRVL: stop 151.74 objetivo 156.36 | con comisión: simulación -0.21R, historia -0.56R (33 casos) -> ❌ no
 2026-12-04 18:16 | [DIARIO] Bot D3 (rebote 10) VENDE 27.2032 LOW a 241.15 | vida 15,774$
 2026-12-04 18:16 | [DIARIO] Orden enviada: sell 27.2032 LOW (id 41034b1c-9d77-46d3-b462-96faac34b0aa)
+2026-12-04 18:30 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 3, 0 con su regla ganando en 30 días
+2026-12-04 18:31 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 163 valores: señal en 43, 10 con su regla ganando las últimas sesiones (ANT +1.02%/día, MRVL +0.30%/día, GLD +0.23%/día, LLY +0.14%/día)
+2026-12-04 18:31 | [SKILL]   trader-timemachine/timemachine.py sin respuesta: timemachine.py: only 8 full session(s) of ANT before 2026-12-04 in the data; the time machine needs at least 20
+2026-12-04 18:31 | [DIARIO] 🕰️ Bot D2 MRVL: stop 151.76 objetivo 156.38 | con comisión: simulación -0.35R, historia -0.56R (33 casos) -> ❌ no
+2026-12-04 18:31 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 163 valores: señal en 12, 3 con su regla ganando las últimas sesiones (WMT -0.15%/día, PG -0.15%/día, FDX -0.16%/día)
+2026-12-04 18:31 | [DIARIO] 📰 Bot D3 no compra WMT: Walmart cut prices, TJX funded bonuses: How 19 companies are spending their Trum (legal, macro)
+2026-12-04 18:31 | [DIARIO] 🕰️ Bot D3 PG: stop 174.35 objetivo 179.66 | con comisión: simulación -0.20R, historia -0.17R (40 casos) -> ✅ COMPRA
+2026-12-04 18:31 | [DIARIO] Bot D3 (rebote 10) COMPRA 37.1627 PG a 176.12 | vida 15,767$
+2026-12-04 18:31 | [DIARIO] Orden enviada: buy 37.1627 PG (id acc7e60c-6794-4367-8d85-cbdf4cc26c8f)

@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "PG",
       "estrategia": "rebote",
       "p": 10,
-      "efectivo": 15773.640944927069,
-      "acciones": 0.0,
+      "efectivo": 9221.998129169027,
+      "acciones": 37.162717,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -62,14 +62,16 @@
       "hoy": "2026-12-04",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 176.12,
+      "stop": 174.35,
+      "meta": 179.66,
       "contra_cerebro": false,
       "perdidas": 1
     }
   ],
-  "precios": {},
+  "precios": {
+    "PG": 176.12
+  },
   "eurusd": 1.0801,
   "eurusd_inicio": 1.1193,
   "memoria": {
@@ -462,6 +464,66 @@
       "media": 0.01022,
       "ganadores": 0.8,
       "n": 5
+    },
+    "XLP-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00285,
+      "ganadores": 0.17647,
+      "n": 17
+    },
+    "KRE-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00544,
+      "ganadores": 0.23529,
+      "n": 17
+    },
+    "INTU-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00201,
+      "ganadores": 0.52941,
+      "n": 17
+    },
+    "CRM-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00224,
+      "ganadores": 0.58824,
+      "n": 17
+    },
+    "JNJ-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00348,
+      "ganadores": 0.22222,
+      "n": 18
+    },
+    "WMT-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00148,
+      "ganadores": 0.44444,
+      "n": 18
+    },
+    "PG-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.0015,
+      "ganadores": 0.28571,
+      "n": 14
+    },
+    "MA-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00434,
+      "ganadores": 0.10526,
+      "n": 19
+    },
+    "UPS-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00649,
+      "ganadores": 0.3,
+      "n": 10
+    },
+    "FDX-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00164,
+      "ganadores": 0.58824,
+      "n": 17
     }
   },
   "noticias": {
@@ -629,7 +691,7 @@
       "titulares": []
     },
     "PG": {
-      "hora": "2026-11-30T17:31:05.510752+00:00",
+      "hora": "2026-12-04T17:31:12.692793+00:00",
       "malos": 0,
       "titulares": []
     },
