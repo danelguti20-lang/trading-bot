@@ -6690,3 +6690,10 @@
 2026-12-04 19:16 | [SKILL]   trader-timemachine/timemachine.py sin respuesta: timemachine.py: only 8 full session(s) of ANT before 2026-12-04 in the data; the time machine needs at least 20
 2026-12-04 19:16 | [DIARIO] 🕰️ Bot D2 MRVL: stop 151.51 objetivo 156.13 | con comisión: simulación -0.16R, historia -0.56R (33 casos) -> ❌ no
 2026-12-04 19:16 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 163 valores: señal en 67, 0 con su regla ganando las últimas sesiones
+2026-12-04 19:30 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 2, 0 con su regla ganando en 30 días
+2026-12-04 19:31 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 162 valores: señal en 36, 9 con su regla ganando las últimas sesiones (ANT +1.02%/día, MRVL +0.30%/día, SPDN +0.28%/día, GLD +0.23%/día)
+2026-12-04 19:31 | [SKILL]   trader-timemachine/timemachine.py sin respuesta: timemachine.py: only 8 full session(s) of ANT before 2026-12-04 in the data; the time machine needs at least 20
+2026-12-04 19:31 | [DIARIO] 🕰️ Bot D2 MRVL: stop 152.29 objetivo 156.91 | con comisión: simulación -0.22R, historia -0.56R (33 casos) -> ❌ no
+2026-12-04 19:31 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 162 valores: señal en 34, 0 con su regla ganando las últimas sesiones
+2026-12-04 19:31 | [ACTIVA] Bot A3 (rebote 20) VENDE 13.5381 AMD a 452.40 | vida 14,605$
+2026-12-04 19:31 | [ACTIVA] Orden enviada: sell 13.5381 AMD (id 9d0e07a7-72ba-463c-8867-eaac1ba5bd57)

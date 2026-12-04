@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": "AMD",
+      "activo": null,
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 8486.490467040672,
-      "acciones": 13.538092,
+      "efectivo": 14604.998655019874,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,11 +62,11 @@
       "hoy": "2026-12-04",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 447.82,
-      "stop": 443.34,
-      "meta": 456.78,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": true,
-      "perdidas": 1
+      "perdidas": 0
     }
   ],
   "eurusd": 1.0801,
@@ -334,9 +334,8 @@
     }
   },
   "precios": {
-    "MU": 727.64,
-    "META": 628.7,
-    "AMD": 447.55
+    "MU": 732.76,
+    "META": 630.24
   },
   "cerebro": {
     "a_favor": {
@@ -345,9 +344,9 @@
       "suma": -0.083846
     },
     "en_contra": {
-      "n": 24,
-      "ganadas": 8,
-      "suma": -0.047934
+      "n": 25,
+      "ganadas": 9,
+      "suma": -0.039727
     }
   }
 }

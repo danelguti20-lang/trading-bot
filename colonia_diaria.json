@@ -588,6 +588,36 @@
       "media": -0.00573,
       "ganadores": 0.11765,
       "n": 17
+    },
+    "CAT-mañana-0.3": {
+      "fecha": "2026-12-04",
+      "media": -0.00014,
+      "ganadores": 0.3,
+      "n": 10
+    },
+    "NFLX-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00532,
+      "ganadores": 0.33333,
+      "n": 18
+    },
+    "TLT-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00313,
+      "ganadores": 0.0,
+      "n": 16
+    },
+    "CSCO-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00643,
+      "ganadores": 0.375,
+      "n": 16
+    },
+    "KO-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.0034,
+      "ganadores": 0.23529,
+      "n": 17
     }
   },
   "noticias": {
