@@ -618,6 +618,30 @@
       "media": -0.0034,
       "ganadores": 0.23529,
       "n": 17
+    },
+    "LRCX-mañana-0.3": {
+      "fecha": "2026-12-04",
+      "media": -0.00695,
+      "ganadores": 0.22222,
+      "n": 9
+    },
+    "SQQQ-mañana-0.3": {
+      "fecha": "2026-12-04",
+      "media": -0.00188,
+      "ganadores": 0.36364,
+      "n": 11
+    },
+    "LLY-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00522,
+      "ganadores": 0.29412,
+      "n": 17
+    },
+    "UNH-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00469,
+      "ganadores": 0.625,
+      "n": 16
     }
   },
   "noticias": {

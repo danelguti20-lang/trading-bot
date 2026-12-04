@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "MSFT",
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 14604.998655019874,
-      "acciones": 0.0,
+      "efectivo": 8513.836928469973,
+      "acciones": 13.58367,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,9 +62,9 @@
       "hoy": "2026-12-04",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 447.97,
+      "stop": 443.49,
+      "meta": 456.93,
       "contra_cerebro": true,
       "perdidas": 0
     }
@@ -82,10 +82,11 @@
       ]
     },
     "MSFT": {
-      "hora": "2026-11-17T16:01:57.645866+00:00",
-      "malos": 1,
+      "hora": "2026-12-04T18:46:25.598361+00:00",
+      "malos": 2,
       "titulares": [
-        "AI Bubble Panic: Wall Street Makes Its Biggest Tech Cut in 20 Years"
+        "Microsoft Stock Was Dodging the AI Selloff. Not Anymore.",
+        "Stock Market Today: Nasdaq Tumbles On OpenAI Revenue Fears; AI Stocks, Nvidia Get A Jolt (Live Coverage)"
       ]
     },
     "AMD": {
@@ -334,8 +335,9 @@
     }
   },
   "precios": {
-    "MU": 732.76,
-    "META": 630.24
+    "MU": 731.355,
+    "META": 627.71,
+    "MSFT": 447.97
   },
   "cerebro": {
     "a_favor": {

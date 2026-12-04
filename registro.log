@@ -6697,3 +6697,14 @@
 2026-12-04 19:31 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 162 valores: señal en 34, 0 con su regla ganando las últimas sesiones
 2026-12-04 19:31 | [ACTIVA] Bot A3 (rebote 20) VENDE 13.5381 AMD a 452.40 | vida 14,605$
 2026-12-04 19:31 | [ACTIVA] Orden enviada: sell 13.5381 AMD (id 9d0e07a7-72ba-463c-8867-eaac1ba5bd57)
+2026-12-04 19:45 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 2, 0 con su regla ganando en 30 días
+2026-12-04 19:46 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 162 valores: señal en 31, 9 con su regla ganando las últimas sesiones (ANT +1.02%/día, MRVL +0.30%/día, SPDN +0.28%/día, GLD +0.23%/día)
+2026-12-04 19:46 | [SKILL]   trader-timemachine/timemachine.py sin respuesta: timemachine.py: only 8 full session(s) of ANT before 2026-12-04 in the data; the time machine needs at least 20
+2026-12-04 19:46 | [DIARIO] 🕰️ Bot D2 MRVL: stop 152.40 objetivo 157.02 | con comisión: simulación -0.24R, historia -0.56R (33 casos) -> ❌ no
+2026-12-04 19:46 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 162 valores: señal en 31, 0 con su regla ganando las últimas sesiones
+2026-12-04 19:46 | [ACTIVA] 🔎 Bot A3 (rebote 20) investiga 162 valores: señal en 35, mira primero: MSFT, XLV, IBIT, LLY
+2026-12-04 19:46 | [ACTIVA] 📋 Bot A3 MSFT: entra a 447.97, stop 443.49, objetivo 456.93 -> ✅ COMPRA
+2026-12-04 19:46 | [ACTIVA] 🧠 Noticias de pánico en MSFT: Microsoft Stock Was Dodging the AI Selloff. Not Anymore. | Stock Market Today: Nasdaq Tumbles On OpenAI Revenue Fears; AI Stocks, Nvidia Get A Jolt (Live Coverage)
+2026-12-04 19:46 | [ACTIVA] 🧠 Bot A3 compra aunque el cerebro diría NO (noticias).
+2026-12-04 19:46 | [ACTIVA] Bot A3 (rebote 20) COMPRA 13.5837 MSFT a 447.97 | vida 14,599$
+2026-12-04 19:46 | [ACTIVA] Orden enviada: buy 13.5837 MSFT (id 5f15236d-4056-4e16-b5aa-d67773a1ca9d)
