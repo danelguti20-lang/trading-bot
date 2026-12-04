@@ -40,37 +40,12 @@
   "trades_hoy": 0,
   "resultado_hoy": 0.0,
   "vistos_hoy": {
-    "2026-12-03": [
-      "AMAT",
-      "CAT",
-      "KLAC",
-      "QQQ",
+    "2026-12-04": [
+      "GM",
+      "ITB",
       "SNDK",
-      "GDX",
-      "WMT",
-      "XBI",
-      "IWM",
-      "PG",
-      "BITX",
-      "EWG",
-      "IBIT",
-      "PANW",
-      "KRE",
-      "ANT",
-      "ARM",
-      "ARQQ",
-      "CRWD",
-      "EWJ",
-      "COIN",
-      "MSTR",
-      "USO",
-      "MU",
-      "NVDA",
-      "AMZN",
-      "DELL",
-      "JPM",
-      "GOOGL",
-      "MS"
+      "CAT",
+      "DKNG"
     ]
   }
 }

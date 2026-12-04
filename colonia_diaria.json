@@ -70,7 +70,7 @@
     }
   ],
   "precios": {},
-  "eurusd": 1.0827,
+  "eurusd": 1.0801,
   "eurusd_inicio": 1.1193,
   "memoria": {
     "SPY-rebote-10": {
@@ -144,6 +144,84 @@
       "media": -0.00474,
       "ganadores": 0.5,
       "n": 14
+    },
+    "XLP-ruptura-30": {
+      "fecha": "2026-12-04",
+      "media": -0.00352,
+      "ganadores": 0.30769,
+      "n": 13
+    },
+    "KO-ruptura-30": {
+      "fecha": "2026-12-04",
+      "media": -0.00492,
+      "ganadores": 0.33333,
+      "n": 12
+    },
+    "VZ-ruptura-30": {
+      "fecha": "2026-12-04",
+      "media": -0.00478,
+      "ganadores": 0.30769,
+      "n": 13
+    },
+    "PEP-ruptura-30": {
+      "fecha": "2026-12-04",
+      "media": -0.00331,
+      "ganadores": 0.30769,
+      "n": 13
+    },
+    "NVDA-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00671,
+      "ganadores": 0.47368,
+      "n": 19
+    },
+    "ANT-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": 0.01152,
+      "ganadores": 0.71429,
+      "n": 7
+    },
+    "MU-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00847,
+      "ganadores": 0.35294,
+      "n": 17
+    },
+    "AMD-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.01033,
+      "ganadores": 0.4,
+      "n": 15
+    },
+    "AMZN-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00375,
+      "ganadores": 0.27778,
+      "n": 18
+    },
+    "AVGO-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00838,
+      "ganadores": 0.47059,
+      "n": 17
+    },
+    "QQQ-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00606,
+      "ganadores": 0.3125,
+      "n": 16
+    },
+    "GOOGL-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00839,
+      "ganadores": 0.23529,
+      "n": 17
+    },
+    "INTC-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.01071,
+      "ganadores": 0.125,
+      "n": 16
     }
   },
   "noticias": {

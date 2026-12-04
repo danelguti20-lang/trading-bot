@@ -51,10 +51,10 @@
   "dia": "2026-12-04",
   "memoria": {
     "ARB/USD-tendencia-48": {
-      "hora": "2026-12-04 13:00:00+00:00",
+      "hora": "2026-12-04 14:00:00+00:00",
       "n": 25,
-      "media": -0.01325,
-      "total": -0.28611,
+      "media": -0.01278,
+      "total": -0.27748,
       "ganadores": 0.12
     },
     "SUSHI/USD-tendencia-48": {
@@ -65,35 +65,28 @@
       "ganadores": 0.06061
     },
     "WIF/USD-tendencia-48": {
-      "hora": "2026-12-04 13:00:00+00:00",
+      "hora": "2026-12-04 14:00:00+00:00",
       "n": 30,
-      "media": -0.01015,
-      "total": -0.27215,
+      "media": -0.01053,
+      "total": -0.28082,
       "ganadores": 0.1
     },
-    "HYPE/USD-tendencia-48": {
-      "hora": "2026-12-04 12:00:00+00:00",
-      "n": 24,
-      "media": -0.00753,
-      "total": -0.16841,
-      "ganadores": 0.20833
-    },
-    "TRUMP/USD-tendencia-48": {
-      "hora": "2026-12-04 12:00:00+00:00",
-      "n": 43,
-      "media": -0.11524,
-      "total": -0.99744,
-      "ganadores": 0.02326
-    },
     "PAXG/USD-tendencia-48": {
-      "hora": "2026-12-04 13:00:00+00:00",
+      "hora": "2026-12-04 14:00:00+00:00",
       "n": 23,
-      "media": -0.00597,
-      "total": -0.12919,
+      "media": -0.00606,
+      "total": -0.13099,
       "ganadores": 0.13043
+    },
+    "SOL/USD-rebote-10": {
+      "hora": "2026-12-04 14:00:00+00:00",
+      "n": 44,
+      "media": -0.00612,
+      "total": -0.24339,
+      "ganadores": 0.45455
     }
   },
   "precios": {},
-  "eurusd": 1.0827,
+  "eurusd": 1.0801,
   "eurusd_inicio": 1.1193
 }
