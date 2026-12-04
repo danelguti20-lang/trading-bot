@@ -5,11 +5,11 @@
     {
       "id": 1,
       "padre": null,
-      "activo": null,
+      "activo": "MU",
       "estrategia": "ruptura",
       "p": 30,
-      "efectivo": 17153.328011530386,
-      "acciones": 0.0,
+      "efectivo": 10006.414556809345,
+      "acciones": 9.819656,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -18,10 +18,10 @@
       "hoy": "2026-12-04",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
-      "contra_cerebro": false,
+      "entrada": 727.09,
+      "stop": 719.81,
+      "meta": 741.65,
+      "contra_cerebro": true,
       "perdidas": 2
     },
     {
@@ -74,9 +74,12 @@
   "memoria": {},
   "noticias": {
     "MU": {
-      "hora": "2026-12-03T19:16:25.892500+00:00",
-      "malos": 0,
-      "titulares": []
+      "hora": "2026-12-04T16:46:25.697213+00:00",
+      "malos": 2,
+      "titulares": [
+        "Micron Sinks 6% as Report of OpenAI Sales Shortfall Revives AI Spending Fears",
+        "SK hynix Sinks 6% as OpenAI Trails Revenue Targets and Kioxia Eyes U.S. Listing"
+      ]
     },
     "MSFT": {
       "hora": "2026-11-17T16:01:57.645866+00:00",
@@ -328,7 +331,8 @@
     }
   },
   "precios": {
-    "XLP": 92.865
+    "MU": 727.09,
+    "XLP": 92.835
   },
   "cerebro": {
     "a_favor": {
