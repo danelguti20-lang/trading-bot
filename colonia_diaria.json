@@ -70,7 +70,7 @@
     }
   ],
   "precios": {
-    "SPDN": 8.92
+    "SPDN": 8.93
   },
   "eurusd": 1.0801,
   "eurusd_inicio": 1.1193,
@@ -710,6 +710,12 @@
       "media": -0.00343,
       "ganadores": 0.0,
       "n": 18
+    },
+    "XLF-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.0051,
+      "ganadores": 0.1875,
+      "n": 16
     }
   },
   "noticias": {
