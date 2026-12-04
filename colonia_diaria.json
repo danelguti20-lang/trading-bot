@@ -534,6 +534,42 @@
       "media": 0.00281,
       "ganadores": 0.57143,
       "n": 7
+    },
+    "IWM-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00709,
+      "ganadores": 0.14286,
+      "n": 14
+    },
+    "HYG-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00355,
+      "ganadores": 0.0,
+      "n": 17
+    },
+    "IBIT-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00603,
+      "ganadores": 0.42105,
+      "n": 19
+    },
+    "BAC-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.0057,
+      "ganadores": 0.29412,
+      "n": 17
+    },
+    "COST-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00272,
+      "ganadores": 0.25,
+      "n": 16
+    },
+    "EFA-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00518,
+      "ganadores": 0.16667,
+      "n": 18
     }
   },
   "noticias": {

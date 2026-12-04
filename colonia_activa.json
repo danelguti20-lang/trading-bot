@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "AMD",
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 14555.181454840113,
-      "acciones": 0.0,
+      "efectivo": 8486.490467040672,
+      "acciones": 13.538092,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,10 +62,10 @@
       "hoy": "2026-12-04",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
-      "contra_cerebro": false,
+      "entrada": 447.82,
+      "stop": 443.34,
+      "meta": 456.78,
+      "contra_cerebro": true,
       "perdidas": 1
     }
   ],
@@ -89,11 +89,12 @@
       ]
     },
     "AMD": {
-      "hora": "2026-11-16T18:46:21.589262+00:00",
-      "malos": 2,
+      "hora": "2026-12-04T18:01:47.478262+00:00",
+      "malos": 4,
       "titulares": [
-        "Micron Sinks 5% as Tighter US Chip Export Rules Deepen Memory Selloff",
-        "AI Chip Stocks Extend Their Sell-Off as Monday Opens Deep in the Red"
+        "Stock Market Midday, Dec. 4: Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off",
+        "AMD shares slide 8% as OpenAI revenue concerns trigger AI sector selloff",
+        "AMD Sinks 9% as OpenAI Revenue Slowdown Report Revives AI Spending Fears"
       ]
     },
     "SOXS": {
@@ -333,8 +334,9 @@
     }
   },
   "precios": {
-    "MU": 723.13,
-    "META": 631.83
+    "MU": 723.59,
+    "META": 631.52,
+    "AMD": 447.82
   },
   "cerebro": {
     "a_favor": {
