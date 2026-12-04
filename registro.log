@@ -6651,3 +6651,9 @@
 2026-12-04 18:01 | [ACTIVA] 📋 Bot A2 META: entra a 633.96, stop 627.62, objetivo 646.64 -> ✅ COMPRA
 2026-12-04 18:01 | [ACTIVA] Bot A2 (mañana 0.2) COMPRA 11.4974 META a 633.96 | vida 17,487$
 2026-12-04 18:01 | [ACTIVA] Orden enviada: buy 11.4974 META (id b6da1791-c86d-4bd5-8ed5-945c0ccb3db4)
+2026-12-04 18:15 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 3, 0 con su regla ganando en 30 días
+2026-12-04 18:16 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 164 valores: señal en 47, 10 con su regla ganando las últimas sesiones (ANT +1.02%/día, MRVL +0.30%/día, GLD +0.23%/día, LLY +0.14%/día)
+2026-12-04 18:16 | [SKILL]   trader-timemachine/timemachine.py sin respuesta: timemachine.py: only 8 full session(s) of ANT before 2026-12-04 in the data; the time machine needs at least 20
+2026-12-04 18:16 | [DIARIO] 🕰️ Bot D2 MRVL: stop 151.74 objetivo 156.36 | con comisión: simulación -0.21R, historia -0.56R (33 casos) -> ❌ no
+2026-12-04 18:16 | [DIARIO] Bot D3 (rebote 10) VENDE 27.2032 LOW a 241.15 | vida 15,774$
+2026-12-04 18:16 | [DIARIO] Orden enviada: sell 27.2032 LOW (id 41034b1c-9d77-46d3-b462-96faac34b0aa)
