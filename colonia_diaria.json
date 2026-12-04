@@ -27,23 +27,23 @@
     {
       "id": 2,
       "padre": null,
-      "activo": null,
+      "activo": "SPDN",
       "estrategia": "mañana",
       "p": 0.3,
-      "efectivo": 16632.22007213304,
-      "acciones": 0.0,
+      "efectivo": 9746.659868571001,
+      "acciones": 771.152637,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
       "nacido": "2026-11-09",
       "hijos": 0,
       "hoy": "2026-12-04",
-      "operado_hoy": false,
+      "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
-      "contra_cerebro": true,
+      "entrada": 8.92,
+      "stop": 8.83,
+      "meta": 9.1,
+      "contra_cerebro": false,
       "perdidas": 1
     },
     {
@@ -69,7 +69,9 @@
       "perdidas": 2
     }
   ],
-  "precios": {},
+  "precios": {
+    "SPDN": 8.92
+  },
   "eurusd": 1.0801,
   "eurusd_inicio": 1.1193,
   "memoria": {
@@ -642,6 +644,54 @@
       "media": -0.00469,
       "ganadores": 0.625,
       "n": 16
+    },
+    "DELL-mañana-0.3": {
+      "fecha": "2026-12-04",
+      "media": 0.00044,
+      "ganadores": 0.375,
+      "n": 8
+    },
+    "NOW-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00296,
+      "ganadores": 0.52941,
+      "n": 17
+    },
+    "CMCSA-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00387,
+      "ganadores": 0.16667,
+      "n": 18
+    },
+    "UBER-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00522,
+      "ganadores": 0.35294,
+      "n": 17
+    },
+    "ITB-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00344,
+      "ganadores": 0.35294,
+      "n": 17
+    },
+    "NKE-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00733,
+      "ganadores": 0.4,
+      "n": 15
+    },
+    "ADBE-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00174,
+      "ganadores": 0.52941,
+      "n": 17
+    },
+    "GM-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.0079,
+      "ganadores": 0.3125,
+      "n": 16
     }
   },
   "noticias": {
@@ -839,6 +889,11 @@
     },
     "KLAC": {
       "hora": "2026-12-03T15:16:19.247205+00:00",
+      "malos": 0,
+      "titulares": []
+    },
+    "SPDN": {
+      "hora": "2026-12-04T19:01:20.242569+00:00",
       "malos": 0,
       "titulares": []
     }
