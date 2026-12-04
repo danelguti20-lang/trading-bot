@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": "PG",
+      "activo": null,
       "estrategia": "rebote",
       "p": 10,
-      "efectivo": 9221.998129169027,
-      "acciones": 37.162717,
+      "efectivo": 15766.862093719097,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -62,16 +62,14 @@
       "hoy": "2026-12-04",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 176.12,
-      "stop": 174.35,
-      "meta": 179.66,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
-      "perdidas": 1
+      "perdidas": 2
     }
   ],
-  "precios": {
-    "PG": 176.12
-  },
+  "precios": {},
   "eurusd": 1.0801,
   "eurusd_inicio": 1.1193,
   "memoria": {
@@ -524,6 +522,18 @@
       "media": -0.00164,
       "ganadores": 0.58824,
       "n": 17
+    },
+    "INTU-mañana-0.3": {
+      "fecha": "2026-12-04",
+      "media": -0.00571,
+      "ganadores": 0.3,
+      "n": 10
+    },
+    "SPDN-mañana-0.3": {
+      "fecha": "2026-12-04",
+      "media": 0.00281,
+      "ganadores": 0.57143,
+      "n": 7
     }
   },
   "noticias": {
@@ -727,9 +737,9 @@
   },
   "cerebro": {
     "a_favor": {
-      "n": 63,
+      "n": 64,
       "ganadas": 31,
-      "suma": -0.019743
+      "suma": -0.02078
     },
     "en_contra": {
       "n": 6,

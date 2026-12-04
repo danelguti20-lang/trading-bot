@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": "XLP",
+      "activo": null,
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 8529.533443940702,
-      "acciones": 65.017567,
+      "efectivo": 14555.181454840113,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
@@ -62,11 +62,11 @@
       "hoy": "2026-12-04",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 92.865,
-      "stop": 91.93,
-      "meta": 94.73,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
-      "perdidas": 0
+      "perdidas": 1
     }
   ],
   "eurusd": 1.0801,
@@ -333,15 +333,14 @@
     }
   },
   "precios": {
-    "MU": 726.6,
-    "META": 633.38,
-    "XLP": 92.67
+    "MU": 723.13,
+    "META": 631.83
   },
   "cerebro": {
     "a_favor": {
-      "n": 111,
+      "n": 112,
       "ganadas": 47,
-      "suma": -0.080825
+      "suma": -0.083846
     },
     "en_contra": {
       "n": 24,

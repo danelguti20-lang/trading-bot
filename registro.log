@@ -6666,3 +6666,11 @@
 2026-12-04 18:31 | [DIARIO] 🕰️ Bot D3 PG: stop 174.35 objetivo 179.66 | con comisión: simulación -0.20R, historia -0.17R (40 casos) -> ✅ COMPRA
 2026-12-04 18:31 | [DIARIO] Bot D3 (rebote 10) COMPRA 37.1627 PG a 176.12 | vida 15,767$
 2026-12-04 18:31 | [DIARIO] Orden enviada: buy 37.1627 PG (id acc7e60c-6794-4367-8d85-cbdf4cc26c8f)
+2026-12-04 18:45 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 3, 0 con su regla ganando en 30 días
+2026-12-04 18:46 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 161 valores: señal en 36, 9 con su regla ganando las últimas sesiones (ANT +1.02%/día, SPDN +0.28%/día, GLD +0.23%/día, LLY +0.14%/día)
+2026-12-04 18:46 | [SKILL]   trader-timemachine/timemachine.py sin respuesta: timemachine.py: only 8 full session(s) of ANT before 2026-12-04 in the data; the time machine needs at least 20
+2026-12-04 18:46 | [SKILL]   trader-timemachine/timemachine.py sin respuesta: timemachine.py: the entry is not in the data: no complete 12:40 bar (closing 12:45 PM) on 2026-12-04 for SPDN (the data stops at the 12:35 bar)
+2026-12-04 18:46 | [DIARIO] Bot D3 (rebote 10) VENDE 37.1627 PG a 176.29 | vida 15,767$
+2026-12-04 18:46 | [DIARIO] Orden enviada: sell 37.1627 PG (id 4308e024-562c-40d8-a8ff-b86fa7b231c7)
+2026-12-04 18:46 | [ACTIVA] Bot A3 (rebote 20) VENDE 65.0176 XLP a 92.77 | vida 14,555$
+2026-12-04 18:46 | [ACTIVA] Orden enviada: sell 65.0176 XLP (id b8c5a197-f15a-4255-a8f4-1d7be91b486c)
