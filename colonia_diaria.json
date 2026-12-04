@@ -330,6 +330,18 @@
       "media": -0.00376,
       "ganadores": 0.23529,
       "n": 17
+    },
+    "ORCL-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.0065,
+      "ganadores": 0.5,
+      "n": 16
+    },
+    "AXP-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00253,
+      "ganadores": 0.29412,
+      "n": 17
     }
   },
   "noticias": {
