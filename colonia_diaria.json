@@ -570,6 +570,24 @@
       "media": -0.00518,
       "ganadores": 0.16667,
       "n": 18
+    },
+    "AAPL-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00303,
+      "ganadores": 0.29412,
+      "n": 17
+    },
+    "META-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00519,
+      "ganadores": 0.28571,
+      "n": 14
+    },
+    "XLV-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00573,
+      "ganadores": 0.11765,
+      "n": 17
     }
   },
   "noticias": {

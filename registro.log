@@ -6685,3 +6685,8 @@
 2026-12-04 19:01 | [ACTIVA] 🧠 Bot A3 compra aunque el cerebro diría NO (noticias).
 2026-12-04 19:01 | [ACTIVA] Bot A3 (rebote 20) COMPRA 13.5381 AMD a 447.82 | vida 14,549$
 2026-12-04 19:01 | [ACTIVA] Orden enviada: buy 13.5381 AMD (id deb5307e-4426-4bf3-8a0f-523ed8fe8e60)
+2026-12-04 19:15 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 2, 0 con su regla ganando en 30 días
+2026-12-04 19:15 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 163 valores: señal en 36, 9 con su regla ganando las últimas sesiones (ANT +1.02%/día, MRVL +0.30%/día, SPDN +0.28%/día, GLD +0.23%/día)
+2026-12-04 19:16 | [SKILL]   trader-timemachine/timemachine.py sin respuesta: timemachine.py: only 8 full session(s) of ANT before 2026-12-04 in the data; the time machine needs at least 20
+2026-12-04 19:16 | [DIARIO] 🕰️ Bot D2 MRVL: stop 151.51 objetivo 156.13 | con comisión: simulación -0.16R, historia -0.56R (33 casos) -> ❌ no
+2026-12-04 19:16 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 163 valores: señal en 67, 0 con su regla ganando las últimas sesiones
