@@ -27,11 +27,11 @@
     {
       "id": 2,
       "padre": null,
-      "activo": null,
+      "activo": "SNDK",
       "estrategia": "mañana",
       "p": 0.2,
-      "efectivo": 17405.888403062025,
-      "acciones": 0.0,
+      "efectivo": 10195.222783454574,
+      "acciones": 69.164303,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -40,10 +40,10 @@
       "hoy": "2026-12-04",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
-      "contra_cerebro": false,
+      "entrada": 104.15,
+      "stop": 103.1,
+      "meta": 106.25,
+      "contra_cerebro": true,
       "perdidas": 1
     },
     {
@@ -288,10 +288,11 @@
       "titulares": []
     },
     "SNDK": {
-      "hora": "2026-12-01T20:16:08.799162+00:00",
-      "malos": 1,
+      "hora": "2026-12-04T20:01:48.099294+00:00",
+      "malos": 2,
       "titulares": [
-        "Memory Selloff Gives Investors a Shot at Market’s High Flyers"
+        "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street",
+        "Stock Market Today: OpenAI Report Slams Nasdaq, AI Stocks; Biotech Name Tumbles (Live Coverage)"
       ]
     },
     "TSLA": {
@@ -340,8 +341,9 @@
     }
   },
   "precios": {
-    "MU": 738.33,
-    "XLI": 170.955
+    "MU": 736.3,
+    "SNDK": 104.15,
+    "XLI": 170.84
   },
   "cerebro": {
     "a_favor": {

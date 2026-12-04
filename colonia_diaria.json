@@ -49,11 +49,11 @@
     {
       "id": 3,
       "padre": null,
-      "activo": "TGT",
+      "activo": null,
       "estrategia": "rebote",
       "p": 10,
-      "efectivo": 9196.959957321496,
-      "acciones": 37.122957,
+      "efectivo": 15759.669149570776,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -62,16 +62,15 @@
       "hoy": "2026-12-04",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 176.8,
-      "stop": 175.03,
-      "meta": 180.34,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
-      "perdidas": 2
+      "perdidas": 3
     }
   ],
   "precios": {
-    "SPDN": 8.91,
-    "TGT": 176.79
+    "SPDN": 8.92
   },
   "eurusd": 1.0801,
   "eurusd_inicio": 1.1193,
@@ -924,9 +923,9 @@
   },
   "cerebro": {
     "a_favor": {
-      "n": 64,
+      "n": 65,
       "ganadas": 31,
-      "suma": -0.02078
+      "suma": -0.021877
     },
     "en_contra": {
       "n": 6,

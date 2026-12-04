@@ -51,22 +51,29 @@
   "dia": "2026-12-04",
   "memoria": {
     "ARB/USD-tendencia-48": {
-      "hora": "2026-12-04 18:00:00+00:00",
+      "hora": "2026-12-04 19:00:00+00:00",
       "n": 24,
-      "media": -0.01168,
-      "total": -0.24802,
+      "media": -0.0122,
+      "total": -0.25748,
       "ganadores": 0.125
     },
     "PAXG/USD-tendencia-48": {
-      "hora": "2026-12-04 18:00:00+00:00",
+      "hora": "2026-12-04 19:00:00+00:00",
       "n": 23,
-      "media": -0.00621,
-      "total": -0.13396,
+      "media": -0.00619,
+      "total": -0.13363,
       "ganadores": 0.13043
+    },
+    "WIF/USD-tendencia-48": {
+      "hora": "2026-12-04 19:00:00+00:00",
+      "n": 31,
+      "media": -0.00956,
+      "total": -0.26573,
+      "ganadores": 0.09677
     }
   },
   "precios": {
-    "TRUMP/USD": 0.77892
+    "TRUMP/USD": 0.776572
   },
   "eurusd": 1.0801,
   "eurusd_inicio": 1.1193
