@@ -5,22 +5,22 @@
     {
       "id": 1,
       "padre": null,
-      "activo": null,
+      "activo": "SOXS",
       "estrategia": "ruptura",
       "p": 30,
-      "efectivo": 17441.421384817964,
-      "acciones": 0.0,
+      "efectivo": 10236.489734151215,
+      "acciones": 151.690915,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
       "nacido": "2026-11-09",
       "hijos": 0,
       "hoy": "2026-12-04",
-      "operado_hoy": false,
+      "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 47.45,
+      "stop": 46.97,
+      "meta": 48.41,
       "contra_cerebro": false,
       "perdidas": 0
     },
@@ -69,7 +69,9 @@
       "perdidas": 0
     }
   ],
-  "precios": {},
+  "precios": {
+    "SOXS": 47.45
+  },
   "eurusd": 1.0801,
   "eurusd_inicio": 1.1193,
   "memoria": {
@@ -222,6 +224,66 @@
       "media": -0.01071,
       "ganadores": 0.125,
       "n": 16
+    },
+    "SQQQ-ruptura-30": {
+      "fecha": "2026-12-04",
+      "media": 0.01786,
+      "ganadores": 0.4,
+      "n": 10
+    },
+    "SOXS-ruptura-30": {
+      "fecha": "2026-12-04",
+      "media": 0.03451,
+      "ganadores": 0.44444,
+      "n": 9
+    },
+    "SPDN-ruptura-30": {
+      "fecha": "2026-12-04",
+      "media": 0.00454,
+      "ganadores": 0.5,
+      "n": 10
+    },
+    "COST-ruptura-30": {
+      "fecha": "2026-12-04",
+      "media": -0.00483,
+      "ganadores": 0.1,
+      "n": 10
+    },
+    "WMT-ruptura-30": {
+      "fecha": "2026-12-04",
+      "media": -0.00156,
+      "ganadores": 0.22222,
+      "n": 9
+    },
+    "T-ruptura-30": {
+      "fecha": "2026-12-04",
+      "media": -0.00575,
+      "ganadores": 0.2,
+      "n": 10
+    },
+    "UPS-ruptura-30": {
+      "fecha": "2026-12-04",
+      "media": 0.00287,
+      "ganadores": 0.76923,
+      "n": 13
+    },
+    "SBUX-ruptura-30": {
+      "fecha": "2026-12-04",
+      "media": -0.00276,
+      "ganadores": 0.36364,
+      "n": 11
+    },
+    "HD-ruptura-30": {
+      "fecha": "2026-12-04",
+      "media": -0.00137,
+      "ganadores": 0.46667,
+      "n": 15
+    },
+    "MSFT-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00737,
+      "ganadores": 0.29412,
+      "n": 17
     }
   },
   "noticias": {
@@ -374,7 +436,7 @@
       "titulares": []
     },
     "SOXS": {
-      "hora": "2026-11-25T16:45:56.356064+00:00",
+      "hora": "2026-12-04T15:16:29.196601+00:00",
       "malos": 0,
       "titulares": []
     },

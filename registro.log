@@ -6566,3 +6566,17 @@
 2026-12-04 16:02 | [SKILL] 🕰️ SNDK: entrada 101.45 stop 98.83 objetivo 106.69 | objetivo antes 8%, stop antes 56% | con comisión: simulación -0.32R, historia -0.17R (25 casos) -> ❌ no
 2026-12-04 16:02 | [SKILL] 🕰️ CAT: entrada 589.80 stop 585.43 objetivo 598.54 | objetivo antes 24%, stop antes 70% | con comisión: simulación -0.46R, historia -0.33R (28 casos) -> ❌ no
 2026-12-04 16:02 | [SKILL] 📰 DKNG descartada por noticias: California’s Kalshi Suit Is Bad News for Coinbase. Here’s the Number That Matters (legal)
+2026-12-04 16:16 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 3, 0 con su regla ganando en 30 días
+2026-12-04 16:16 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 1, 0 con su regla ganando en 30 días
+2026-12-04 16:16 | [DIARIO] 🔎 Bot D1 (ruptura 30) investiga 163 valores: señal en 16, 6 con su regla ganando las últimas sesiones (SOXS +3.45%/día, SQQQ +1.79%/día, SPDN +0.45%/día, UPS +0.29%/día)
+2026-12-04 16:16 | [DIARIO] 🕰️ Bot D1 SOXS: stop 46.97 objetivo 48.41 | con comisión: simulación -0.21R, historia -0.10R (33 casos) -> ✅ COMPRA
+2026-12-04 16:16 | [DIARIO] Bot D1 (ruptura 30) COMPRA 151.6909 SOXS a 47.45 | vida 17,434$
+2026-12-04 16:16 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 163 valores: señal en 49, 1 con su regla ganando las últimas sesiones (ANT +1.15%/día)
+2026-12-04 16:16 | [SKILL]   trader-timemachine/timemachine.py sin respuesta: timemachine.py: only 8 full session(s) of ANT before 2026-12-04 in the data; the time machine needs at least 20
+2026-12-04 16:16 | [DIARIO] Orden enviada: buy 151.6909 SOXS (id eab3b811-b22f-4072-b251-7d3ea5609034)
+2026-12-04 16:17 | [SKILL] 🔎 Escáner 10:16: 21 roturas, 7 recientes para estudiar.
+2026-12-04 16:17 | [SKILL] 🕰️ COST: entrada 1112.83 stop 1109.23 objetivo 1120.03 | objetivo antes 37%, stop antes 55% | con comisión: simulación -0.39R, historia -0.51R (33 casos) -> ❌ no
+2026-12-04 16:17 | [SKILL] 📰 JNJ descartada por noticias: Can Medtronic's Spyral+ FDA Approval Accelerate Hypertension Growth? (regulatory)
+2026-12-04 16:17 | [SKILL] 📰 KO descartada por noticias: 3 Great Dividend Stocks To Own In December 2026 (legal, capital)
+2026-12-04 16:17 | [SKILL] 📰 WMT descartada por noticias: Walmart cut prices, TJX funded bonuses: How 19 companies are spending their Trump tariff r (legal, macro)
+2026-12-04 16:17 | [SKILL] 🕰️ PEP: entrada 140.18 stop 139.51 objetivo 141.52 | objetivo antes 28%, stop antes 54% | con comisión: simulación -0.31R, historia -0.24R (35 casos) -> ❌ no
