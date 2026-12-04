@@ -27,11 +27,11 @@
     {
       "id": 2,
       "padre": null,
-      "activo": "SNDK",
+      "activo": null,
       "estrategia": "mañana",
       "p": 0.2,
-      "efectivo": 10195.222783454574,
-      "acciones": 69.164303,
+      "efectivo": 17213.906972295834,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -40,11 +40,11 @@
       "hoy": "2026-12-04",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 104.15,
-      "stop": 103.1,
-      "meta": 106.25,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": true,
-      "perdidas": 1
+      "perdidas": 2
     },
     {
       "id": 3,
@@ -341,9 +341,8 @@
     }
   },
   "precios": {
-    "MU": 733.46,
-    "SNDK": 103.38,
-    "XLI": 170.69
+    "MU": 729.99,
+    "XLI": 170.62
   },
   "cerebro": {
     "a_favor": {
@@ -352,9 +351,9 @@
       "suma": -0.095953
     },
     "en_contra": {
-      "n": 26,
+      "n": 27,
       "ganadas": 10,
-      "suma": -0.03775
+      "suma": -0.064377
     }
   }
 }

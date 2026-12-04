@@ -70,7 +70,7 @@
     }
   ],
   "precios": {
-    "SPDN": 8.93
+    "SPDN": 8.94
   },
   "eurusd": 1.0801,
   "eurusd_inicio": 1.1193,
@@ -716,6 +716,12 @@
       "media": -0.0051,
       "ganadores": 0.1875,
       "n": 16
+    },
+    "GDX-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00543,
+      "ganadores": 0.23529,
+      "n": 17
     }
   },
   "noticias": {
