@@ -49,22 +49,22 @@
     {
       "id": 3,
       "padre": null,
-      "activo": null,
+      "activo": "NVDA",
       "estrategia": "rebote",
       "p": 20,
-      "efectivo": 14638.383402540487,
-      "acciones": 0.0,
+      "efectivo": 8551.387159042315,
+      "acciones": 43.749166,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "herido",
       "nacido": "2026-11-11",
       "hijos": 0,
       "hoy": "2026-12-04",
-      "operado_hoy": false,
+      "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 138.995,
+      "stop": 137.6,
+      "meta": 141.79,
       "contra_cerebro": false,
       "perdidas": 1
     }
@@ -109,9 +109,11 @@
       "titulares": []
     },
     "NVDA": {
-      "hora": "2026-11-30T20:31:57.893100+00:00",
-      "malos": 0,
-      "titulares": []
+      "hora": "2026-12-04T14:46:32.733210+00:00",
+      "malos": 1,
+      "titulares": [
+        "Stock Market Today: Dow Rises, Nasdaq Tumbles Amid Jobs Report Stunner; AI Stocks Get A Jolt (Live Coverage)"
+      ]
     },
     "OXY": {
       "hora": "2026-11-12T15:11:48.788173+00:00",
@@ -325,7 +327,9 @@
       "titulares": []
     }
   },
-  "precios": {},
+  "precios": {
+    "NVDA": 138.995
+  },
   "cerebro": {
     "a_favor": {
       "n": 108,
