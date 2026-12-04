@@ -5,11 +5,11 @@
     {
       "id": 1,
       "padre": null,
-      "activo": "SOXS",
+      "activo": null,
       "estrategia": "ruptura",
       "p": 30,
-      "efectivo": 10236.489734151215,
-      "acciones": 151.690915,
+      "efectivo": 17272.455908417767,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -18,11 +18,11 @@
       "hoy": "2026-12-04",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 47.45,
-      "stop": 46.97,
-      "meta": 48.41,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
-      "perdidas": 0
+      "perdidas": 1
     },
     {
       "id": 2,
@@ -69,9 +69,7 @@
       "perdidas": 0
     }
   ],
-  "precios": {
-    "SOXS": 47.05
-  },
+  "precios": {},
   "eurusd": 1.0801,
   "eurusd_inicio": 1.1193,
   "memoria": {
@@ -326,6 +324,12 @@
       "media": -0.00589,
       "ganadores": 0.33333,
       "n": 12
+    },
+    "CVX-rebote-10": {
+      "fecha": "2026-12-04",
+      "media": -0.00376,
+      "ganadores": 0.23529,
+      "n": 17
     }
   },
   "noticias": {
@@ -529,9 +533,9 @@
   },
   "cerebro": {
     "a_favor": {
-      "n": 61,
+      "n": 62,
       "ganadas": 31,
-      "suma": 0.00662
+      "suma": -0.016833
     },
     "en_contra": {
       "n": 6,

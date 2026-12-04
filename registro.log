@@ -6592,3 +6592,16 @@
 2026-12-04 16:32 | [SKILL] 🕰️ CSCO: entrada 108.80 stop 108.10 objetivo 110.20 | objetivo antes 24%, stop antes 62% | con comisión: simulación -0.38R, historia -0.21R (35 casos) -> ❌ no
 2026-12-04 16:32 | [SKILL] 📰 F descartada por noticias: Ford Stock Just Had Its Worst Day Since May. Time to Buy the Dip? (capital, risk)
 2026-12-04 16:32 | [SKILL] 🕰️ HD: entrada 363.16 stop 360.02 objetivo 369.44 | objetivo antes 10%, stop antes 30% | con comisión: simulación -0.06R, historia +0.08R (33 casos) -> ❌ no
+2026-12-04 16:45 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 3, 0 con su regla ganando en 30 días
+2026-12-04 16:45 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 1, 0 con su regla ganando en 30 días
+2026-12-04 16:46 | [DIARIO] 🛑 Bot D1 STOP: SOXS a 46.43 (entró a 47.45).
+2026-12-04 16:46 | [DIARIO] Bot D1 (ruptura 30) VENDE 151.6909 SOXS a 46.43 | vida 17,272$
+2026-12-04 16:46 | [DIARIO] 🔎 Bot D3 (rebote 10) investiga 162 valores: señal en 2, 0 con su regla ganando las últimas sesiones
+2026-12-04 16:46 | [DIARIO] Orden enviada: sell 151.6909 SOXS (id 11514d19-96ff-4b92-9cf9-70a9d074a81d)
+2026-12-04 16:46 | [ACTIVA] 🔎 Bot A3 (rebote 20) investiga 162 valores: señal en 9, mira primero: NVDA, AVGO, AAPL, AMD
+2026-12-04 16:46 | [ACTIVA] 📋 Bot A3 NVDA: entra a 137.18, stop 135.80, objetivo 139.94 -> ✅ COMPRA
+2026-12-04 16:46 | [ACTIVA] Bot A3 (rebote 20) COMPRA 44.0076 NVDA a 137.18 | vida 14,555$
+2026-12-04 16:46 | [ACTIVA] Orden enviada: buy 44.0076 NVDA (id d8eeb299-d754-42b1-bc0e-2f44342bd8c0)
+2026-12-04 16:46 | [SKILL] 🔎 Escáner 10:46: 34 roturas, 2 recientes para estudiar.
+2026-12-04 16:46 | [SKILL] 🕰️ QCOM: entrada 165.33 stop 163.59 objetivo 168.81 | objetivo antes 28%, stop antes 56% | con comisión: simulación -0.11R, historia -0.47R (35 casos) -> ❌ no
+2026-12-04 16:46 | [SKILL] 📰 GILD descartada por noticias: Gilead's Cancer-Treatment Data Unlikely to Outshine Rival Carvykti, RBC Says (regulatory)
