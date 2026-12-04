@@ -6639,3 +6639,15 @@
 2026-12-04 17:46 | [ACTIVA] 🧠 Bot A1 compra aunque el cerebro diría NO (noticias).
 2026-12-04 17:46 | [ACTIVA] Bot A1 (ruptura 30) COMPRA 9.8197 MU a 727.09 | vida 17,146$
 2026-12-04 17:46 | [ACTIVA] Orden enviada: buy 9.8197 MU (id b2e8aaa5-f06b-4243-b5af-1f7d93138575)
+2026-12-04 18:00 | [CRIPTO] 🔎 Bot C1 (tendencia 48) investiga 33 monedas: señal en 3, 0 con su regla ganando en 30 días
+2026-12-04 18:00 | [CRIPTO] 🔎 Bot C3 (rebote 10) investiga 33 monedas: señal en 11, 1 con su regla ganando en 30 días (TRUMP/USD +316.7%)
+2026-12-04 18:00 | [CRIPTO] 🕰️ Bot C3 elige TRUMP/USD: en 30 días su regla hizo 40 operaciones, 62% ganadoras, total +316.7% (con comisión) -> ✅ entra
+2026-12-04 18:00 | [CRIPTO] Bot C3 (rebote 10) COMPRA 22268.316087 TRUMP/USD a 0.7820 | vida 18,334$
+2026-12-04 18:00 | [CRIPTO] Orden enviada: buy 22268.316087 TRUMP/USD (id 2f2ce3bd-c44c-466a-b5ae-66919a00806d)
+2026-12-04 18:01 | [DIARIO] 🔎 Bot D2 (mañana 0.3) investiga 163 valores: señal en 48, 10 con su regla ganando las últimas sesiones (MRVL +0.30%/día, GLD +0.23%/día, LLY +0.14%/día, META +0.06%/día)
+2026-12-04 18:01 | [DIARIO] 🕰️ Bot D2 MRVL: stop 152.37 objetivo 156.99 | con comisión: simulación -0.19R, historia -0.56R (33 casos) -> ❌ no
+2026-12-04 18:01 | [DIARIO] 🕰️ Bot D2 GLD: stop 341.57 objetivo 351.95 | con comisión: simulación -0.18R, historia -0.29R (33 casos) -> ❌ no
+2026-12-04 18:01 | [ACTIVA] 🔎 Bot A2 (mañana 0.2) investiga 163 valores: señal en 51, mira primero: META, SNDK, XLV, LLY
+2026-12-04 18:01 | [ACTIVA] 📋 Bot A2 META: entra a 633.96, stop 627.62, objetivo 646.64 -> ✅ COMPRA
+2026-12-04 18:01 | [ACTIVA] Bot A2 (mañana 0.2) COMPRA 11.4974 META a 633.96 | vida 17,487$
+2026-12-04 18:01 | [ACTIVA] Orden enviada: buy 11.4974 META (id b6da1791-c86d-4bd5-8ed5-945c0ccb3db4)

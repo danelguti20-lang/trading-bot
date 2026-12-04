@@ -27,22 +27,22 @@
     {
       "id": 2,
       "padre": null,
-      "activo": null,
+      "activo": "META",
       "estrategia": "mañana",
       "p": 0.2,
-      "efectivo": 17494.205404628025,
-      "acciones": 0.0,
+      "efectivo": 10198.047654306585,
+      "acciones": 11.497364,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
       "nacido": "2026-11-11",
       "hijos": 0,
       "hoy": "2026-12-04",
-      "operado_hoy": false,
+      "operado_hoy": true,
       "descansa": false,
-      "entrada": null,
-      "stop": null,
-      "meta": null,
+      "entrada": 633.96,
+      "stop": 627.62,
+      "meta": 646.64,
       "contra_cerebro": false,
       "perdidas": 0
     },
@@ -152,9 +152,11 @@
       "titulares": []
     },
     "META": {
-      "hora": "2026-11-20T18:31:35.806070+00:00",
-      "malos": 0,
-      "titulares": []
+      "hora": "2026-12-04T17:01:41.545009+00:00",
+      "malos": 1,
+      "titulares": [
+        "AMD Sinks 9% as OpenAI Revenue Slowdown Report Revives AI Spending Fears"
+      ]
     },
     "RWM": {
       "hora": "2026-11-17T17:16:29.519944+00:00",
@@ -331,8 +333,9 @@
     }
   },
   "precios": {
-    "MU": 727.09,
-    "XLP": 92.835
+    "MU": 731.5,
+    "META": 633.96,
+    "XLP": 92.795
   },
   "cerebro": {
     "a_favor": {

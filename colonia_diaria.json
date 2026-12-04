@@ -70,7 +70,7 @@
     }
   ],
   "precios": {
-    "LOW": 240.65
+    "LOW": 240.99
   },
   "eurusd": 1.0801,
   "eurusd_inicio": 1.1193,
@@ -386,6 +386,78 @@
       "media": -0.00358,
       "ganadores": 0.30769,
       "n": 13
+    },
+    "MU-mañana-0.3": {
+      "fecha": "2026-12-04",
+      "media": -0.00142,
+      "ganadores": 0.33333,
+      "n": 9
+    },
+    "META-mañana-0.3": {
+      "fecha": "2026-12-04",
+      "media": 0.00059,
+      "ganadores": 0.22222,
+      "n": 9
+    },
+    "SNDK-mañana-0.3": {
+      "fecha": "2026-12-04",
+      "media": -0.00016,
+      "ganadores": 0.375,
+      "n": 8
+    },
+    "XLV-mañana-0.3": {
+      "fecha": "2026-12-04",
+      "media": -0.00167,
+      "ganadores": 0.25,
+      "n": 8
+    },
+    "LLY-mañana-0.3": {
+      "fecha": "2026-12-04",
+      "media": 0.00138,
+      "ganadores": 0.625,
+      "n": 8
+    },
+    "TLT-mañana-0.3": {
+      "fecha": "2026-12-04",
+      "media": -0.00224,
+      "ganadores": 0.25,
+      "n": 8
+    },
+    "GLD-mañana-0.3": {
+      "fecha": "2026-12-04",
+      "media": 0.00226,
+      "ganadores": 0.2,
+      "n": 5
+    },
+    "MRVL-mañana-0.3": {
+      "fecha": "2026-12-04",
+      "media": 0.00296,
+      "ganadores": 0.44444,
+      "n": 9
+    },
+    "GDX-mañana-0.3": {
+      "fecha": "2026-12-04",
+      "media": -0.00065,
+      "ganadores": 0.42857,
+      "n": 7
+    },
+    "PANW-mañana-0.3": {
+      "fecha": "2026-12-04",
+      "media": 0.00021,
+      "ganadores": 0.36364,
+      "n": 11
+    },
+    "CSCO-mañana-0.3": {
+      "fecha": "2026-12-04",
+      "media": -0.00103,
+      "ganadores": 0.41667,
+      "n": 12
+    },
+    "SNOW-mañana-0.3": {
+      "fecha": "2026-12-04",
+      "media": -0.00384,
+      "ganadores": 0.33333,
+      "n": 9
     }
   },
   "noticias": {
