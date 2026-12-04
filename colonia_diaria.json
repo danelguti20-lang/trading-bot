@@ -27,11 +27,11 @@
     {
       "id": 2,
       "padre": null,
-      "activo": "SPDN",
+      "activo": null,
       "estrategia": "mañana",
       "p": 0.3,
-      "efectivo": 9746.659868571001,
-      "acciones": 771.152637,
+      "efectivo": 16626.166523932592,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
@@ -40,11 +40,11 @@
       "hoy": "2026-12-04",
       "operado_hoy": true,
       "descansa": false,
-      "entrada": 8.92,
-      "stop": 8.83,
-      "meta": 9.1,
+      "entrada": null,
+      "stop": null,
+      "meta": null,
       "contra_cerebro": false,
-      "perdidas": 1
+      "perdidas": 2
     },
     {
       "id": 3,
@@ -69,9 +69,7 @@
       "perdidas": 3
     }
   ],
-  "precios": {
-    "SPDN": 8.94
-  },
+  "precios": {},
   "eurusd": 1.0801,
   "eurusd_inicio": 1.1193,
   "memoria": {
@@ -935,9 +933,9 @@
   },
   "cerebro": {
     "a_favor": {
-      "n": 65,
+      "n": 66,
       "ganadas": 31,
-      "suma": -0.021877
+      "suma": -0.022758
     },
     "en_contra": {
       "n": 6,
