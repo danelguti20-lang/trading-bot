@@ -51,10 +51,10 @@
   "dia": "2026-12-05",
   "memoria": {
     "PAXG/USD-tendencia-48": {
-      "hora": "2026-12-05 12:00:00+00:00",
+      "hora": "2026-12-05 13:00:00+00:00",
       "n": 23,
-      "media": -0.00685,
-      "total": -0.14682,
+      "media": -0.00667,
+      "total": -0.14317,
       "ganadores": 0.13043
     },
     "BCH/USD-rebote-10": {
@@ -283,7 +283,7 @@
     }
   },
   "precios": {
-    "TRUMP/USD": 0.7032275
+    "TRUMP/USD": 0.7028125
   },
   "eurusd": 1.0801,
   "eurusd_inicio": 1.1193
