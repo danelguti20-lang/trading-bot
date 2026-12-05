@@ -35,32 +35,30 @@
     {
       "id": 3,
       "padre": null,
-      "activo": "TRUMP/USD",
+      "activo": null,
       "estrategia": "rebote",
       "p": 10,
-      "efectivo": 873.4424610014175,
-      "acciones": 24173.86600968,
+      "efectivo": 17502.185283432784,
+      "acciones": 0.0,
       "referencia": 16666.67,
       "inicial": 16666.67,
       "estado": "vivo",
       "nacido": "2026-11-09",
       "hijos": 0,
-      "entrada": 0.68479
+      "entrada": null
     }
   ],
   "dia": "2026-12-05",
   "memoria": {
     "PAXG/USD-tendencia-48": {
-      "hora": "2026-12-05 01:00:00+00:00",
+      "hora": "2026-12-05 02:00:00+00:00",
       "n": 23,
-      "media": -0.00693,
-      "total": -0.14841,
+      "media": -0.00701,
+      "total": -0.14997,
       "ganadores": 0.13043
     }
   },
-  "precios": {
-    "TRUMP/USD": 0.675705
-  },
+  "precios": {},
   "eurusd": 1.0801,
   "eurusd_inicio": 1.1193
 }
