@@ -51,15 +51,15 @@
   "dia": "2026-12-05",
   "memoria": {
     "PAXG/USD-tendencia-48": {
-      "hora": "2026-12-05 14:00:00+00:00",
+      "hora": "2026-12-05 15:00:00+00:00",
       "n": 23,
-      "media": -0.00633,
-      "total": -0.13647,
+      "media": -0.0068,
+      "total": -0.14586,
       "ganadores": 0.13043
     }
   },
   "precios": {
-    "TRUMP/USD": 0.6868515
+    "TRUMP/USD": 0.67775
   },
   "eurusd": 1.0801,
   "eurusd_inicio": 1.1193
