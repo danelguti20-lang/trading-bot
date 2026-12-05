@@ -48,20 +48,13 @@
       "entrada": 0.699755
     }
   ],
-  "dia": "2026-12-04",
+  "dia": "2026-12-05",
   "memoria": {
-    "ARB/USD-tendencia-48": {
-      "hora": "2026-12-04 21:00:00+00:00",
-      "n": 24,
-      "media": -0.01251,
-      "total": -0.26325,
-      "ganadores": 0.125
-    },
     "PAXG/USD-tendencia-48": {
-      "hora": "2026-12-04 22:00:00+00:00",
+      "hora": "2026-12-04 23:00:00+00:00",
       "n": 23,
-      "media": -0.00629,
-      "total": -0.13558,
+      "media": -0.00654,
+      "total": -0.14061,
       "ganadores": 0.13043
     },
     "BTC/USD-rebote-10": {
@@ -283,7 +276,7 @@
     }
   },
   "precios": {
-    "TRUMP/USD": 0.69372
+    "TRUMP/USD": 0.68917
   },
   "eurusd": 1.0801,
   "eurusd_inicio": 1.1193
